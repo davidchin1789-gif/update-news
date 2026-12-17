@@ -19,13 +19,14 @@ TW_TZ = timezone(timedelta(hours=8))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 SEEN_PATH = os.path.join(DATA_DIR, "seen.json")
+TRANS_CACHE_PATH = os.path.join(DATA_DIR, "trans_cache.json")
 NEWS_JSON_PATH = os.path.join(BASE_DIR, "news.json")
 INDEX_HTML_PATH = os.path.join(BASE_DIR, "index.html")
 TEMPLATE_PATH = os.path.join(BASE_DIR, "template.html")
 
 os.makedirs(DATA_DIR, exist_ok=True)
 
-# 預設追蹤清單（台股 96 檔 + 美股資安 6 檔 = 102 檔）
+# 預設追蹤清單（台股 96 檔 + 美股 51 檔 = 147 檔）
 DEFAULT_TW_TICKERS = [
     "2330","2303","3443","3661","3529","8227","6223","6510","6515","6683",
     "2383","6274","6213","6672","8046","3037","3189","3711","6257","3264",
@@ -39,6 +40,8 @@ DEFAULT_TW_TICKERS = [
     "7765","5490","3029","6590","6614","7819","6163","6690"
 ]
 DEFAULT_US_CYBER = ["PANW", "FTNT", "OKTA", "NTSK", "SAIL", "PLTR"]
+DEFAULT_US_TECH = ['NVDA', 'AMD', 'INTC', 'META', 'GOOGL', 'AAPL', 'AMZN', 'AVGO', 'MRVL', 'LITE', 'COHR', 'AAOI', 'GLW', 'QCOM', 'SPCX', 'TSLA', 'BE', 'SOXX', 'ARM', 'CBRS', 'ANT', 'AXTI', 'MU', 'SNDK', 'SKHY', 'STX', 'CRWV', 'NBIS', 'ALAB', 'CRDO', 'STM', 'VRT', 'FORM', 'IBM', 'IONQ', 'QBTS', 'CRWD', 'NET', 'RBRK', 'HPQ', 'DELL', 'ORCL', 'ANET', 'LSCC', 'TTMI']
+DEFAULT_US_TICKERS = DEFAULT_US_CYBER + DEFAULT_US_TECH
 
 # 常見公司名稱對應（用於新聞標題／摘要自動命中代號）
 TICKER_NAMES = {
@@ -54,15 +57,16 @@ TICKER_NAMES = {
     "7765": "中華資安", "5490": "同亨", "3029": "零壹", "6590": "普鴻", "6614": "資拓宏宇",
     "7819": "精誠金融", "6163": "華電網", "6690": "安碁資訊",
     "PANW": "Palo Alto", "FTNT": "Fortinet", "OKTA": "Okta", "NTSK": "Netskope",
-    "SAIL": "SailPoint", "PLTR": "Palantir"
+    "SAIL": "SailPoint", "PLTR": "Palantir",
+    "NVDA": "輝達", "AMD": "超微", "INTC": "英特爾", "META": "Meta", "GOOGL": "Google", "AAPL": "蘋果", "AMZN": "亞馬遜", "AVGO": "博通", "MRVL": "邁威爾", "LITE": "Lumentum", "COHR": "Coherent", "AAOI": "AAOI", "GLW": "康寧", "QCOM": "高通", "SPCX": "SpaceX", "TSLA": "特斯拉", "BE": "Bloom", "SOXX": "SOXX", "ARM": "Arm", "CBRS": "Cerebras", "ANT": "ANT", "AXTI": "AXT", "MU": "美光", "SNDK": "SanDisk", "SKHY": "海力士", "STX": "希捷", "CRWV": "CoreWeave", "NBIS": "Nebius", "ALAB": "Astera", "CRDO": "Credo", "STM": "意法半導體", "VRT": "Vertiv", "FORM": "FormFactor", "IBM": "IBM", "IONQ": "IonQ", "QBTS": "D-Wave", "CRWD": "CrowdStrike", "NET": "Cloudflare", "RBRK": "Rubrik", "HPQ": "惠普", "DELL": "戴爾", "ORCL": "甲骨文", "ANET": "Arista", "LSCC": "Lattice", "TTMI": "TTM"
 }
 
-def gnews_url(query: str) -> str:
+def gnews_url(query: str, hl: str = "zh-TW", gl: str = "TW", ceid: str = "TW:zh-Hant") -> str:
     params = urllib.parse.urlencode({
         "q": query,
-        "hl": "zh-TW",
-        "gl": "TW",
-        "ceid": "TW:zh-Hant"
+        "hl": hl,
+        "gl": gl,
+        "ceid": ceid
     })
     return f"https://news.google.com/rss/search?{params}"
 
@@ -79,11 +83,53 @@ RSS_FEEDS = [
     {"media": "ETtoday", "category": "ETtoday", "url": gnews_url("site:finance.ettoday.net when:1d")},
     {"media": "Google 新聞", "category": "Google 新聞／其他", "url": gnews_url("台股 OR 台積電 OR 半導體 OR AI OR 央行 when:1d")},
     {"media": "Google 資安", "category": "Google 新聞／其他", "url": gnews_url("資安 OR 後量子 OR 中華資安 OR Palo Alto OR Fortinet when:2d")},
+    {"media": "金十新聞", "category": "金十新聞", "url": gnews_url("site:jin10.com OR 金十數據 when:1d")},
+    {"media": "CNBC", "category": "CNBC", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html"},
+    {"media": "CNBC Top", "category": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"},
+    {"media": "CNN", "category": "CNN", "url": gnews_url("site:cnn.com/business OR site:cnn.com/tech when:1d", hl="en-US", gl="US", ceid="US:en")},
 ]
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; NewsDashboardBot/1.0; +https://github.com/)"
 }
+
+def is_english_text(text: str) -> bool:
+    if not text:
+        return False
+    cjk_count = len(re.findall(r"[\u4e00-\u9fff]", text))
+    latin_count = len(re.findall(r"[A-Za-z]", text))
+    if latin_count < 12:
+        return False
+    if cjk_count <= 2:
+        return True
+    return (cjk_count / max(cjk_count + latin_count, 1)) < 0.08
+
+def translate_to_zh_tw(text: str, cache: dict) -> str:
+    clean = (text or "").strip()
+    if not clean:
+        return clean
+    key = hashlib.sha1(clean.encode("utf-8")).hexdigest()[:16]
+    if key in cache:
+        return cache[key]
+    try:
+        q = urllib.parse.urlencode({
+            "client": "gtx",
+            "sl": "en",
+            "tl": "zh-TW",
+            "dt": "t",
+            "q": clean[:800],
+        })
+        url = f"https://translate.googleapis.com/translate_a/single?{q}"
+        req = urllib.request.Request(url, headers={"User-Agent": HEADERS["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        translated = "".join(part[0] for part in data[0] if part and part[0]).strip()
+        if translated:
+            cache[key] = translated
+            return translated
+    except Exception as exc:
+        print(f"[WARN] Translation skipped: {exc}")
+    return clean
 
 def strip_html(text: str) -> str:
     if not text:
@@ -256,19 +302,42 @@ def merge_items(raw_items: list, seen_ids: set) -> tuple[list, set]:
     new_seen = set(seen_ids)
     output_news = []
     for cl in clusters:
-        full_text = f"{cl['title']} {cl['summary']}"
+        orig_title = cl["title"]
+        orig_summary = cl["summary"]
+        display_title = orig_title
+        display_summary = orig_summary
+        was_translated = False
+
+        if is_english_text(orig_title):
+            t_title = translate_to_zh_tw(orig_title, trans_cache)
+            if t_title != orig_title:
+                display_title = t_title
+                was_translated = True
+            if orig_summary and is_english_text(orig_summary):
+                t_sum = translate_to_zh_tw(orig_summary, trans_cache)
+                if t_sum != orig_summary:
+                    display_summary = t_sum
+                    was_translated = True
+            elif orig_summary == "點擊右側來源連結閱讀完整報導。":
+                display_summary = orig_summary
+
+        full_text = f"{orig_title} {orig_summary} {display_title} {display_summary}"
         is_new = cl["id"] not in seen_ids
         new_seen.add(cl["id"])
-        output_news.append({
+        entry = {
             "id": cl["id"],
-            "title": cl["title"],
-            "summary": cl["summary"],
+            "title": display_title,
+            "summary": display_summary,
             "topic": classify_topic(full_text),
             "time": cl["time"],
             "isNew": is_new,
             "tickers": detect_tickers(full_text),
             "sources": cl["sources"],
-        })
+        }
+        if was_translated:
+            entry["translated"] = True
+            entry["origTitle"] = orig_title
+        output_news.append(entry)
 
     # 控制 seen.json 大小
     if len(new_seen) > 1200:
@@ -277,6 +346,16 @@ def merge_items(raw_items: list, seen_ids: set) -> tuple[list, set]:
     return output_news, new_seen
 
 def main():
+    trans_cache = {}
+    if os.path.exists(TRANS_CACHE_PATH):
+        try:
+            with open(TRANS_CACHE_PATH, "r", encoding="utf-8") as f:
+                loaded_cache = json.load(f)
+                if isinstance(loaded_cache, dict):
+                    trans_cache = loaded_cache
+        except Exception:
+            trans_cache = {}
+
     seen_ids = set()
     if os.path.exists(SEEN_PATH):
         try:
@@ -293,7 +372,7 @@ def main():
         print(f"[INFO] {feed['media']}: fetched {len(fetched)} items")
         raw_items.extend(fetched)
 
-    news_list, updated_seen = merge_items(raw_items, seen_ids)
+    news_list, updated_seen = merge_items(raw_items, seen_ids, trans_cache)
     now_str = datetime.now(TW_TZ).strftime("%Y/%m/%d %H:%M:%S")
 
     payload = {
@@ -307,6 +386,11 @@ def main():
 
     with open(SEEN_PATH, "w", encoding="utf-8") as f:
         json.dump(sorted(updated_seen), f, ensure_ascii=False, indent=2)
+
+    if len(trans_cache) > 1500:
+        trans_cache = dict(list(trans_cache.items())[-1000:])
+    with open(TRANS_CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(trans_cache, f, ensure_ascii=False, indent=2)
 
     # 將最新資料注入 template.html 產出靜態 index.html
     with open(TEMPLATE_PATH, "r", encoding="utf-8") as f:

@@ -169,7 +169,7 @@
               科技財經頭條看板
             </h1>
             <p class="text-xs text-slate-400">
-              鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・Google 新聞
+              鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・金十新聞・CNBC・CNN・Google 新聞
             </p>
           </div>
 
@@ -217,7 +217,7 @@
         <div class="flex items-center gap-2 shrink-0">
           <span class="w-2 h-2 rounded-full bg-rose-400"></span>
           <span class="text-sm font-bold text-slate-100">自選追蹤</span>
-          <span id="watchlistCountPill" class="text-[11px] font-mono-tech px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/35 font-semibold tabular-nums">102 檔</span>
+          <span id="watchlistCountPill" class="text-[11px] font-mono-tech px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/35 font-semibold tabular-nums">147 檔</span>
           <span class="hidden sm:inline text-xs text-slate-500">命中<span class="watchlist-hit-text">標紅加粗</span></span>
         </div>
         <div class="flex items-center gap-2 flex-1 md:max-w-lg md:justify-end">
@@ -230,7 +230,8 @@
       <div id="watchlistDrawer" class="hidden pt-3 border-t border-slate-700/50 space-y-2.5">
         <div class="flex items-center gap-2 flex-wrap text-xs">
           <button id="btnOnlyCyber" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">僅資安股（台10＋美6）</button>
-          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 font-medium transition">恢復預設 102 檔</button>
+          <button id="btnOnlyUS" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-sky-500/20 hover:text-sky-300 border border-slate-700 text-slate-300 font-medium transition">僅美股（51 檔）</button>
+          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 font-medium transition">恢復預設 147 檔</button>
           <button id="btnClearWatchlist" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">清空自選</button>
         </div>
         <div id="watchlistTagsContainer" class="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1"></div>
@@ -315,16 +316,19 @@
       "7765","5490","3029","6590","6614","7819","6163","6690"
     ];
     const DEFAULT_US_CYBER = ["PANW","FTNT","OKTA","NTSK","SAIL","PLTR"];
+    const DEFAULT_US_TECH = ['NVDA','AMD','INTC','META','GOOGL','AAPL','AMZN','AVGO','MRVL','LITE','COHR','AAOI','GLW','QCOM','SPCX','TSLA','BE','SOXX','ARM','CBRS','ANT','AXTI','MU','SNDK','SKHY','STX','CRWV','NBIS','ALAB','CRDO','STM','VRT','FORM','IBM','IONQ','QBTS','CRWD','NET','RBRK','HPQ','DELL','ORCL','ANET','LSCC','TTMI'];
+    const DEFAULT_US_ALL = [...DEFAULT_US_CYBER, ...DEFAULT_US_TECH];
     const CYBER_ONLY = ["7765","5490","3029","6590","6614","7819","6163","6690","3529","4916", ...DEFAULT_US_CYBER];
-    const DEFAULT_WATCHLIST = Array.from(new Set([...DEFAULT_TW_TICKERS, ...DEFAULT_US_CYBER]));
+    const DEFAULT_WATCHLIST = Array.from(new Set([...DEFAULT_TW_TICKERS, ...DEFAULT_US_ALL]));
     const TICKER_NAMES = {
       "2330":"台積電","2303":"聯電","3443":"創意","3661":"世芯-KY","3529":"力旺","2454":"聯發科","2308":"台達電",
       "3037":"欣興","3189":"景碩","8046":"南電","3711":"日月光投控","2383":"台光電","3017":"奇鋐","3324":"雙鴻",
       "7765":"中華資安","5490":"同亨","3029":"零壹","6590":"普鴻","6614":"資拓宏宇","7819":"精誠金融","6163":"華電網","6690":"安碁資訊","4916":"事欣科",
-      "PANW":"Palo Alto","FTNT":"Fortinet","OKTA":"Okta","NTSK":"Netskope","SAIL":"SailPoint","PLTR":"Palantir","BTC":"比特幣"
+      "PANW":"Palo Alto","FTNT":"Fortinet","OKTA":"Okta","NTSK":"Netskope","SAIL":"SailPoint","PLTR":"Palantir","BTC":"比特幣",
+      "NVDA":"輝達","AMD":"超微","INTC":"英特爾","META":"Meta","GOOGL":"Google","AAPL":"蘋果","AMZN":"亞馬遜","AVGO":"博通","MRVL":"邁威爾","LITE":"Lumentum","COHR":"Coherent","AAOI":"AAOI","GLW":"康寧","QCOM":"高通","SPCX":"SpaceX","TSLA":"特斯拉","BE":"Bloom","SOXX":"SOXX","ARM":"Arm","CBRS":"Cerebras","ANT":"ANT","AXTI":"AXT","MU":"美光","SNDK":"SanDisk","SKHY":"海力士","STX":"希捷","CRWV":"CoreWeave","NBIS":"Nebius","ALAB":"Astera","CRDO":"Credo","STM":"意法半導體","VRT":"Vertiv","FORM":"FormFactor","IBM":"IBM","IONQ":"IonQ","QBTS":"D-Wave","CRWD":"CrowdStrike","NET":"Cloudflare","RBRK":"Rubrik","HPQ":"惠普","DELL":"戴爾","ORCL":"甲骨文","ANET":"Arista","LSCC":"Lattice","TTMI":"TTM"
     };
     const TOPICS = ["全部","台股盤勢","資安","AI／半導體","光通訊／衛星／機器人","電力能源","生醫藥品","總經／匯率／加密"];
-    const SOURCES = ["全部","鉅亨網","中央社","自由財經","經濟日報","工商時報","科技新報","ETtoday","Google 新聞／其他"];
+    const SOURCES = ["全部","鉅亨網","中央社","自由財經","經濟日報","工商時報","科技新報","ETtoday","金十新聞","CNBC","CNN","Google 新聞／其他"];
 
     const TOPIC_STYLE = {
       "台股盤勢": "bg-slate-800/80 text-slate-300 border-slate-600/50",
@@ -342,7 +346,7 @@
     function saveVal(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
 
     const state = {
-      watchlist: loadSet("gh_tf_wl_v1", DEFAULT_WATCHLIST),
+      watchlist: loadSet("gh_tf_wl_v2", DEFAULT_WATCHLIST),
       readIds: loadSet("gh_tf_read_v1", []),
       topic: "全部",
       source: "全部",
@@ -425,6 +429,7 @@
                 : ""}
               <span class="text-[11px] font-medium px-2 py-0.5 rounded-md border ${topicCls}">${esc(item.topic)}</span>
               ${mergedCount >= 2 ? `<span class="merged-badge text-[11px] px-2 py-0.5 rounded-md">合併 ${mergedCount} 家</span>` : ""}
+              ${item.translated ? `<span title="原文：${esc(item.origTitle || "")}" class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 cursor-help">EN→中</span>` : ""}
             </div>
             <time class="text-[11px] text-slate-400 font-mono-tech tabular-nums">${esc(timeShort)}</time>
           </div>
@@ -472,6 +477,7 @@
                 ${item.isNew ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md ${unread ? "new-badge" : "bg-slate-800 text-slate-400 border border-slate-700"}">${unread ? "新進" : "已讀"}</button>` : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">${esc(item.topic)}</span>`}
                 <span class="text-[11px] text-slate-400 font-mono-tech">${esc((item.time || "").slice(5))}</span>
                 ${(item.sources || []).length >= 2 ? `<span class="merged-badge text-[11px] px-1.5 py-0.5 rounded-md">合併 ${item.sources.length} 家</span>` : ""}
+                ${item.translated ? `<span title="原文：${esc(item.origTitle || "")}" class="text-[10px] font-medium px-1.5 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 cursor-help">EN→中</span>` : ""}
               </div>
             </td>
             <td class="px-4 py-3 align-top space-y-1">
@@ -513,7 +519,7 @@
       ).join("");
       document.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => {
         state.watchlist.delete(b.dataset.rm);
-        saveSet("gh_tf_wl_v1", state.watchlist);
+        saveSet("gh_tf_wl_v2", state.watchlist);
         renderAll();
       });
 
@@ -558,7 +564,7 @@
       const tokens = inp.value.trim().split(/[\s,，、;；]+/).map(s => s.toUpperCase()).filter(Boolean);
       if (!tokens.length) return;
       tokens.forEach(c => state.watchlist.add(c));
-      saveSet("gh_tf_wl_v1", state.watchlist);
+      saveSet("gh_tf_wl_v2", state.watchlist);
       inp.value = "";
       renderAll();
       toast(`已加入自選股（目前共 ${state.watchlist.size} 檔）`);
@@ -571,9 +577,10 @@
       document.getElementById("watchlistDrawer").classList.toggle("hidden", !state.drawerOpen);
       document.getElementById("btnToggleWatchlistDrawer").textContent = state.drawerOpen ? "收合清單" : "管理清單";
     };
-    document.getElementById("btnOnlyCyber").onclick = () => { state.watchlist = new Set(CYBER_ONLY); saveSet("gh_tf_wl_v1", state.watchlist); renderAll(); toast("已切換為資安概念股 16 檔"); };
-    document.getElementById("btnRestoreDefault").onclick = () => { state.watchlist = new Set(DEFAULT_WATCHLIST); saveSet("gh_tf_wl_v1", state.watchlist); renderAll(); toast("已恢復預設 102 檔"); };
-    document.getElementById("btnClearWatchlist").onclick = () => { state.watchlist.clear(); saveSet("gh_tf_wl_v1", state.watchlist); renderAll(); toast("已清空自選股清單"); };
+    document.getElementById("btnOnlyCyber").onclick = () => { state.watchlist = new Set(CYBER_ONLY); saveSet("gh_tf_wl_v2", state.watchlist); renderAll(); toast("已切換為資安概念股 16 檔"); };
+    document.getElementById("btnOnlyUS").onclick = () => { state.watchlist = new Set(DEFAULT_US_ALL); saveSet("gh_tf_wl_v2", state.watchlist); renderAll(); toast("已切換為美股追蹤清單 51 檔"); };
+    document.getElementById("btnRestoreDefault").onclick = () => { state.watchlist = new Set(DEFAULT_WATCHLIST); saveSet("gh_tf_wl_v2", state.watchlist); renderAll(); toast("已恢復預設 147 檔"); };
+    document.getElementById("btnClearWatchlist").onclick = () => { state.watchlist.clear(); saveSet("gh_tf_wl_v2", state.watchlist); renderAll(); toast("已清空自選股清單"); };
 
     document.getElementById("inputSearch").oninput = e => { state.search = e.target.value; renderAll(); };
     document.getElementById("toggleOnlyNew").onclick = () => { state.onlyNew = !state.onlyNew; renderAll(); };
