@@ -6,201 +6,245 @@
   <title>每日科技財經頭條與追蹤個股看板</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
       --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
-      --bg-canvas: #f4f3ef;
-      --border-soft: #e6e4dd;
-      --ink-primary: #18181b;
-      --ink-secondary: #57534e;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --bg-base: #090e1a;
+      --surface-panel: rgba(15, 23, 42, 0.78);
+      --surface-card: rgba(17, 26, 46, 0.76);
+      --surface-hover: rgba(25, 37, 64, 0.9);
+      --border-hairline: rgba(148, 163, 184, 0.16);
+      --border-bright: rgba(148, 163, 184, 0.30);
+      --text-main: #f1f5f9;
+      --text-sub: #a8b6cc;
+      --text-dim: #6e809d;
+      /* 新進：科技青藍（取代黃底） */
+      --cyan-bg: rgba(20, 184, 166, 0.11);
+      --cyan-bg-hover: rgba(20, 184, 166, 0.17);
+      --cyan-border: rgba(45, 212, 191, 0.38);
+      --cyan-accent: #2dd4bf;
+      --cyan-text: #5eead4;
+      /* 自選命中：亮珊瑚紅加粗 */
+      --hit-text: #fb7185;
+      --hit-bg: rgba(244, 63, 94, 0.14);
+      --hit-border: rgba(251, 113, 133, 0.40);
+      /* 合併報導：電靛藍 */
+      --merge-text: #a5b4fc;
+      --merge-bg: rgba(99, 102, 241, 0.14);
+      --merge-border: rgba(129, 140, 248, 0.32);
     }
     body {
       font-family: var(--font-sans);
-      background-color: var(--bg-canvas);
-      color: var(--ink-primary);
+      color: var(--text-main);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 20% -5%, rgba(45, 212, 191, 0.10), transparent 60%),
+        radial-gradient(ellipse 65% 40% at 88% 0%, rgba(99, 102, 241, 0.11), transparent 60%);
+      background-attachment: fixed;
       -webkit-font-smoothing: antialiased;
     }
-    /* 新進新聞：柔和明顯的真實黃底 */
+    .font-mono-tech { font-family: var(--font-mono); }
+
+    .win-shell {
+      background: var(--surface-panel);
+      border: 1px solid var(--border-hairline);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .card-surface {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .news-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-bright);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.34);
+    }
+    /* 新進新聞：青藍光感底條 */
     .item-new {
-      background-color: #fef9c3 !important;
-      border-color: #facc15 !important;
-      border-left: 4px solid #eab308 !important;
+      background: var(--cyan-bg) !important;
+      border-color: var(--cyan-border) !important;
+      border-left: 3px solid var(--cyan-accent) !important;
+      box-shadow: inset 0 0 24px rgba(45, 212, 191, 0.05);
     }
     .item-new:hover {
-      background-color: #fef08a !important;
+      background: var(--cyan-bg-hover) !important;
     }
-    /* 自選股命中：真實紅字加粗 */
+    /* 自選命中：珊瑚紅加粗 */
     .watchlist-hit-text {
-      color: #dc2626 !important;
+      color: var(--hit-text) !important;
       font-weight: 800 !important;
     }
     .watchlist-hit-badge {
-      background-color: #fef2f2;
-      color: #dc2626;
-      border: 1px solid #fca5a5;
+      background: var(--hit-bg);
+      color: var(--hit-text);
+      border: 1px solid var(--hit-border);
       font-weight: 700;
     }
     .watchlist-miss-badge {
-      background-color: #f5f5f4;
-      color: #57534e;
-      border: 1px solid #e7e5e4;
+      background: rgba(148, 163, 184, 0.10);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.18);
       font-weight: 500;
     }
     .new-badge {
-      background-color: #fde047;
-      color: #713f12;
-      border: 1px solid #eab308;
+      background: rgba(45, 212, 191, 0.18);
+      color: var(--cyan-text);
+      border: 1px solid rgba(45, 212, 191, 0.45);
       font-weight: 700;
     }
-    .card-surface {
-      background-color: #ffffff;
-      border: 1px solid var(--border-soft);
-      box-shadow: 0 1px 2px rgba(24, 24, 27, 0.04);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
-    }
-    .news-card:hover {
-      box-shadow: 0 6px 18px rgba(24, 24, 27, 0.07);
-      border-color: #d6d3cb;
+    .merged-badge {
+      background: var(--merge-bg);
+      color: var(--merge-text);
+      border: 1px solid var(--merge-border);
+      font-weight: 600;
     }
     .kpi-card {
-      transition: all 0.16s ease;
+      transition: all 0.15s ease;
       cursor: pointer;
     }
     .kpi-card:hover {
       transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(24, 24, 27, 0.06);
+      border-color: var(--border-bright);
     }
-    .kpi-active {
-      box-shadow: 0 0 0 2px #18181b;
-    }
-    .kpi-active-amber {
-      box-shadow: 0 0 0 2px #ca8a04;
-    }
-    .kpi-active-red {
-      box-shadow: 0 0 0 2px #dc2626;
-    }
-    .kpi-active-indigo {
-      box-shadow: 0 0 0 2px #4f46e5;
-    }
+    .kpi-active { box-shadow: 0 0 0 1.5px #e2e8f0; }
+    .kpi-active-cyan { box-shadow: 0 0 0 1.5px #2dd4bf; }
+    .kpi-active-hit { box-shadow: 0 0 0 1.5px #fb7185; }
+    .kpi-active-merge { box-shadow: 0 0 0 1.5px #818cf8; }
+
     /* 字級切換 */
     .fz-sm .news-title { font-size: 0.95rem; line-height: 1.48; }
-    .fz-sm .news-summary { font-size: 0.8125rem; line-height: 1.62; }
+    .fz-sm .news-summary { font-size: 0.8125rem; line-height: 1.65; }
     .fz-md .news-title { font-size: 1.0625rem; line-height: 1.48; }
     .fz-md .news-summary { font-size: 0.895rem; line-height: 1.68; }
     .fz-lg .news-title { font-size: 1.2rem; line-height: 1.46; }
     .fz-lg .news-summary { font-size: 1rem; line-height: 1.72; }
 
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
     .spin-anim { animation: spin 0.7s linear infinite; }
+    .live-dot { animation: pulseDot 2s ease-in-out infinite; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .toast { transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
-    .source-chip {
-      transition: all 0.14s ease;
-    }
+    .source-chip { transition: all 0.14s ease; }
     .source-chip:hover {
-      background-color: #18181b;
-      color: #ffffff;
-      border-color: #18181b;
+      background: rgba(45, 212, 191, 0.18);
+      color: #5eead4;
+      border-color: rgba(45, 212, 191, 0.5);
     }
+    input::placeholder { color: #64748b; }
   </style>
 </head>
 <body class="min-h-screen fz-md">
-  <div class="max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-7 space-y-4">
+  <div class="max-w-5xl mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-3.5">
 
-    <!-- 頂部品牌標題與操作列 -->
-    <header class="card-surface rounded-2xl p-4 sm:p-6 space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-        <div class="space-y-1.5">
-          <div class="flex items-center gap-2.5 flex-wrap">
-            <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-900">
-              科技財經頭條看板
-            </h1>
-            <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              24H 自動更新
-            </span>
-          </div>
-          <p class="text-xs text-stone-500 leading-relaxed">
-            鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・Google 新聞
-            <span class="mx-1.5 text-stone-300">|</span>
-            更新時間：<strong id="lastUpdatedText" class="text-stone-700 font-semibold">--</strong>
-          </p>
+    <!-- 科技視窗外框 Header -->
+    <header class="win-shell rounded-2xl overflow-hidden">
+      <!-- 視窗頂列 Chrome -->
+      <div class="flex items-center justify-between px-4 py-2.5 border-b border-slate-700/50 bg-slate-950/50">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-500/70"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-teal-400/85"></span>
+          <span class="ml-2 text-[11px] font-mono-tech text-slate-400 tracking-wide">MARKET.FEED // 24H-MONITOR</span>
         </div>
-
-        <div class="flex items-center gap-2 flex-wrap shrink-0">
-          <button id="btnRefresh" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition">
-            <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-            </svg>
-            <span>手動更新</span>
-          </button>
-          <button id="btnMarkAllRead" type="button" class="px-3 py-2 rounded-xl bg-white hover:bg-stone-50 border border-stone-200 text-stone-700 text-xs sm:text-sm font-medium transition">
-            全部已讀
-          </button>
-          <button id="btnResetNew" type="button" class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-900 text-xs sm:text-sm font-medium transition">
-            重設黃底
-          </button>
+        <div class="flex items-center gap-2 text-[11px] font-mono-tech text-teal-300">
+          <span class="w-1.5 h-1.5 rounded-full bg-teal-400 live-dot"></span>
+          <span>SYNC <span id="lastUpdatedText" class="text-slate-200">--</span></span>
         </div>
       </div>
 
-      <!-- 4 個可點擊篩選的 KPI 卡片 -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
-        <button id="kpiCardAll" type="button" class="kpi-card text-left rounded-xl bg-stone-50 border border-stone-200/90 px-3.5 py-2.5">
-          <div class="text-[11px] font-medium text-stone-500">合併後頭條</div>
-          <div id="kpiTotal" class="text-2xl font-bold text-zinc-900 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardNew" type="button" class="kpi-card text-left rounded-xl bg-yellow-100/75 border border-yellow-300/90 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-amber-900">新進未讀（黃底）</div>
-          <div id="kpiNew" class="text-2xl font-bold text-amber-900 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardWatchlist" type="button" class="kpi-card text-left rounded-xl bg-red-50/90 border border-red-200 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-red-700">自選命中（紅字）</div>
-          <div id="kpiWatchlist" class="text-2xl font-bold text-red-600 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardMerged" type="button" class="kpi-card text-left rounded-xl bg-indigo-50/80 border border-indigo-200 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-indigo-700">多媒體合併報導</div>
-          <div id="kpiMerged" class="text-2xl font-bold text-indigo-900 mt-0.5 tabular-nums">0</div>
-        </button>
+      <div class="p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3.5">
+          <div class="space-y-1">
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-slate-50">
+              科技財經頭條看板
+            </h1>
+            <p class="text-xs text-slate-400">
+              鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・Google 新聞
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap shrink-0">
+            <button id="btnRefresh" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 active:scale-[0.98] text-slate-950 text-sm font-bold shadow-sm transition">
+              <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              <span>手動更新</span>
+            </button>
+            <button id="btnMarkAllRead" type="button" class="px-3 py-2 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-600/50 text-slate-200 text-xs sm:text-sm font-medium transition">
+              全部已讀
+            </button>
+            <button id="btnResetNew" type="button" class="px-3 py-2 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 border border-teal-400/35 text-teal-300 text-xs sm:text-sm font-medium transition">
+              重設未讀
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 個可點擊篩選的 KPI 視窗 -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <button id="kpiCardAll" type="button" class="kpi-card text-left rounded-xl bg-slate-900/75 border border-slate-700/60 px-3.5 py-2.5">
+            <div class="text-[11px] font-medium text-slate-400">合併後頭條</div>
+            <div id="kpiTotal" class="text-2xl font-bold font-mono-tech text-slate-50 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardNew" type="button" class="kpi-card text-left rounded-xl bg-teal-500/10 border border-teal-400/35 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-teal-300">新進未讀（青藍）</div>
+            <div id="kpiNew" class="text-2xl font-bold font-mono-tech text-teal-300 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardWatchlist" type="button" class="kpi-card text-left rounded-xl bg-rose-500/10 border border-rose-400/35 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-rose-300">自選命中（珊瑚紅）</div>
+            <div id="kpiWatchlist" class="text-2xl font-bold font-mono-tech text-rose-400 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardMerged" type="button" class="kpi-card text-left rounded-xl bg-indigo-500/10 border border-indigo-400/30 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-indigo-300">多媒體合併列</div>
+            <div id="kpiMerged" class="text-2xl font-bold font-mono-tech text-indigo-300 mt-0.5 tabular-nums">0</div>
+          </button>
+        </div>
       </div>
     </header>
 
     <!-- 精簡自選股追蹤列（可展開管理） -->
-    <section class="card-surface rounded-2xl px-4 py-3 space-y-3">
+    <section class="win-shell rounded-2xl px-4 py-3 space-y-3">
       <div class="flex flex-col md:flex-row md:items-center gap-2.5 justify-between">
         <div class="flex items-center gap-2 shrink-0">
-          <span class="w-2 h-2 rounded-full bg-red-500"></span>
-          <span class="text-sm font-bold text-zinc-900">自選追蹤</span>
-          <span id="watchlistCountPill" class="text-[11px] px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 font-semibold tabular-nums">102 檔</span>
-          <span class="hidden sm:inline text-xs text-stone-400">命中自動<span class="watchlist-hit-text">標紅加粗</span></span>
+          <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+          <span class="text-sm font-bold text-slate-100">自選追蹤</span>
+          <span id="watchlistCountPill" class="text-[11px] font-mono-tech px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/35 font-semibold tabular-nums">102 檔</span>
+          <span class="hidden sm:inline text-xs text-slate-500">命中<span class="watchlist-hit-text">標紅加粗</span></span>
         </div>
         <div class="flex items-center gap-2 flex-1 md:max-w-lg md:justify-end">
-          <input id="inputWatchlist" type="text" placeholder="新增代號：2330 7765 PANW（空白或逗號分隔）" class="flex-1 min-w-0 px-3 py-1.5 rounded-xl border border-stone-300 bg-stone-50/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-red-200 focus:border-red-400 text-sm transition" />
-          <button id="btnAddWatchlist" type="button" class="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs sm:text-sm font-semibold shrink-0 transition">加入</button>
-          <button id="btnToggleWatchlistDrawer" type="button" class="px-3 py-1.5 rounded-xl border border-stone-200 hover:bg-stone-50 text-stone-700 text-xs sm:text-sm font-medium shrink-0 transition">管理清單</button>
+          <input id="inputWatchlist" type="text" placeholder="輸入代號：2330 7765 PANW（空白或逗號分隔）" class="flex-1 min-w-0 px-3 py-1.5 rounded-xl border border-slate-700/80 bg-slate-950/60 text-slate-100 focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-400/60 text-sm transition" />
+          <button id="btnAddWatchlist" type="button" class="px-3.5 py-1.5 rounded-xl bg-rose-500 hover:bg-rose-400 text-white text-xs sm:text-sm font-semibold shrink-0 transition">加入</button>
+          <button id="btnToggleWatchlistDrawer" type="button" class="px-3 py-1.5 rounded-xl border border-slate-700 bg-slate-800/70 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-medium shrink-0 transition">管理清單</button>
         </div>
       </div>
 
-      <div id="watchlistDrawer" class="hidden pt-3 border-t border-stone-100 space-y-2.5">
+      <div id="watchlistDrawer" class="hidden pt-3 border-t border-slate-700/50 space-y-2.5">
         <div class="flex items-center gap-2 flex-wrap text-xs">
-          <button id="btnOnlyCyber" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-red-50 hover:text-red-700 border border-stone-200 font-medium transition">僅資安股（台10＋美6）</button>
-          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 border border-stone-200 font-medium transition">恢復預設 102 檔</button>
-          <button id="btnClearWatchlist" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-rose-50 hover:text-rose-700 border border-stone-200 font-medium transition">清空自選</button>
+          <button id="btnOnlyCyber" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">僅資安股（台10＋美6）</button>
+          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 font-medium transition">恢復預設 102 檔</button>
+          <button id="btnClearWatchlist" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">清空自選</button>
         </div>
         <div id="watchlistTagsContainer" class="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1"></div>
       </div>
     </section>
 
     <!-- 搜尋、閱讀偏好與分類篩選 -->
-    <section class="card-surface rounded-2xl p-3.5 sm:p-4 space-y-3">
+    <section class="win-shell rounded-2xl p-3.5 sm:p-4 space-y-3">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-2.5">
         <div class="relative flex-1 md:max-w-sm">
-          <svg class="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
-          <input id="inputSearch" type="text" placeholder="搜尋標題、摘要、個股代號或媒體..." class="w-full pl-9 pr-3 py-1.5 rounded-xl border border-stone-200 bg-stone-50/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-200 focus:border-zinc-400 text-sm transition" />
+          <input id="inputSearch" type="text" placeholder="搜尋標題、摘要、代號或媒體..." class="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-700/80 bg-slate-950/60 text-slate-100 focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-400/60 text-sm transition" />
         </div>
 
         <div class="flex items-center gap-2 flex-wrap justify-between md:justify-end">
@@ -209,13 +253,13 @@
             <button id="toggleOnlyWatchlist" type="button" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition">自選</button>
             <button id="toggleOnlyMerged" type="button" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition">合併</button>
           </div>
-          <div class="flex items-center gap-1.5 pl-2 border-l border-stone-200">
-            <div class="inline-flex rounded-lg bg-stone-100 p-0.5 border border-stone-200/80" title="字體大小">
+          <div class="flex items-center gap-1.5 pl-2 border-l border-slate-700/70">
+            <div class="inline-flex rounded-lg bg-slate-950/70 p-0.5 border border-slate-700/70" title="字體大小">
               <button type="button" data-fz="fz-sm" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">小</button>
               <button type="button" data-fz="fz-md" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">中</button>
               <button type="button" data-fz="fz-lg" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">大</button>
             </div>
-            <div class="inline-flex rounded-lg bg-stone-100 p-0.5 border border-stone-200/80" title="檢視模式">
+            <div class="inline-flex rounded-lg bg-slate-950/70 p-0.5 border border-slate-700/70" title="檢視模式">
               <button type="button" data-view="card" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">卡片</button>
               <button type="button" data-view="table" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">表格</button>
             </div>
@@ -223,24 +267,24 @@
         </div>
       </div>
 
-      <div class="space-y-2 pt-2 border-t border-stone-100">
+      <div class="space-y-2 pt-2 border-t border-slate-700/50">
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-          <span class="text-[11px] font-medium text-stone-400 shrink-0 w-9">領域</span>
+          <span class="text-[11px] font-medium text-slate-500 shrink-0 w-9">領域</span>
           <div id="topicPills" class="flex gap-1.5"></div>
         </div>
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-          <span class="text-[11px] font-medium text-stone-400 shrink-0 w-9">來源</span>
+          <span class="text-[11px] font-medium text-slate-500 shrink-0 w-9">來源</span>
           <div id="sourcePills" class="flex gap-1.5"></div>
         </div>
       </div>
     </section>
 
     <!-- 結果計數列 -->
-    <div class="flex items-center justify-between px-1 text-xs text-stone-500">
-      <div id="resultSummary">顯示 0 則新聞</div>
+    <div class="flex items-center justify-between px-1 text-xs text-slate-400">
+      <div id="resultSummary" class="font-mono-tech">0 / 0</div>
       <div class="flex items-center gap-3">
-        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-yellow-200 border border-yellow-500 inline-block"></span>新進</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-red-600 inline-block"></span>自選股命中</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-teal-400/30 border border-teal-400 inline-block"></span>新進</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-400 inline-block"></span>自選股命中</span>
       </div>
     </div>
 
@@ -249,7 +293,7 @@
   </div>
 
   <!-- Toast 通知 -->
-  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 bg-zinc-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg">
+  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 bg-slate-900 border border-teal-400/40 text-teal-100 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-2xl">
     <span id="toastText"></span>
   </div>
 
@@ -283,13 +327,13 @@
     const SOURCES = ["全部","鉅亨網","中央社","自由財經","經濟日報","工商時報","科技新報","ETtoday","Google 新聞／其他"];
 
     const TOPIC_STYLE = {
-      "台股盤勢": "bg-stone-100 text-stone-700 border-stone-200",
-      "資安": "bg-violet-50 text-violet-700 border-violet-200",
-      "AI／半導體": "bg-sky-50 text-sky-700 border-sky-200",
-      "光通訊／衛星／機器人": "bg-cyan-50 text-cyan-700 border-cyan-200",
-      "電力能源": "bg-emerald-50 text-emerald-700 border-emerald-200",
-      "生醫藥品": "bg-teal-50 text-teal-700 border-teal-200",
-      "總經／匯率／加密": "bg-amber-50 text-amber-800 border-amber-200"
+      "台股盤勢": "bg-slate-800/80 text-slate-300 border-slate-600/50",
+      "資安": "bg-violet-500/15 text-violet-300 border-violet-400/30",
+      "AI／半導體": "bg-sky-500/15 text-sky-300 border-sky-400/30",
+      "光通訊／衛星／機器人": "bg-cyan-500/15 text-cyan-300 border-cyan-400/30",
+      "電力能源": "bg-emerald-500/15 text-emerald-300 border-emerald-400/30",
+      "生醫藥品": "bg-teal-500/15 text-teal-300 border-teal-400/30",
+      "總經／匯率／加密": "bg-blue-500/15 text-blue-300 border-blue-400/30"
     };
 
     function loadSet(k, fb){ try{ const r=localStorage.getItem(k); if(r) return new Set(JSON.parse(r)); }catch(e){} return new Set(fb); }
@@ -332,7 +376,7 @@
       document.getElementById("toastText").textContent = msg;
       el.classList.remove("opacity-0","translate-y-2");
       if (toastT) clearTimeout(toastT);
-      toastT = setTimeout(() => el.classList.add("opacity-0","translate-y-2"), 2400);
+      toastT = setTimeout(() => el.classList.add("opacity-0","translate-y-2"), 2600);
     }
 
     function applyPrefsUI() {
@@ -341,26 +385,26 @@
 
       document.querySelectorAll("[data-fz]").forEach(btn => {
         const active = btn.dataset.fz === state.fontSize;
-        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-white text-zinc-900 shadow-sm" : "text-stone-500 hover:text-zinc-800"}`;
+        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-slate-700 text-white shadow-sm" : "text-slate-400 hover:text-slate-200"}`;
       });
       document.querySelectorAll("[data-view]").forEach(btn => {
         const active = btn.dataset.view === state.viewMode;
-        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-white text-zinc-900 shadow-sm" : "text-stone-500 hover:text-zinc-800"}`;
+        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-slate-700 text-white shadow-sm" : "text-slate-400 hover:text-slate-200"}`;
       });
 
       const tNew = document.getElementById("toggleOnlyNew");
-      tNew.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyNew ? "bg-yellow-300 border-yellow-500 text-amber-950 shadow-sm" : "bg-yellow-50/80 border-yellow-300 text-amber-900 hover:bg-yellow-100"}`;
+      tNew.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyNew ? "bg-teal-400 border-teal-300 text-slate-950 shadow-sm" : "bg-teal-500/10 border-teal-400/35 text-teal-300 hover:bg-teal-500/20"}`;
 
       const tWl = document.getElementById("toggleOnlyWatchlist");
-      tWl.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyWatchlist ? "bg-red-600 border-red-600 text-white shadow-sm" : "bg-red-50/80 border-red-200 text-red-700 hover:bg-red-100"}`;
+      tWl.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyWatchlist ? "bg-rose-500 border-rose-400 text-white shadow-sm" : "bg-rose-500/10 border-rose-400/35 text-rose-300 hover:bg-rose-500/20"}`;
 
       const tMg = document.getElementById("toggleOnlyMerged");
-      tMg.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyMerged ? "bg-indigo-600 border-indigo-600 text-white shadow-sm" : "bg-indigo-50/80 border-indigo-200 text-indigo-700 hover:bg-indigo-100"}`;
+      tMg.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyMerged ? "bg-indigo-500 border-indigo-400 text-white shadow-sm" : "bg-indigo-500/10 border-indigo-400/35 text-indigo-300 hover:bg-indigo-500/20"}`;
 
       document.getElementById("kpiCardAll").classList.toggle("kpi-active", !state.onlyNew && !state.onlyWatchlist && !state.onlyMerged && state.topic === "全部" && state.source === "全部");
-      document.getElementById("kpiCardNew").classList.toggle("kpi-active-amber", state.onlyNew);
-      document.getElementById("kpiCardWatchlist").classList.toggle("kpi-active-red", state.onlyWatchlist);
-      document.getElementById("kpiCardMerged").classList.toggle("kpi-active-indigo", state.onlyMerged);
+      document.getElementById("kpiCardNew").classList.toggle("kpi-active-cyan", state.onlyNew);
+      document.getElementById("kpiCardWatchlist").classList.toggle("kpi-active-hit", state.onlyWatchlist);
+      document.getElementById("kpiCardMerged").classList.toggle("kpi-active-merge", state.onlyMerged);
     }
 
     function renderCardView(filtered) {
@@ -369,7 +413,7 @@
         const hits = getHits(item);
         const hasHit = hits.length > 0;
         const primaryUrl = (item.sources && item.sources[0]) ? item.sources[0].url : "#";
-        const topicCls = TOPIC_STYLE[item.topic] || "bg-stone-100 text-stone-700 border-stone-200";
+        const topicCls = TOPIC_STYLE[item.topic] || "bg-slate-800/80 text-slate-300 border-slate-600/50";
         const timeShort = (item.time || "").slice(5) || item.time || "";
         const mergedCount = (item.sources || []).length;
 
@@ -377,23 +421,23 @@
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <div class="flex items-center gap-1.5 flex-wrap">
               ${item.isNew
-                ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md transition ${unread ? "new-badge hover:brightness-95" : "bg-stone-100 text-stone-500 border border-stone-200 hover:bg-stone-200"}">${unread ? "新進 · 點擊已讀" : "已讀"}</button>`
+                ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md transition ${unread ? "new-badge hover:brightness-110" : "bg-slate-800/80 text-slate-400 border border-slate-700 hover:bg-slate-700"}">${unread ? "新進 · 已讀" : "已讀"}</button>`
                 : ""}
               <span class="text-[11px] font-medium px-2 py-0.5 rounded-md border ${topicCls}">${esc(item.topic)}</span>
-              ${mergedCount >= 2 ? `<span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-md">合併 ${mergedCount} 家報導</span>` : ""}
+              ${mergedCount >= 2 ? `<span class="merged-badge text-[11px] px-2 py-0.5 rounded-md">合併 ${mergedCount} 家</span>` : ""}
             </div>
-            <time class="text-[11px] text-stone-500 font-mono tabular-nums">${esc(timeShort)}</time>
+            <time class="text-[11px] text-slate-400 font-mono-tech tabular-nums">${esc(timeShort)}</time>
           </div>
 
-          <h2 class="news-title font-bold tracking-tight ${hasHit ? "text-red-700" : "text-zinc-900"}">
-            <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-4 decoration-1">
-              ${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-red-600 mr-2 align-middle -mt-0.5"></span>' : ""}${highlight(item.title, hits)}
+          <h2 class="news-title font-bold tracking-tight ${hasHit ? "text-rose-200" : "text-slate-50"}">
+            <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-teal-300 transition">
+              ${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-rose-400 mr-2 align-middle -mt-0.5 shadow-[0_0_8px_rgba(251,113,133,0.8)]"></span>' : ""}${highlight(item.title, hits)}
             </a>
           </h2>
 
-          <p class="news-summary text-stone-600">${highlight(item.summary, hits)}</p>
+          <p class="news-summary text-slate-300/90">${highlight(item.summary, hits)}</p>
 
-          <div class="pt-2.5 border-t border-black/5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+          <div class="pt-2.5 border-t border-slate-700/45 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
             <div class="flex flex-wrap gap-1.5 items-center">
               ${(item.tickers || []).length
                 ? (item.tickers || []).map(t => {
@@ -401,10 +445,10 @@
                     const label = TICKER_NAMES[t] ? `${t} ${TICKER_NAMES[t]}` : t;
                     return `<span class="text-[11px] px-2 py-0.5 rounded-md ${isHit ? "watchlist-hit-badge" : "watchlist-miss-badge"}">${esc(label)}</span>`;
                   }).join("")
-                : `<span class="text-[11px] text-stone-400">未標記個股</span>`}
+                : `<span class="text-[11px] text-slate-500">未標記個股</span>`}
             </div>
             <div class="flex flex-wrap gap-1.5 items-center sm:justify-end">
-              ${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] font-medium px-2.5 py-0.5 rounded-full border border-stone-200 bg-white/90 text-stone-700">${esc(s.media)} ↗</a>`).join("")}
+              ${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] font-medium px-2.5 py-0.5 rounded-full border border-slate-600/60 bg-slate-900/70 text-slate-300">${esc(s.media)} ↗</a>`).join("")}
             </div>
           </div>
         </article>`;
@@ -412,32 +456,32 @@
     }
 
     function renderTableView(filtered) {
-      return `<div class="card-surface rounded-2xl overflow-x-auto"><table class="w-full text-left border-collapse">
-        <thead class="bg-stone-50 border-b border-stone-200 text-[11px] font-semibold text-stone-500"><tr>
+      return `<div class="win-shell rounded-2xl overflow-x-auto"><table class="w-full text-left border-collapse">
+        <thead class="bg-slate-950/60 border-b border-slate-700/60 text-[11px] font-semibold text-slate-400"><tr>
           <th class="px-4 py-3 whitespace-nowrap">狀態 / 時間</th>
           <th class="px-4 py-3 min-w-[280px]">合併頭條與摘要</th>
           <th class="px-4 py-3 min-w-[140px]">相關個股</th>
           <th class="px-4 py-3 min-w-[160px]">來源</th>
         </tr></thead>
-        <tbody class="divide-y divide-stone-200/80">${filtered.map(item => {
+        <tbody class="divide-y divide-slate-800/80">${filtered.map(item => {
           const unread = isUnread(item), hits = getHits(item), hasHit = hits.length > 0;
           const primaryUrl = (item.sources && item.sources[0]) ? item.sources[0].url : "#";
-          return `<tr class="${unread ? "item-new" : "bg-white hover:bg-stone-50/70"} transition">
+          return `<tr class="${unread ? "item-new" : "hover:bg-slate-800/45"} transition">
             <td class="px-4 py-3 align-top whitespace-nowrap">
               <div class="flex flex-col gap-1 items-start">
-                ${item.isNew ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md ${unread ? "new-badge" : "bg-stone-100 text-stone-500 border border-stone-200"}">${unread ? "新進" : "已讀"}</button>` : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-100 text-stone-600">${esc(item.topic)}</span>`}
-                <span class="text-[11px] text-stone-500 font-mono">${esc((item.time || "").slice(5))}</span>
-                ${(item.sources || []).length >= 2 ? `<span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 px-1.5 py-0.5 rounded-md">合併 ${item.sources.length} 家</span>` : ""}
+                ${item.isNew ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md ${unread ? "new-badge" : "bg-slate-800 text-slate-400 border border-slate-700"}">${unread ? "新進" : "已讀"}</button>` : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">${esc(item.topic)}</span>`}
+                <span class="text-[11px] text-slate-400 font-mono-tech">${esc((item.time || "").slice(5))}</span>
+                ${(item.sources || []).length >= 2 ? `<span class="merged-badge text-[11px] px-1.5 py-0.5 rounded-md">合併 ${item.sources.length} 家</span>` : ""}
               </div>
             </td>
             <td class="px-4 py-3 align-top space-y-1">
-              <div class="news-title font-bold ${hasHit ? "text-red-700" : "text-zinc-900"}">
-                <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-red-600 mr-1.5"></span>' : ""}${highlight(item.title, hits)}</a>
+              <div class="news-title font-bold ${hasHit ? "text-rose-200" : "text-slate-100"}">
+                <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-teal-300 transition">${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-rose-400 mr-1.5"></span>' : ""}${highlight(item.title, hits)}</a>
               </div>
-              <p class="news-summary text-stone-600">${highlight(item.summary, hits)}</p>
+              <p class="news-summary text-slate-300/90">${highlight(item.summary, hits)}</p>
             </td>
             <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.tickers || []).map(t => `<span class="text-[11px] px-1.5 py-0.5 rounded-md ${state.watchlist.has(String(t).toUpperCase()) ? "watchlist-hit-badge" : "watchlist-miss-badge"}">${esc(t)}</span>`).join("")}</div></td>
-            <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] px-2 py-0.5 rounded-full border border-stone-200 bg-white">${esc(s.media)} ↗</a>`).join("")}</div></td>
+            <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] px-2 py-0.5 rounded-full border border-slate-600/60 bg-slate-900/70 text-slate-300">${esc(s.media)} ↗</a>`).join("")}</div></td>
           </tr>`;
         }).join("")}</tbody></table></div>`;
     }
@@ -454,18 +498,18 @@
 
       document.getElementById("topicPills").innerHTML = TOPICS.map(t => {
         const active = state.topic === t;
-        return `<button type="button" data-topic="${esc(t)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-zinc-900 text-white border-zinc-900 font-semibold" : "bg-stone-50 text-stone-600 border-stone-200 hover:bg-stone-100"}">${esc(t)}</button>`;
+        return `<button type="button" data-topic="${esc(t)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-teal-400 text-slate-950 border-teal-300 font-bold" : "bg-slate-900/70 text-slate-300 border-slate-700/70 hover:bg-slate-800"}">${esc(t)}</button>`;
       }).join("");
       document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => { state.topic = b.dataset.topic; renderAll(); });
 
       document.getElementById("sourcePills").innerHTML = SOURCES.map(s => {
         const active = state.source === s;
-        return `<button type="button" data-source="${esc(s)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-indigo-600 text-white border-indigo-600 font-semibold" : "bg-white text-stone-600 border-stone-200 hover:bg-stone-50"}">${esc(s)}</button>`;
+        return `<button type="button" data-source="${esc(s)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-indigo-500 text-white border-indigo-400 font-semibold" : "bg-slate-900/50 text-slate-400 border-slate-700/70 hover:bg-slate-800 hover:text-slate-200"}">${esc(s)}</button>`;
       }).join("");
       document.querySelectorAll("[data-source]").forEach(b => b.onclick = () => { state.source = b.dataset.source; renderAll(); });
 
       document.getElementById("watchlistTagsContainer").innerHTML = [...state.watchlist].map(c =>
-        `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] watchlist-hit-badge">${esc(c)}${TICKER_NAMES[c] ? ` ${esc(TICKER_NAMES[c])}` : ""}<button type="button" data-rm="${esc(c)}" class="ml-0.5 text-red-400 hover:text-red-700 font-bold">×</button></span>`
+        `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] watchlist-hit-badge">${esc(c)}${TICKER_NAMES[c] ? ` ${esc(TICKER_NAMES[c])}` : ""}<button type="button" data-rm="${esc(c)}" class="ml-0.5 text-rose-300/70 hover:text-white font-bold">×</button></span>`
       ).join("");
       document.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => {
         state.watchlist.delete(b.dataset.rm);
@@ -484,11 +528,11 @@
         return true;
       });
 
-      document.getElementById("resultSummary").textContent = `顯示 ${filtered.length} / ${NEWS_DATA.length} 則新聞`;
+      document.getElementById("resultSummary").textContent = `SHOWING ${filtered.length} / ${NEWS_DATA.length}`;
 
       const container = document.getElementById("newsContainer");
       if (!filtered.length) {
-        container.innerHTML = `<div class="card-surface rounded-2xl p-10 text-center space-y-2"><div class="text-sm font-semibold text-stone-700">目前沒有符合篩選條件的新聞</div><button type="button" id="btnClearFilters" class="text-xs px-3 py-1.5 rounded-lg bg-zinc-900 text-white font-medium hover:bg-zinc-800">重設所有篩選</button></div>`;
+        container.innerHTML = `<div class="win-shell rounded-2xl p-10 text-center space-y-2"><div class="text-sm font-semibold text-slate-300">目前沒有符合篩選條件的新聞</div><button type="button" id="btnClearFilters" class="text-xs px-3 py-1.5 rounded-lg bg-teal-500 text-slate-950 font-bold hover:bg-teal-400">重設所有篩選</button></div>`;
         const btn = document.getElementById("btnClearFilters");
         if (btn) btn.onclick = () => {
           state.topic = "全部"; state.source = "全部"; state.search = "";
@@ -562,7 +606,7 @@
       state.readIds.clear();
       saveSet("gh_tf_read_v1", state.readIds);
       renderAll();
-      toast("已重設黃底標示");
+      toast("已重設未讀標示");
     };
 
     document.getElementById("btnRefresh").onclick = async () => {
@@ -577,7 +621,7 @@
         renderAll();
         toast(`已抓取最新 news.json（${NEWS_DATA.length} 則）`);
       } catch (e) {
-        toast("目前無法讀取遠端 news.json（本機預覽或尚未部署）");
+        toast("尚未偵測到 news.json（請先在 GitHub Actions 執行一次）");
       } finally {
         icon.classList.remove("spin-anim");
       }

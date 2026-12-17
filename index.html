@@ -6,201 +6,245 @@
   <title>每日科技財經頭條與追蹤個股看板</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
       --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
-      --bg-canvas: #f4f3ef;
-      --border-soft: #e6e4dd;
-      --ink-primary: #18181b;
-      --ink-secondary: #57534e;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --bg-base: #090e1a;
+      --surface-panel: rgba(15, 23, 42, 0.78);
+      --surface-card: rgba(17, 26, 46, 0.76);
+      --surface-hover: rgba(25, 37, 64, 0.9);
+      --border-hairline: rgba(148, 163, 184, 0.16);
+      --border-bright: rgba(148, 163, 184, 0.30);
+      --text-main: #f1f5f9;
+      --text-sub: #a8b6cc;
+      --text-dim: #6e809d;
+      /* 新進：科技青藍（取代黃底） */
+      --cyan-bg: rgba(20, 184, 166, 0.11);
+      --cyan-bg-hover: rgba(20, 184, 166, 0.17);
+      --cyan-border: rgba(45, 212, 191, 0.38);
+      --cyan-accent: #2dd4bf;
+      --cyan-text: #5eead4;
+      /* 自選命中：亮珊瑚紅加粗 */
+      --hit-text: #fb7185;
+      --hit-bg: rgba(244, 63, 94, 0.14);
+      --hit-border: rgba(251, 113, 133, 0.40);
+      /* 合併報導：電靛藍 */
+      --merge-text: #a5b4fc;
+      --merge-bg: rgba(99, 102, 241, 0.14);
+      --merge-border: rgba(129, 140, 248, 0.32);
     }
     body {
       font-family: var(--font-sans);
-      background-color: var(--bg-canvas);
-      color: var(--ink-primary);
+      color: var(--text-main);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 20% -5%, rgba(45, 212, 191, 0.10), transparent 60%),
+        radial-gradient(ellipse 65% 40% at 88% 0%, rgba(99, 102, 241, 0.11), transparent 60%);
+      background-attachment: fixed;
       -webkit-font-smoothing: antialiased;
     }
-    /* 新進新聞：柔和明顯的真實黃底 */
+    .font-mono-tech { font-family: var(--font-mono); }
+
+    .win-shell {
+      background: var(--surface-panel);
+      border: 1px solid var(--border-hairline);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+    .card-surface {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .news-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-bright);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.34);
+    }
+    /* 新進新聞：青藍光感底條 */
     .item-new {
-      background-color: #fef9c3 !important;
-      border-color: #facc15 !important;
-      border-left: 4px solid #eab308 !important;
+      background: var(--cyan-bg) !important;
+      border-color: var(--cyan-border) !important;
+      border-left: 3px solid var(--cyan-accent) !important;
+      box-shadow: inset 0 0 24px rgba(45, 212, 191, 0.05);
     }
     .item-new:hover {
-      background-color: #fef08a !important;
+      background: var(--cyan-bg-hover) !important;
     }
-    /* 自選股命中：真實紅字加粗 */
+    /* 自選命中：珊瑚紅加粗 */
     .watchlist-hit-text {
-      color: #dc2626 !important;
+      color: var(--hit-text) !important;
       font-weight: 800 !important;
     }
     .watchlist-hit-badge {
-      background-color: #fef2f2;
-      color: #dc2626;
-      border: 1px solid #fca5a5;
+      background: var(--hit-bg);
+      color: var(--hit-text);
+      border: 1px solid var(--hit-border);
       font-weight: 700;
     }
     .watchlist-miss-badge {
-      background-color: #f5f5f4;
-      color: #57534e;
-      border: 1px solid #e7e5e4;
+      background: rgba(148, 163, 184, 0.10);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.18);
       font-weight: 500;
     }
     .new-badge {
-      background-color: #fde047;
-      color: #713f12;
-      border: 1px solid #eab308;
+      background: rgba(45, 212, 191, 0.18);
+      color: var(--cyan-text);
+      border: 1px solid rgba(45, 212, 191, 0.45);
       font-weight: 700;
     }
-    .card-surface {
-      background-color: #ffffff;
-      border: 1px solid var(--border-soft);
-      box-shadow: 0 1px 2px rgba(24, 24, 27, 0.04);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
-    }
-    .news-card:hover {
-      box-shadow: 0 6px 18px rgba(24, 24, 27, 0.07);
-      border-color: #d6d3cb;
+    .merged-badge {
+      background: var(--merge-bg);
+      color: var(--merge-text);
+      border: 1px solid var(--merge-border);
+      font-weight: 600;
     }
     .kpi-card {
-      transition: all 0.16s ease;
+      transition: all 0.15s ease;
       cursor: pointer;
     }
     .kpi-card:hover {
       transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(24, 24, 27, 0.06);
+      border-color: var(--border-bright);
     }
-    .kpi-active {
-      box-shadow: 0 0 0 2px #18181b;
-    }
-    .kpi-active-amber {
-      box-shadow: 0 0 0 2px #ca8a04;
-    }
-    .kpi-active-red {
-      box-shadow: 0 0 0 2px #dc2626;
-    }
-    .kpi-active-indigo {
-      box-shadow: 0 0 0 2px #4f46e5;
-    }
+    .kpi-active { box-shadow: 0 0 0 1.5px #e2e8f0; }
+    .kpi-active-cyan { box-shadow: 0 0 0 1.5px #2dd4bf; }
+    .kpi-active-hit { box-shadow: 0 0 0 1.5px #fb7185; }
+    .kpi-active-merge { box-shadow: 0 0 0 1.5px #818cf8; }
+
     /* 字級切換 */
     .fz-sm .news-title { font-size: 0.95rem; line-height: 1.48; }
-    .fz-sm .news-summary { font-size: 0.8125rem; line-height: 1.62; }
+    .fz-sm .news-summary { font-size: 0.8125rem; line-height: 1.65; }
     .fz-md .news-title { font-size: 1.0625rem; line-height: 1.48; }
     .fz-md .news-summary { font-size: 0.895rem; line-height: 1.68; }
     .fz-lg .news-title { font-size: 1.2rem; line-height: 1.46; }
     .fz-lg .news-summary { font-size: 1rem; line-height: 1.72; }
 
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
     .spin-anim { animation: spin 0.7s linear infinite; }
+    .live-dot { animation: pulseDot 2s ease-in-out infinite; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .toast { transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
-    .source-chip {
-      transition: all 0.14s ease;
-    }
+    .source-chip { transition: all 0.14s ease; }
     .source-chip:hover {
-      background-color: #18181b;
-      color: #ffffff;
-      border-color: #18181b;
+      background: rgba(45, 212, 191, 0.18);
+      color: #5eead4;
+      border-color: rgba(45, 212, 191, 0.5);
     }
+    input::placeholder { color: #64748b; }
   </style>
 </head>
 <body class="min-h-screen fz-md">
-  <div class="max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-7 space-y-4">
+  <div class="max-w-5xl mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-3.5">
 
-    <!-- 頂部品牌標題與操作列 -->
-    <header class="card-surface rounded-2xl p-4 sm:p-6 space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-        <div class="space-y-1.5">
-          <div class="flex items-center gap-2.5 flex-wrap">
-            <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-900">
-              科技財經頭條看板
-            </h1>
-            <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              24H 自動更新
-            </span>
-          </div>
-          <p class="text-xs text-stone-500 leading-relaxed">
-            鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・Google 新聞
-            <span class="mx-1.5 text-stone-300">|</span>
-            更新時間：<strong id="lastUpdatedText" class="text-stone-700 font-semibold">--</strong>
-          </p>
+    <!-- 科技視窗外框 Header -->
+    <header class="win-shell rounded-2xl overflow-hidden">
+      <!-- 視窗頂列 Chrome -->
+      <div class="flex items-center justify-between px-4 py-2.5 border-b border-slate-700/50 bg-slate-950/50">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-500/70"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-teal-400/85"></span>
+          <span class="ml-2 text-[11px] font-mono-tech text-slate-400 tracking-wide">MARKET.FEED // 24H-MONITOR</span>
         </div>
-
-        <div class="flex items-center gap-2 flex-wrap shrink-0">
-          <button id="btnRefresh" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 active:scale-[0.98] text-white text-sm font-semibold shadow-sm transition">
-            <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-            </svg>
-            <span>手動更新</span>
-          </button>
-          <button id="btnMarkAllRead" type="button" class="px-3 py-2 rounded-xl bg-white hover:bg-stone-50 border border-stone-200 text-stone-700 text-xs sm:text-sm font-medium transition">
-            全部已讀
-          </button>
-          <button id="btnResetNew" type="button" class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-900 text-xs sm:text-sm font-medium transition">
-            重設黃底
-          </button>
+        <div class="flex items-center gap-2 text-[11px] font-mono-tech text-teal-300">
+          <span class="w-1.5 h-1.5 rounded-full bg-teal-400 live-dot"></span>
+          <span>SYNC <span id="lastUpdatedText" class="text-slate-200">--</span></span>
         </div>
       </div>
 
-      <!-- 4 個可點擊篩選的 KPI 卡片 -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
-        <button id="kpiCardAll" type="button" class="kpi-card text-left rounded-xl bg-stone-50 border border-stone-200/90 px-3.5 py-2.5">
-          <div class="text-[11px] font-medium text-stone-500">合併後頭條</div>
-          <div id="kpiTotal" class="text-2xl font-bold text-zinc-900 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardNew" type="button" class="kpi-card text-left rounded-xl bg-yellow-100/75 border border-yellow-300/90 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-amber-900">新進未讀（黃底）</div>
-          <div id="kpiNew" class="text-2xl font-bold text-amber-900 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardWatchlist" type="button" class="kpi-card text-left rounded-xl bg-red-50/90 border border-red-200 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-red-700">自選命中（紅字）</div>
-          <div id="kpiWatchlist" class="text-2xl font-bold text-red-600 mt-0.5 tabular-nums">0</div>
-        </button>
-        <button id="kpiCardMerged" type="button" class="kpi-card text-left rounded-xl bg-indigo-50/80 border border-indigo-200 px-3.5 py-2.5">
-          <div class="text-[11px] font-semibold text-indigo-700">多媒體合併報導</div>
-          <div id="kpiMerged" class="text-2xl font-bold text-indigo-900 mt-0.5 tabular-nums">0</div>
-        </button>
+      <div class="p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3.5">
+          <div class="space-y-1">
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-slate-50">
+              科技財經頭條看板
+            </h1>
+            <p class="text-xs text-slate-400">
+              鉅亨網・中央社・自由財經・經濟日報・工商時報・科技新報・ETtoday・Google 新聞
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap shrink-0">
+            <button id="btnRefresh" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 active:scale-[0.98] text-slate-950 text-sm font-bold shadow-sm transition">
+              <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              <span>手動更新</span>
+            </button>
+            <button id="btnMarkAllRead" type="button" class="px-3 py-2 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-600/50 text-slate-200 text-xs sm:text-sm font-medium transition">
+              全部已讀
+            </button>
+            <button id="btnResetNew" type="button" class="px-3 py-2 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 border border-teal-400/35 text-teal-300 text-xs sm:text-sm font-medium transition">
+              重設未讀
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 個可點擊篩選的 KPI 視窗 -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <button id="kpiCardAll" type="button" class="kpi-card text-left rounded-xl bg-slate-900/75 border border-slate-700/60 px-3.5 py-2.5">
+            <div class="text-[11px] font-medium text-slate-400">合併後頭條</div>
+            <div id="kpiTotal" class="text-2xl font-bold font-mono-tech text-slate-50 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardNew" type="button" class="kpi-card text-left rounded-xl bg-teal-500/10 border border-teal-400/35 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-teal-300">新進未讀（青藍）</div>
+            <div id="kpiNew" class="text-2xl font-bold font-mono-tech text-teal-300 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardWatchlist" type="button" class="kpi-card text-left rounded-xl bg-rose-500/10 border border-rose-400/35 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-rose-300">自選命中（珊瑚紅）</div>
+            <div id="kpiWatchlist" class="text-2xl font-bold font-mono-tech text-rose-400 mt-0.5 tabular-nums">0</div>
+          </button>
+          <button id="kpiCardMerged" type="button" class="kpi-card text-left rounded-xl bg-indigo-500/10 border border-indigo-400/30 px-3.5 py-2.5">
+            <div class="text-[11px] font-semibold text-indigo-300">多媒體合併列</div>
+            <div id="kpiMerged" class="text-2xl font-bold font-mono-tech text-indigo-300 mt-0.5 tabular-nums">0</div>
+          </button>
+        </div>
       </div>
     </header>
 
     <!-- 精簡自選股追蹤列（可展開管理） -->
-    <section class="card-surface rounded-2xl px-4 py-3 space-y-3">
+    <section class="win-shell rounded-2xl px-4 py-3 space-y-3">
       <div class="flex flex-col md:flex-row md:items-center gap-2.5 justify-between">
         <div class="flex items-center gap-2 shrink-0">
-          <span class="w-2 h-2 rounded-full bg-red-500"></span>
-          <span class="text-sm font-bold text-zinc-900">自選追蹤</span>
-          <span id="watchlistCountPill" class="text-[11px] px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 font-semibold tabular-nums">102 檔</span>
-          <span class="hidden sm:inline text-xs text-stone-400">命中自動<span class="watchlist-hit-text">標紅加粗</span></span>
+          <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+          <span class="text-sm font-bold text-slate-100">自選追蹤</span>
+          <span id="watchlistCountPill" class="text-[11px] font-mono-tech px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/35 font-semibold tabular-nums">102 檔</span>
+          <span class="hidden sm:inline text-xs text-slate-500">命中<span class="watchlist-hit-text">標紅加粗</span></span>
         </div>
         <div class="flex items-center gap-2 flex-1 md:max-w-lg md:justify-end">
-          <input id="inputWatchlist" type="text" placeholder="新增代號：2330 7765 PANW（空白或逗號分隔）" class="flex-1 min-w-0 px-3 py-1.5 rounded-xl border border-stone-300 bg-stone-50/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-red-200 focus:border-red-400 text-sm transition" />
-          <button id="btnAddWatchlist" type="button" class="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs sm:text-sm font-semibold shrink-0 transition">加入</button>
-          <button id="btnToggleWatchlistDrawer" type="button" class="px-3 py-1.5 rounded-xl border border-stone-200 hover:bg-stone-50 text-stone-700 text-xs sm:text-sm font-medium shrink-0 transition">管理清單</button>
+          <input id="inputWatchlist" type="text" placeholder="輸入代號：2330 7765 PANW（空白或逗號分隔）" class="flex-1 min-w-0 px-3 py-1.5 rounded-xl border border-slate-700/80 bg-slate-950/60 text-slate-100 focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-rose-500/30 focus:border-rose-400/60 text-sm transition" />
+          <button id="btnAddWatchlist" type="button" class="px-3.5 py-1.5 rounded-xl bg-rose-500 hover:bg-rose-400 text-white text-xs sm:text-sm font-semibold shrink-0 transition">加入</button>
+          <button id="btnToggleWatchlistDrawer" type="button" class="px-3 py-1.5 rounded-xl border border-slate-700 bg-slate-800/70 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-medium shrink-0 transition">管理清單</button>
         </div>
       </div>
 
-      <div id="watchlistDrawer" class="hidden pt-3 border-t border-stone-100 space-y-2.5">
+      <div id="watchlistDrawer" class="hidden pt-3 border-t border-slate-700/50 space-y-2.5">
         <div class="flex items-center gap-2 flex-wrap text-xs">
-          <button id="btnOnlyCyber" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-red-50 hover:text-red-700 border border-stone-200 font-medium transition">僅資安股（台10＋美6）</button>
-          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 border border-stone-200 font-medium transition">恢復預設 102 檔</button>
-          <button id="btnClearWatchlist" type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-rose-50 hover:text-rose-700 border border-stone-200 font-medium transition">清空自選</button>
+          <button id="btnOnlyCyber" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">僅資安股（台10＋美6）</button>
+          <button id="btnRestoreDefault" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 font-medium transition">恢復預設 102 檔</button>
+          <button id="btnClearWatchlist" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-rose-500/20 hover:text-rose-300 border border-slate-700 text-slate-300 font-medium transition">清空自選</button>
         </div>
         <div id="watchlistTagsContainer" class="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1"></div>
       </div>
     </section>
 
     <!-- 搜尋、閱讀偏好與分類篩選 -->
-    <section class="card-surface rounded-2xl p-3.5 sm:p-4 space-y-3">
+    <section class="win-shell rounded-2xl p-3.5 sm:p-4 space-y-3">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-2.5">
         <div class="relative flex-1 md:max-w-sm">
-          <svg class="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
-          <input id="inputSearch" type="text" placeholder="搜尋標題、摘要、個股代號或媒體..." class="w-full pl-9 pr-3 py-1.5 rounded-xl border border-stone-200 bg-stone-50/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-200 focus:border-zinc-400 text-sm transition" />
+          <input id="inputSearch" type="text" placeholder="搜尋標題、摘要、代號或媒體..." class="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-700/80 bg-slate-950/60 text-slate-100 focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-400/60 text-sm transition" />
         </div>
 
         <div class="flex items-center gap-2 flex-wrap justify-between md:justify-end">
@@ -209,13 +253,13 @@
             <button id="toggleOnlyWatchlist" type="button" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition">自選</button>
             <button id="toggleOnlyMerged" type="button" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition">合併</button>
           </div>
-          <div class="flex items-center gap-1.5 pl-2 border-l border-stone-200">
-            <div class="inline-flex rounded-lg bg-stone-100 p-0.5 border border-stone-200/80" title="字體大小">
+          <div class="flex items-center gap-1.5 pl-2 border-l border-slate-700/70">
+            <div class="inline-flex rounded-lg bg-slate-950/70 p-0.5 border border-slate-700/70" title="字體大小">
               <button type="button" data-fz="fz-sm" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">小</button>
               <button type="button" data-fz="fz-md" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">中</button>
               <button type="button" data-fz="fz-lg" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">大</button>
             </div>
-            <div class="inline-flex rounded-lg bg-stone-100 p-0.5 border border-stone-200/80" title="檢視模式">
+            <div class="inline-flex rounded-lg bg-slate-950/70 p-0.5 border border-slate-700/70" title="檢視模式">
               <button type="button" data-view="card" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">卡片</button>
               <button type="button" data-view="table" class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition">表格</button>
             </div>
@@ -223,24 +267,24 @@
         </div>
       </div>
 
-      <div class="space-y-2 pt-2 border-t border-stone-100">
+      <div class="space-y-2 pt-2 border-t border-slate-700/50">
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-          <span class="text-[11px] font-medium text-stone-400 shrink-0 w-9">領域</span>
+          <span class="text-[11px] font-medium text-slate-500 shrink-0 w-9">領域</span>
           <div id="topicPills" class="flex gap-1.5"></div>
         </div>
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-          <span class="text-[11px] font-medium text-stone-400 shrink-0 w-9">來源</span>
+          <span class="text-[11px] font-medium text-slate-500 shrink-0 w-9">來源</span>
           <div id="sourcePills" class="flex gap-1.5"></div>
         </div>
       </div>
     </section>
 
     <!-- 結果計數列 -->
-    <div class="flex items-center justify-between px-1 text-xs text-stone-500">
-      <div id="resultSummary">顯示 0 則新聞</div>
+    <div class="flex items-center justify-between px-1 text-xs text-slate-400">
+      <div id="resultSummary" class="font-mono-tech">0 / 0</div>
       <div class="flex items-center gap-3">
-        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-yellow-200 border border-yellow-500 inline-block"></span>新進</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-red-600 inline-block"></span>自選股命中</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-teal-400/30 border border-teal-400 inline-block"></span>新進</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-400 inline-block"></span>自選股命中</span>
       </div>
     </div>
 
@@ -249,12 +293,172 @@
   </div>
 
   <!-- Toast 通知 -->
-  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 bg-zinc-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg">
+  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 bg-slate-900 border border-teal-400/40 text-teal-100 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-2xl">
     <span id="toastText"></span>
   </div>
 
   <script>
-    const INITIAL_PAYLOAD = {"updatedAt": "2026/12/17 17:32:30", "count": 80, "news": [{"id": "72208e6ca4ac", "title": "央行升息半碼、房市管制再放寬！第2戶房貸成數解禁、豪宅線調高千萬元", "summary": "央行升息半碼、房市管制再放寬！第2戶房貸成數解禁、豪宅線調高千萬元 Yahoo股市", "topic": "總經／匯率／加密", "time": "2026-12-17 17:26", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPeXVJUEE5djNydWk5SmY2VmVVSTJpaDFtVi1jcTY1b2ViekdpQkJrOG9ib1NBbzlIMVlIbWpzU3c0SElxNjRyM2tTSUV6aUZWOTVVcjBSa2hmRVhOc2tNcnhzTnNoemlJSTZhVS02M3IzTlNwLVMzOGdnZk96NFotNTM3TEE4ek1rRXl6TWVOQWRqVVBhTk5CTFJOX3BuYjY5M3VubGVpbm9ObnJxX20zU3VGVnNzcjNCNHM4c1RzN1JEOTZRbGY3bGdQMFBXS0NEaVh2SE1scWpIU0tTajRUU0xSUDhULVJTTnZzNWMwcUlxUWJoekdhTGZ0OFJXV1Z0NU5wWGtqYXZZamJaR3pHVndPTmdaX0VvNkNFTnNqXzAweHFxLXUzUkJyLThmTzZidkhaTUFnbnJPXzhLaEl6cVYxYm1DYUtJVGF1VExmcGZYNWtuUkItTFdqX214TG9GaWVLYktLeHFsaFRSeHhkdnlMS3pYeFd0MWxYVEVzTG5CRzRqaGU5TmpzMWZIVWZJQ0hpT3A0c2htR2tULTBkWmlYb20wVHktbEN1MEc3NXYtMUNDTXkzMGRldHAtUjdHT3JNUDdid0FQV2t2S1E3WHdYMFZsVmhyUXJqSQ?oc=5"}, {"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82OXp2SjltWnBHaE1DVkZ3X05fUmxnSWZUMnU0OS11Vk45ckRBTnhtVUFhZjVUUVQzSGczal9jbjBJY2tfMldfSjlhbF9qY1ZFTEs2dWNXX3gzUW00bmtwcmIxcmRseVdRTWh3OW43RXFLWjVfLVFBaXNmY0ItQlE?oc=5"}]}, {"id": "b66558408fe1", "title": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描", "summary": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描 Yahoo股市", "topic": "光通訊／衛星／機器人", "time": "2026-12-17 17:24", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5"}]}, {"id": "c7d26d14d59e", "title": "雪佛龍鎖定 AI 用電商機，與微軟簽下 20 年購電協議", "summary": "AI 資料中心龐大的用電需求，吸引傳統石油巨頭跨足電力市場。美國石油巨頭雪佛龍宣布，旗下全資子公司 Energ […]", "topic": "AI／半導體", "time": "2026-12-17 17:23", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/chevron-ai-power-microsoft-20-year-ppa/"}]}, {"id": "9cbfa4b6862b", "title": "鴻佰傳近百片輝達晶片遭竊 鴻海震怒說話了", "summary": "鴻海（2317）旗下鴻佰科技傳出新竹湖口廠近百片輝達（NVIDIA）晶片遭竊，疑有主管及員工涉案。對此，鴻海今天發出聲明表示，公司發現異常後，第一時間主動向警方報案，相關...…", "topic": "AI／半導體", "time": "2026-12-17 17:23", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675993"}]}, {"id": "183aaedca0b7", "title": "捷安特輸美卡關近15個月終解禁 勞動部：持續推動2措施", "summary": "針對近日媒體報導，捷安特製造商在卡關近15個月後，已全面恢復輸美，勞動部今（17）日回應表示，勞動部今（115）年2月發布「企業防制強迫勞動參考指引」，協助企業強化供應鏈...…", "topic": "台股盤勢", "time": "2026-12-17 17:21", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675976"}]}, {"id": "fcc6f6451cdf", "title": "靠童年興趣賺翻！姊妹打造這副業「僅1年進帳1120萬」 成功心路曝光", "summary": "〔財經頻道／綜合報導〕一門原本只是為了延續童年興趣的副業，意外成為足以支撐生活的事業。美國一對姊妹從小熱衷收集迪士尼徽章，長大後重新拾起收藏興趣，進而在直播購物平台販售復古迪士尼徽章。兩人創立品...…", "topic": "台股盤勢", "time": "2026-12-17 17:18", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675901"}]}, {"id": "718ef3acb823", "title": "央行升息半碼 千萬房貸每月多付653元！專家：不利中南部買氣", "summary": "央行升息半碼 千萬房貸每月多付653元！專家：不利中南部買氣 Yahoo股市", "topic": "總經／匯率／加密", "time": "2026-12-17 17:11", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPLTVGUWVTNVBfVnoyRDAzX2R1dEx1M29qdzViMTNGNVlsVVRhWGRaN0ZZdEd6X25hendtRlp3RGh0RUlRTXpuLVFZNU1QNEJwbUdyeDZZRGxCWUg3eXlCRHZQdlJxdWN4cndxRXZmZGxWdnZHNDZGeHhKLXVzazF5V2FaeHZjY05TSFNwaF9qMk9ESkUxRXdzelJrQ211NEFWdU5mTkZvYXJSa3pwT2NSY1RlaHdXSHo4dV9wRnk0NXNKSXRNNjA4NGNWS2w0TGZUN3c1dTJtNkZjWjdEZEo2dERSUXdZaW5PYzJFTms4dzNMMXdzOFRmYkZMUF9TUTJ1NnJPVXU1cW9hSGZydklrSlktU21mem9xdkxfNm1qWDZrUlZ5dzN5dDlVUHYxUHY5a05DSWkyQWQ1d2dlZUdDaXlHdjhFX1Jlam1EcWZCWU0wN3N3VW53Zi1zX2xHOWMyR2VWd3ZseURJVU9Tb1l3SFBVaVhoZ1BxZFpYY0F4NVNHdzNkR3VNeXRPQlpsYTdJam9hTGFiSVQ?oc=5"}]}, {"id": "2b125b0eca08", "title": "輝達整頓Neocloud 林憲銘曝緯創影響程度", "summary": "市場關注輝達（NVIDIA）研擬調整Neocloud（新興雲端服務商）管理方式，恐牽動台灣人工智慧（AI）伺服器供應鏈。緯創（3231）董事長林憲銘今天表示，旗下東南亞N...…", "topic": "AI／半導體", "time": "2026-12-17 17:11", "isNew": true, "tickers": ["1303"], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675973"}]}, {"id": "d0741637b1d0", "title": "央行理監事會》升息半碼、調整選擇性信用管制措施 楊金龍：我這次也不是Mr. Surprise", "summary": "央行理監事會》升息半碼、調整選擇性信用管制措施 楊金龍：我這次也不是Mr. Surprise 財訊", "topic": "總經／匯率／加密", "time": "2026-12-17 17:08", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GcFVndlcxWHZXcGJkNklpWHcxaXZKaFhRTlBISnZRVkk5Zl9ucTdSdDM1QTJ0S05sS1p3UktBNEpUQkRqNWlNaEhvWlRINHo1Q2g1RERidldRQXlIQklHRkxVdDVMS3pnbWVubG0xODFQcnQyaXotRnZoWQ?oc=5"}]}, {"id": "0c3ef6841946", "title": "央行大幅鬆綁房市管制！取消第2戶貸款成數上限、放寬高價住宅門檻", "summary": "中央銀行今天宣布第三度鬆綁選擇性信用管制措施，理事一致同意，自12月18日起，取消自然人第2戶購屋貸款成數上限，並將公司法人購屋、高價住宅、第3戶以上購屋及餘屋貸款成數上...…", "topic": "總經／匯率／加密", "time": "2026-12-17 17:07", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675967"}, {"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obk02c2xpdEdhbUt3RW5CRXI3emY1VDlrLUVMQkFURUhObVR0T3c1YURDSjZXNkxNQ0k4RlR3eGlHd1ItMjFPZjRybnVRbVN5OGc5OXBoSW0?oc=5"}]}, {"id": "4c474a11412f", "title": "快訊／央行拍板「升息半碼」！終結利率連10凍 第2、3戶房貸管制同步鬆綁", "summary": "快訊／央行拍板「升息半碼」！終結利率連10凍 第2、3戶房貸管制同步鬆綁 Yahoo股市", "topic": "總經／匯率／加密", "time": "2026-12-17 17:05", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNy1LdUc2ZWl1ejVHTlFtQ21JMVY1RnRJeHNnaGhoTmJ4bm9xQTJBMThOQjNfbDRRZExBWlBEMUlkQmRGQ2ZzcHhobGdaLXN4YkdmOENrakg0RFFSdjhGd2ppTkZjLWpjNlVSS2dDbDNvZ084UGs4MGpIWGxkXzlwTzZvYnNlaFBKckpncUhwcjM5TVZiU05WZjJDcDNkSDRqMllnd251bDJmNGR5d1ExaHpFaXJSRFRjSGJqcERHd3hHX083S01Rc3FkOU92Y01UejREUDJfMExQOHRqZmxGTFI1V3lvXzA5TF84T0wxdlMyTWJ0cmhMSkpJcVJ2V3Q4SUFNel9ySW1YSkd5WmtJTEwyaDBGaVVfZnZSM0V2QVBsWnpnTlI3WWtWMUw2cTc3?oc=5"}, {"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVlBlMjVDOUNmNF9welRyQ001aFViWmtaNXdGS1BEX0ZnRWdxY0M1OXR5U2ZNMll4UFRfNDV4WGtqcnJxUXpmaW03ck1IeUY2RHAtUXlBRWt0NEo3MUQ4MXVpeVZkNEdRcXBLb0lKbkM5MVNDdHBzMGhmNWc3M3BSaG15S2xwZXlFVDZYWXlWN0xvZVNqNk4zYzdWdW43WkJfemdnTVlqZFFEMzhlT3NHNzV2eEhESldTdVhGYU90TjRwT0x3MVdObE05MTR0d1pzMnpWanRoYnJ0VC0xU3cxNmE4ay1PR0llRnB4NGcxTkdlX1ZIOXE1WFBucjIxaTM1OC1MQUpURHJmdlh2YnljSnhwRDhqal9GT0pneXl2RkE4WjY2ZjY5Q05vVTdKRTRDWTNzS0Z3?oc=5"}]}, {"id": "461c54f465e4", "title": "英國測試數位駕照驗證機制，結合民間驗證服務業者規畫2027年推出", "summary": "新聞 英國政府數位服務局（Government Digital Service，GDS）周三 公布數位駕照驗證機制的測試進展 ，與駕駛人及車輛牌照管理局（DVLA）共同開發的數位駕照，規畫於2027年開始推出。除了證明民眾的駕駛資格，英國政府推動的數位駕照也可作為日常生活中的身分及年齡證明，英國政府為此與民間數位驗證服務（Digital Verification Services，DVS）業者合作，測試數位駕照的資料分享及驗證機制。 英…", "topic": "台股盤勢", "time": "2026-12-17 17:01", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181452"}]}, {"id": "2b972e11630c", "title": "全球供應鏈大洗牌！瑞銀看好「這國」先進製造 同步警示地緣政治風險", "summary": "全球供應鏈大洗牌！瑞銀看好「這國」先進製造 同步警示地緣政治風險 鉅亨網", "topic": "台股盤勢", "time": "2026-12-17 17:01", "isNew": true, "tickers": [], "sources": [{"media": "鉅亨網", "category": "鉅亨網", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOUjdqUWFrTUFqT1FPaXRrYmtvLVlaRHlrb0ltY2FlYjZ4b1J0QVZLLWVXNWRWMjQwUjJTaVRXOWl3TnFUUzlMVHFMTmgtN0k?oc=5"}]}, {"id": "490af75efe6e", "title": "台灣央行升息半碼並大幅鬆綁房市管制，刪除第 2 戶購屋貸款之貸款成數上限", "summary": "台灣央行升息半碼並大幅鬆綁房市管制，刪除第 2 戶購屋貸款之貸款成數上限 鏈新聞 ABMedia", "topic": "總經／匯率／加密", "time": "2026-12-17 16:58", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFLVRqWkhYcGlmLXQ0Q2Z5MUg1SXB4eUZ3ZGloTmFtd3U2SjNDTnJIbXF5SUROckRZVjR0WC1GMjA0Rm1GLXFQWm9Tb2RTSElKYmlQZk9MWVBYZUt1eFVlZQ?oc=5"}]}, {"id": "6d49f028e2dc", "title": "結束連10凍！央行決議升息半碼 重貼現率寫18年新高", "summary": "中央銀行今日召開第四季理監事會議，在國內通膨連續7個月高於2%警戒線、經濟成長動能強勁下，為抑制通膨預期，理事一致同意決議升息半碼（0.125個百分點），結束「連10凍」...…", "topic": "總經／匯率／加密", "time": "2026-12-17 16:58", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675952"}, {"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4MW5idEJoZEFuNEt1YldpMUZoWkptQWVOejdzN19DU1E0cnhNWWFYZDU1SEVUXzVOX2RNcVV1a3B3NE5vU0o3dk85M1I5b2Q5bFFyZmFBM20?oc=5"}]}, {"id": "a59c4a71aeb6", "title": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」", "summary": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」 鉅亨網", "topic": "總經／匯率／加密", "time": "2026-12-17 16:57", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mYU1OODdDSlIzWTRHRlR3N044ajh4RC1zdWd0ZDY1VGpNeUdtdERzR0ZiWFUxdGx3U3Bmek5nTkUyWGhuTkhmUzBDQTRJMG8?oc=5"}]}, {"id": "8781d9d16eab", "title": "凱基銀打6星級私銀旗艦中心 明年擬進軍港、星高資產市場", "summary": "台灣高資產財富管理市場商機蓬勃，凱基銀行積極拓展私人銀行業務已見初步成果，不但1年來客戶數大幅成長了85%、新開辦高雄亞灣資產管理專區業務，資產管理規模已突破500億元，...…", "topic": "台股盤勢", "time": "2026-12-17 16:57", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675937"}]}, {"id": "523104699383", "title": "央行「一手升息、一手鬆綁房市管制」！第2戶房貸取消成數上限4大新制明上路- 金融", "summary": "央行「一手升息、一手鬆綁房市管制」！第2戶房貸取消成數上限4大新制明上路- 金融 工商時報", "topic": "總經／匯率／加密", "time": "2026-12-17 16:57", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0dUZYX3hEeElBanJDWU5aWnk2ZmpzcVFFVTBZdkQ0ZWNUeTQ2dm5QSjZLbS1KSWt1S2c3M3JhczFnOHYzaDBGd1FiR2psRlJYZTZnVlNZT2tYdlFkcHJv?oc=5"}]}, {"id": "cd21392f8889", "title": "央行理監事會議》升息半碼終結連10凍！房市4大鬆綁 取消第二戶房貸成數上限", "summary": "央行理監事會議》升息半碼終結連10凍！房市4大鬆綁 取消第二戶房貸成數上限 Newtalk新聞", "topic": "總經／匯率／加密", "time": "2026-12-17 16:56", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wTTRMWWg0NzA5R192WXF6OEVSbEx0X2ozSGdGRXQzenZIT3pjV2RBX1hfVWpsYUQwWUsxc1BIb09LLVNFX3duNS1oN0Fha1Q1S3d1OF9NcTVnOUU?oc=5"}]}, {"id": "69f7abf94d18", "title": "台股V型反攻！野村投信看中長期正報酬機率高", "summary": "台股上演大逆轉！昨（16）日盤中跌破前低，一度下探3萬4847.88點，隨後由黑翻紅，終場自低點拉抬超過2000點，散戶莫不跌破眼鏡，今（17）日延續反攻氣勢，再度大漲1...…", "topic": "台股盤勢", "time": "2026-12-17 16:55", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675917"}]}, {"id": "dc49edb83de9", "title": "乾杯集團啟動米食新品牌計劃 老乾杯部分門市將轉型為「燒肉定食店」", "summary": "乾杯（1269）集團攜手日本京都百年米舖「八代目儀兵衛」共同開發「台灣限定米」，乾杯集團並宣布啟動三階段「NEW米食計畫」，搶攻米食市場。 乾杯集團董事長平出莊司表示...…", "topic": "台股盤勢", "time": "2026-12-17 16:55", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675912"}]}, {"id": "333f5c14a623", "title": "星宇航空榮獲TCSA永續報告書白金獎、蟬聯ESG交通運輸永續金獎", "summary": "〔財經頻道／綜合報導〕星宇航空持續深化企業永續發展，再獲專業評審肯定！於2026年第十九屆TCSA台灣企業永續獎中，榮獲最高等級「永續報告書白金獎」，創下永續報告書獎項新佳績；同時，亦連續第二年...…", "topic": "台股盤勢", "time": "2026-12-17 16:55", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675948"}]}, {"id": "a841865350f5", "title": "快訊／央行宣布升息半碼！刪除第2戶貸款成數、豪宅門檻也提高", "summary": "快訊／央行宣布升息半碼！刪除第2戶貸款成數、豪宅門檻也提高 TVBS新聞", "topic": "總經／匯率／加密", "time": "2026-12-17 16:55", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UnY2Zk8xMXRKZU5nbWhGbW5KZENuVXhYWjhQWFlYV1lyUmxaTm1oVWNqVHAySjJzUTJzdXp0cllDNW5wV2pqTlh6OExEUU0?oc=5"}]}, {"id": "e548a72c2bcd", "title": "利率連10凍止步！央行睽違3年首升半碼 放寬第2、3戶房貸成數", "summary": "利率連10凍止步！央行睽違3年首升半碼 放寬第2、3戶房貸成數 ETtoday財經雲", "topic": "總經／匯率／加密", "time": "2026-12-17 16:54", "isNew": true, "tickers": [], "sources": [{"media": "ETtoday", "category": "ETtoday", "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWXp6cU5ibGxPUkNBV2FCV2luTGVEaFEwNEl0STlVQWZ3bUR5bS0xYngtdFZJTHBtM2FzRnJ2WFgyRG14dGV1R1kwWE52cE1TMWfSAVBBVV95cUxOQU9FUjE3X3g3Wl9pY3pheEplXzhINUtlZDVvZW9GNFU0bDltbWJzc2VMcjdyT2Z0QU5GVmJFNjVFaGFLT09WMURUYjJGbnhBTw?oc=5"}, {"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWOEpjcjg5dDU4SVExcjBEVzJiTVV2Ui1wUFdTbzhZYlQ4T2JSUHlBR3A1enNDNkhhc3Q1X05tcHo1cDYzcHNkVnEyLXZMMHBUZm9Hazd4WnZNUW85aGhvSkFBRFlodDdwLVI2R3lB?oc=5"}]}, {"id": "236f29a29145", "title": "央行Q4理事會宣布預防性升息半碼、利率創18年新高- 金融", "summary": "央行Q4理事會宣布預防性升息半碼、利率創18年新高- 金融 工商時報", "topic": "總經／匯率／加密", "time": "2026-12-17 16:52", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EdFFDRTNDc3hpcU9ZVTRwQlhyR3J2Q1g5Ykd3TE1HTTRydzRTRUVXN3RmcXBTcFNJU2x5OG56WVNFdEVsYW45bjVwc2hLQ2pwMVA4Y0IzOGQ1YU15aUtz?oc=5"}]}, {"id": "e79363dae799", "title": "〈港股盤後〉恒指跌0.38% 科指微跌 存儲、光通信與AI大模型概念逆勢走高", "summary": "〈港股盤後〉恒指跌0.38% 科指微跌 存儲、光通信與AI大模型概念逆勢走高 鉅亨網", "topic": "AI／半導體", "time": "2026-12-17 16:51", "isNew": true, "tickers": [], "sources": [{"media": "鉅亨網", "category": "鉅亨網", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14dGdCalRZV3hhTEhqSE82QnVUeGkyMm9KcWtpQWM5T2Q4Nkx5elp0aWpGakFaRFhwbE5Kc2VkSFZWVGY2eHQ4aEZwTUMteFk?oc=5"}]}, {"id": "40c93625c230", "title": "72萬股東皮繃緊！台股暴漲1400點 外資卻連7天狂倒「這檔」9.11萬張", "summary": "〔財經頻道／綜合報導〕受美科技股強彈，週三費半大漲近6%，台股週四（17日）在台積電掌兵權下，逾1500家齊揚下，指數開高收高，終場大漲1400點，外資賣超96.22億元，而擁有逾72萬股東的凱...…", "topic": "AI／半導體", "time": "2026-12-17 16:51", "isNew": true, "tickers": ["2330"], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675945"}]}, {"id": "3afa9b47934c", "title": "台灣淪晶片走私中國「震央」？AIT官員早示警 走私金額曝光了", "summary": "〔財經頻道／綜合報導〕美國哥倫比亞廣播公司（CBS）披露，美國國務院駐台官員早在今年6月便發出外交電報示警，直指台灣已成為先進半導體走私的「震央」，此前18個月內，至少12億美元（約台幣397億...…", "topic": "AI／半導體", "time": "2026-12-17 16:50", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675911"}]}, {"id": "11f1360ad4a7", "title": "每次聚餐都搶買單！年薪199萬59歲主管退休前3個月 存款曝光超崩潰", "summary": "〔財經頻道／綜合報導〕「把收據給我！」日本1名59歲部門主管田中博（化名），年收入高達950萬日圓（約新台幣199.5萬元），多年來在公司聚餐總是搶著買單，不只請下屬吃飯，連計程車費、高爾夫球費...…", "topic": "總經／匯率／加密", "time": "2026-12-17 16:45", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675188"}]}, {"id": "41f64500725e", "title": "中東衝突令天然氣價格飆 全球煤炭消費量今年將再創新高", "summary": "（中央社巴黎17日綜合外電報導）國際能源總署（IEA）今天發布報告指出，中東衝突造成天然氣價格飆漲，導致許多國家回頭加強改用煤炭，使得今年全球煤炭消費量預估將達到89億公噸，連續第6年創新高。", "topic": "電力能源", "time": "2026-12-17 16:39", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/aopl/202612170218.aspx"}]}, {"id": "e80e2513555c", "title": "網際網路不再以人類為主？Cloudflare 揭全球網路流量新趨勢", "summary": "隨著生成式 AI 與 AI 代理（AI Agent）加速普及，全球網際網路使用模式正出現結構性轉變。資安及網路 […]", "topic": "資安", "time": "2026-12-17 16:37", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/cloudflare-network-robot/"}]}, {"id": "6ee36c0329d0", "title": "長途轉場除了加油還得供氧，美陸軍為 MV-75 尋求可拆式製氧系統", "summary": "美國陸軍近日向廠商徵詢適用於 MV-75「夏安二型」（Cheyenne II）傾斜旋翼機的可拆式製氧系統，希望 […]", "topic": "台股盤勢", "time": "2026-12-17 16:36", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/us-army-is-seeking-roll-onoff-oxygen-generators-for-the-mv-75s/"}]}, {"id": "4d91374474f2", "title": "台股狂噴1400點！外資連3天狂掃「這檔」金融4.46萬張 58萬股東卻笑不出來", "summary": "〔財經頻道／綜合報導〕受美科技股強彈，週三費半大漲近6%，台股週四（17日）在台積電掌兵權下，逾1500家齊揚下，指數開高收高，終場大漲1400點，外資雖然賣超96.22億元，卻反手大買擁有逾5...…", "topic": "AI／半導體", "time": "2026-12-17 16:36", "isNew": true, "tickers": ["2330"], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675920"}]}, {"id": "04778889bc3b", "title": "ETF當存款卻禁不起波動 報酬縮水想退場引網友討論", "summary": "一名投資人近日在Dcard發文表示，其ETF投資報酬率由11月的20%至30%，降至12月15日的9%，因帳面獲利大幅縮水，考慮將資金全面撤出股市，引發網友討論投資心態與風...…", "topic": "台股盤勢", "time": "2026-12-17 16:35", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675854"}]}, {"id": "eaefbab56a49", "title": "GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳", "summary": "一段來自美國新創公司 Intelligence 的影片在社群平台上瘋傳，利用 OpenAI 的 GPT-6.3 […]", "topic": "AI／半導體", "time": "2026-12-17 16:34", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/"}]}, {"id": "d3c579049c32", "title": "日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理", "summary": "新聞 日本數位廳今天（12/17）發表政府資訊系統 《AI驅動開發實務指南》（AI Driven Development Practical Guidebook，DS-930） ，將AI程式開發代理人（AI Coding Agent）的應用從程式碼撰寫延伸至需求定義、系統設計及測試等開發階段，並針對AI工具選擇、機敏資料管理、政府資訊採購、軟體品質及資安等訂定實務指引。日本數位廳強調，AI可承擔大量的軟體開發工作，但仍由人員負責判斷及承…", "topic": "資安", "time": "2026-12-17 16:32", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181446"}]}, {"id": "bccdf200a535", "title": "投信：AI題材點燃買盤 這6檔半導體ETF股價翻紅", "summary": "半導體ETF股價翻紅強強滾！投信表示，由於各項利多激勵，美股費半16日飆漲5.99%，12月17日台股半導體ETF普天同慶，台新臺灣半導體30（00904）、中信關鍵半導...…", "topic": "AI／半導體", "time": "2026-12-17 16:26", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675887"}]}, {"id": "aa06bb119646", "title": "後量子密碼倒數計時！Fortinet推90天PQC備戰框架，X Layer測試網搶先驗證抗量子簽名", "summary": "後量子密碼倒數計時！Fortinet推90天PQC備戰框架，X Layer測試網搶先驗證抗量子簽名 BigGo 財經", "topic": "資安", "time": "2026-12-17 16:25", "isNew": true, "tickers": ["FTNT"], "sources": [{"media": "Google 資安", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ONEFqdTdUYVlENE1laGN4YU0xQlRDcVVYU2ozQ1JXRjlBaFRJQV8zVE4wNWhBNGNlcG5Yd28wXzhndFhTUUdidkxEckNJcDFQNE5aX1pha1JIUkF6cVJxa29qRGF2Nnp1S2FpR1lXdS1sQzgzWFRMRWR3?oc=5"}]}, {"id": "96c03a6e9673", "title": "AI搜尋改變流量分配 專家傳授品牌曝光三大新策略", "summary": "AI搜尋改變流量分配 專家傳授品牌曝光三大新策略 Yahoo股市", "topic": "AI／半導體", "time": "2026-12-17 16:23", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNX3BZNndZX1RfZVV4WjBwMGNDLVBHVmdKQndSTjNwUG5LZ1BQeU12TzA5aXM0eVFSa0s4enczcXhiS1VIS0hkNTloY3gzdEdhQTdjSW5JNWk0S3ZlWWlMcHc1TDNtOTlUbUJMZWQzOUp4WElyNHJFWjctZkVuSmVXZS1FTFRsUHg4Y0ZlRFJVZ1ZhWXdIQWR3UjBNV1hQTXAtaXpnTjh2UkdSUXBJQkZJUmRodVVBV2pqMjBwWGl2S2pHUURibTVXRmJpTGRDWThjNEF4WmpGd1pQVGxoWHZQYXliSnYza0NBbTdRbmlLc29tSUxCOTFOYVEzYXV6bjRRb2hCRDFra1RHLTF1OHNsZGRZcnJpby1PaF9nYmVZblA1aUJtUmIyVDdCMW1wU05UeGJJS0xRU3N0S1pUSXpiLTVST1hWb2dVYzlqM1B0N0xleEFScXdPcTNiOA?oc=5"}]}, {"id": "9e5396640f30", "title": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作", "summary": "新聞 臺灣使用生成式AI的成年民眾在2026年首度超過半數。財團法人臺灣網路資訊中心（TWNIC）12月15日公布2026年《臺灣網路報告》，成年民眾生成式AI使用率從2025年的43.19％升至52.45％，增加9.26個百分點；每天使用的民眾占23.80％，相當於每四名成年人就約有一人每天使用生成式AI。 隨著臺灣上網率升至93.20％，網路已成為大多數人的日常工具，數位落差的樣貌也隨之改變。過去關注的是民眾有沒有上網，如今則進一步…", "topic": "AI／半導體", "time": "2026-12-17 16:23", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181448"}]}, {"id": "d6066db5e809", "title": "新台幣收33.12元 貶2.2分 | AI 人機協作 | 證券", "summary": "新台幣收33.12元 貶2.2分 | AI 人機協作 | 證券 經濟日報", "topic": "AI／半導體", "time": "2026-12-17 16:23", "isNew": true, "tickers": [], "sources": [{"media": "經濟日報", "category": "經濟日報", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTk1aUk95QW5oRTRLdW50NTdOSzhuUzVUQ2JycXh5T1RtNi1mVFRkN0JFdkFDWXRScF9jTjI2SHZZb2t1SFZ6dDhTdXc0c0ZoX0thcDRTTmpPdkU?oc=5"}]}, {"id": "993b950d7633", "title": "資安漏洞估破6.6萬件創新高！數發部訂定各機關弱點風險分級指引", "summary": "面對AI技術快速演進，網路攻擊門檻與成本持續降低，資安弱點從被發現到遭利用的速度不斷加快。數位發展部資通安全署近日訂定「各機關基於風險導向之弱點處置期限評估指引」，協助政...…", "topic": "資安", "time": "2026-12-17 16:20", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675883"}]}, {"id": "ba3dff8f017f", "title": "台日簽署經濟架構協議深化半導體與 AI 合作，韓媒：三星承壓、入會 CPTPP 仍待談判", "summary": "台灣日本關係協會會長謝長廷與日本台灣交流協會會長隅修三（Shuzo Sumi），於 12 月 16 日在東京舉 […]", "topic": "AI／半導體", "time": "2026-12-17 16:20", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/taiwan-japan-economic-trade-agreement/"}]}, {"id": "032a5634175a", "title": "漢來美食迎旺 最難訂Buffet「島語」青森蘋果甜點限時13天嘗鮮", "summary": "漢來美食（1268）旗下被喻為全台最難訂的Buffet「島語」明天起限時13天祭出「青森蘋果甜點季」，以紅玉、富士兩個品種設計6款限定甜點，迎第4季餐飲旺季商機。 漢...…", "topic": "台股盤勢", "time": "2026-12-17 16:19", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675876"}]}, {"id": "df23adc9492e", "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了", "summary": "〔財經頻道／綜合報導〕美國對中國祭出一連串晶片出口管制措施，試圖限制中國人工智慧（AI）發展，然而，中國企業似乎已找到其他取得算力的途徑。美國智庫科技與治國方略中心（Center for Tec...…", "topic": "AI／半導體", "time": "2026-12-17 16:18", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675846"}]}, {"id": "5e361a018364", "title": "台股震盪加劇 00419A受益人逆勢成長最亮眼", "summary": "台灣加權指數自10月以來震盪加劇，根據CMONEY統計，近兩週以來台股主動式ETF仍有4檔受益人持續成長，其中又以主動施羅德AI台股（00419A）增加幅度最為明顯。 ...…", "topic": "AI／半導體", "time": "2026-12-17 16:18", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675878"}]}, {"id": "cf4a37165cde", "title": "廚餘禁養豬轉型在即！永豐餘沼氣廠日吞 60 噸廢料換 3,500 戶年用電", "summary": "隨著 2027 年廚餘養豬政策即將轉變，地方廚餘去化成為急迫課題。永豐餘今日攜手旗下三越企業與中華紙漿台東廠， […]", "topic": "台股盤勢", "time": "2026-12-17 16:17", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/biogas-plant/"}]}, {"id": "3b794565e3f9", "title": "〈台幣〉量縮貶值2.2分收33.12元 等待央行利率決策", "summary": "（中央社台北17日電）台北外匯市場新台幣兌美元今天收盤收33.12元，貶2.2分，成交金額15.96億美元。", "topic": "總經／匯率／加密", "time": "2026-12-17 16:16", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfTnZpS3JKZEZ6TjZLX3VwaGRXd0w4V3pEbXhXLVlFZEYxUENjODBDUl9KdmNtcFdqalBTdG55dWpYUFdrVFYzRlh2TDc1ZVk?oc=5"}, {"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170206.aspx"}]}, {"id": "7b3494ee03f4", "title": "防堵中資入侵 投審司：不定期實地訪查、與檢調建立合作機制", "summary": "為防堵中資利用人頭公司規避審查防堵、避免「假外資真中資」情事，經濟部投審司今（17）日指出，除了事前書面審查投資案外，經濟部亦在事後強化管理措施，包括不定時實地訪查，並已...…", "topic": "台股盤勢", "time": "2026-12-17 16:13", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675872"}]}, {"id": "2749a8fd7419", "title": "58萬股東笑到最後！華邦電爆量12萬張再鎖漲停 幕後推手曝光", "summary": "〔財經頻道／綜合報導〕受美科技股強彈，週三費半大漲近6%，台股週四（17日）在台積電掌兵權下，逾1500家齊揚下，指數開高收高，終場大漲1400點，投信大買168.78億元，銀彈撒向擁有逾58萬...…", "topic": "AI／半導體", "time": "2026-12-17 16:13", "isNew": true, "tickers": ["2330"], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675885"}]}, {"id": "e9b9503b8cd7", "title": "5個月以來第二起！輝達66億元晶片被竊 加州警方逮捕2嫌", "summary": "人工智慧（AI）浪潮席捲全球，由於輝達（Nvidia）先進AI晶片技術領先全球，也是AI資料中心建置的關鍵零件，為了防止對手國家獲取來進行軍事運用，美國政府對輝達晶片實施...…", "topic": "AI／半導體", "time": "2026-12-17 16:11", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675870"}]}, {"id": "c3c9a91723bc", "title": "韓國四大商業銀行全淪陷！友利、渣打相繼證實遭 AI 駭客入侵，逾 1.4 萬筆個資外洩", "summary": "韓國友利銀行與韓國渣打銀行相繼證實遭駭客攻擊導致個資外洩，繼國民、新韓、韓亞銀行之後，韓國四大商業銀行全數遭受 […]", "topic": "資安", "time": "2026-12-17 16:10", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/"}]}, {"id": "ea80e46db699", "title": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)EPS預估上修至14.93元，預估目標價為350元", "summary": "鉅亨速報 - Factset 最新調查：信邦(3023-TW)EPS預估上修至14.93元，預估目標價為350元 鉅亨網", "topic": "台股盤勢", "time": "2026-12-17 16:10", "isNew": true, "tickers": [], "sources": [{"media": "鉅亨網", "category": "鉅亨網", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEX2dHSFNDY3EzSmluQVdMWm9CWHNyZTg2UkRHYVpLdTNCcmp6THpPUUt4Uml1dkRkZFRpbjdrMGR4X1VkYWxRZWJkUktYbUE?oc=5"}, {"media": "鉅亨網", "category": "鉅亨網", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91Rmo5ZEg2MW84SEtzUkwtd0lMbUIzTmRzY21vUXJTTnJmT3pEZHlhNER1cjNnZ0I4RWN4Z2lRUU1oVF94cS1yU1o0VWRUbFk?oc=5"}, {"media": "鉅亨網", "category": "鉅亨網", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5QWFqR182UWl3eXlTRmRHQmp4VXlsYVlzS0tmYjJVX3AzR0Rud2thejFycVFvdHFxWXp1RnJzZ3FHelJtU2tUMGJYdVA3eVU?oc=5"}]}, {"id": "fb5e16919666", "title": "台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標", "summary": "台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標 Yahoo股市", "topic": "台股盤勢", "time": "2026-12-17 16:10", "isNew": true, "tickers": [], "sources": [{"media": "Google 新聞", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbGxnS205NHhEcHVQMU5KMW45dDhiMllRNkZLMVN6SVBBU0Q5NElXM2ZmNWFzYVNITmVGaExMNXNiX25WVGdlb0dlaXBQdV9SV2FFbGVYT2ZPVXo0UmZTc3JGNEMzenp6SVA4RThZR2ZJYXYtWVBIbDV5bERTV2p5NXRPZGYtVzFxWW5WNWVEU0lGdHcxdUU4ZVV0ZmlRbk1EaUgyeUdwSTRkRnZjWnBlNXlMM0NLaW00cElSRkxCRFdTR3ltMDRZb195a2NFZkE5MFZ0bTlCempKU2tZVGFKUmJtUURHZDNFSU5lWXUwRDFNNXdqYi1tc0xkdFIxMlJjaXRoMTlIb2Zzc1ZYMGxsajhPMkF5ZjlMLTZ0RVRBakhzMlN2Vk5DR1hXd1I1ZklNQ29QdWQ3M1BxamdkU0E?oc=5"}]}, {"id": "b1dd91e290b8", "title": "日本必勝客支付API漏洞釀逾407萬筆資料外洩，逾1.4萬筆涉及信用卡部分資訊", "summary": "新聞 近來多起網路攻擊事件突顯API弱點已成為攻擊者鎖定的重要破口，就連與交易安全息息相關的支付API也不例外。知名連鎖披薩品牌必勝客（Pizza Hut）今年10月在日本發生資安事故，該公司於12月16日 進一步公布調查結果 ，確認當時攻擊者利用了線上訂餐服務支付API的資安漏洞，並揭露資料外洩規模多達407萬4,382筆。 日本必勝客最早於10月23日 揭露 這起資安事故，指出該公司在日本提供的線上訂餐服務支付API於10月19日遭…", "topic": "資安", "time": "2026-12-17 16:10", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181420"}]}, {"id": "6fce65825dc4", "title": "還清房貸就穩了？75歲阿北崩潰喊「應該早點賣掉房子」 曝殘酷現實", "summary": "〔財經頻道／綜合報導〕房貸還清，本以為終於能安心享受退休生活，沒想到房子竟成了晚年負擔！日本一名75歲老翁原以為，自己住了30年的公寓至少能賣到1500萬日圓（約新台幣304萬元），沒想到委託房...…", "topic": "總經／匯率／加密", "time": "2026-12-17 16:06", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675526"}]}, {"id": "68a7d125b686", "title": "崇越科技投資台灣振鑫10％股權 搶攻半導體設備零組件在地化商機", "summary": "看好半導體設備關鍵零組件在地化商機，半導體材料整合服務商崇越科技（5434）策略參與台灣振鑫電子A輪增資，投資新台幣4200萬元、取得10%股權，布局高階靜電吸盤（E-C...…", "topic": "AI／半導體", "time": "2026-12-17 16:01", "isNew": true, "tickers": [], "sources": [{"media": "自由財經", "category": "自由財經", "url": "https://ec.ltn.com.tw/article/breakingnews/5675847"}]}, {"id": "2f6c9ffe23d6", "title": "以色列國防相關企業遭攻擊，駭客企圖在UEFI開機階段以惡意程式RandReaper抹除磁碟資料", "summary": "新聞 2026年3月下旬， 以色列一家與國防產業有往來的營建及設備製造商遭駭客攻擊 。資安公司ESET發現，疑似與伊朗有關的駭客組織企圖利用名為RandReaper的資料破壞軟體（Wiper），在UEFI開機階段試圖破壞磁碟資料，使電腦無法運作。 攻擊者最初如何入侵受害企業，ESET表示不清楚。值得留意的是，RandReaper未具備數位簽章，理應遭UEFI安全開機（Secure Boot）機制攔阻而無法正常執行，而且，ESET並未偵測…", "topic": "資安", "time": "2026-12-17 15:58", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181445"}]}, {"id": "1df25622054c", "title": "凱基銀衝刺高資產財管商機 明年擬開拓香港新加坡市場", "summary": "（中央社記者蘇思云台北17日電）凱基銀行總經理林素真今天表示，凱基銀位於高雄專區高資產客戶資產規模突破新台幣500億元，預計明年1月提供家族辦公室服務，香港分行未來也將拓展私人銀行業務，後續取得台灣主管機關同意後，最快明年規劃遞件申請新加坡相關執照，涵蓋企業金融與私銀業務等；至於併購議題，銀行追求成長上「不排除任何可能性」。", "topic": "總經／匯率／加密", "time": "2026-12-17 15:47", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170197.aspx"}]}, {"id": "b633ad55fe6d", "title": "新壽強化耕耘CSM 合併將滿週年綜效發酵", "summary": "（中央社記者呂晏慈台北17日電）新光人壽與台新人壽合併將滿週年，首年即展現營運韌性。台新新光金控日前公布11月自結獲利，新壽單月稅後淨利達新台幣11.8億元，居6大壽險單月獲利冠軍，初年度保費收入（FYP）年增27%，營運規模與通路綜效逐步顯現，展望後市，新壽持續衝刺合約服務邊際（CSM），打造未來穩定釋放獲利來源。", "topic": "總經／匯率／加密", "time": "2026-12-17 15:27", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170190.aspx"}]}, {"id": "43193b4a82e8", "title": "愛立信：AI資料中心快速擴張，2025年ICT產業碳排放量近十年來首次沒有下降", "summary": "新聞 愛立信2026年11月版行動趨勢報告 指出，2025年全球ICT產業的溫室氣體排放量約為7.5億公噸二氧化碳當量（CO2e），與2024年大致持平，為近十年來首次未能降低碳排放量。主要原因是AI帶動資料中心快速擴張，抵銷了通訊網路在設備製造及營運階段的減碳成果。其中，2025年資料中心用電量較前一年增加19%，成為ICT產業用電量增加的主要來源。 該報告將ICT產業的用電量及碳排放量分為資料中心、行動網路、固定及企業網路，以及包括…", "topic": "AI／半導體", "time": "2026-12-17 15:27", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181437"}]}, {"id": "c4b365fd7955", "title": "市場對AI領域恢復樂觀態度 日股收漲", "summary": "（中央社東京17日綜合外電報導）最新跡象顯示市場再次對人工智慧（AI）領域抱持樂觀態度，除了提振投資人信心，也為半導體類股提供支撐，日股今天收紅。", "topic": "AI／半導體", "time": "2026-12-17 15:22", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170189.aspx"}]}, {"id": "a84aa45fe521", "title": "崇越4200萬元策略參股振鑫 布局半導體靜電吸盤商機", "summary": "（中央社記者曾仁凱台北17日電）崇越科技今天宣布，投資新台幣4200萬元，策略參加台灣振鑫電子的A輪增資，取得振鑫10%股權，希望藉此布局半導體靜電吸盤（E-Chucks）商機。", "topic": "AI／半導體", "time": "2026-12-17 15:15", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170183.aspx"}]}, {"id": "749b18e9a7d4", "title": "Salesforce 遭降評 企業恐削減傳統軟體支出", "summary": "企業軟體巨頭 Salesforce 遭到降評，分析師直指，企業大舉投入 AI 建設，可能排擠傳統軟體支出， S […]", "topic": "AI／半導體", "time": "2026-12-17 15:10", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/salesforce-downgraded/"}]}, {"id": "18acdf3fece6", "title": "台積電為何選德州，而非亞利桑那？ASU 這樣看布局：兩州非競爭關係", "summary": "台積電今（17 日）宣布在美國德州布拉索斯郡（Brazos County）興建一座 2 奈米晶圓廠，由於台積電 […]", "topic": "AI／半導體", "time": "2026-12-17 15:09", "isNew": true, "tickers": ["2330"], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/arizona-state-university-taiwan-visit/"}]}, {"id": "d9f7710307b2", "title": "突破傳統合建「原容認定」死局！住保會推危老都更第三條路全案管理", "summary": "台灣都市更新與危老重建的版圖中，「基地小」、「產權人數多」及「高樓層電梯華廈」，向來是傳統開發商最避之唯恐不及 […]", "topic": "台股盤勢", "time": "2026-12-17 15:06", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/deemed-acceptable/"}]}, {"id": "e432159c5736", "title": "三大法人買超台股129.5億元", "summary": "（中央社台北17日電）台股今天漲1400.71點，收在38267.23點，成交值新台幣7366.66億元。三大法人外資及陸資賣超、投信買超、自營商買超，合計買超129.5億元。", "topic": "總經／匯率／加密", "time": "2026-12-17 15:06", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170178.aspx"}]}, {"id": "db4a23671a4d", "title": "美民主黨擬課 AI 用電稅，每度最高課稅 0.2 美元", "summary": "AI 資料中心快速擴張，未來可能增加用電稅負。美國民主黨參議員 Elizabeth Warren、Lisa B […]", "topic": "AI／半導體", "time": "2026-12-17 15:06", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/us-democrats-plan-ai-electricity-tax/"}]}, {"id": "1b965afb7a27", "title": "國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元", "summary": "國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元 工商時報", "topic": "台股盤勢", "time": "2026-12-17 15:06", "isNew": true, "tickers": [], "sources": [{"media": "工商時報", "category": "工商時報", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lci1GUFNKUHN5TVZzV3dIZ05rYlRJcVd4MV9IbzB6MndCcDRKREt5SVFncFI4VnE0emZxYzVTS0pPLVFhMExUUG5lM1dNMkc1bzJ3UGE5ODNpLXZnQ19n?oc=5"}]}, {"id": "a7f7c01bc601", "title": "百億億次算力破解「阿爾法粒子悖論」，ORNL 模擬證實高能粒子有助抑制核融合電漿熱流失", "summary": "美國橡樹嶺國家實驗室（ORNL）最新研究指出，全球首台百億億次級超級電腦 Frontier 的模擬，為核融合反 […]", "topic": "台股盤勢", "time": "2026-12-17 15:00", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/frontier-supercomputer-fusion-paradox-high-energy-particles-plasma-stability/"}]}, {"id": "7cf726ac7909", "title": "奇鋐遭冒名 提醒投資人慎防詐騙", "summary": "（中央社記者曾仁凱台北17日電）投資詐騙頻傳，就連熱門股也遭殃。散熱大廠奇鋐今天公告，近期接獲民眾反映，疑似有不肖人士冒用公司名義，並使用與公司無關的照片等資料，誘導民眾產生誤認而進行投資，鄭重澄清與投資招攬行為無任何關聯，提醒投資人慎防投資詐騙。", "topic": "台股盤勢", "time": "2026-12-17 14:57", "isNew": true, "tickers": ["3017"], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170176.aspx"}]}, {"id": "1cb4cd2f7503", "title": "富邦媒跨足第三方物流 可承接其他電商平台訂單", "summary": "（中央社記者何秀玲台北17日電）電商龍頭富邦媒宣布拓展電商零售以外商機，旗下富昇物流今年下半年跨足第三方物流市場，服務對象不限於momo合作品牌，即使訂單來自品牌官網或其他電商平台，品牌商及店家均可直接委託富昇物流提供倉儲、分裝加工及配送服務。", "topic": "台股盤勢", "time": "2026-12-17 14:57", "isNew": true, "tickers": [], "sources": [{"media": "中央社", "category": "中央社", "url": "https://www.cna.com.tw/news/afe/202612170175.aspx"}]}, {"id": "ea24bfcb3b38", "title": "PHP預告將於12月17日夜間發布重大安全更新", "summary": "新聞 12月16日PHP開發團隊發布資安公告， 預告將於12月17日夜間推出新一輪安全更新 ，修補影響所有受支援PHP版本的資安漏洞，其中最嚴重的漏洞達到重大等級。PHP提醒，管理人員應預先做好更新準備，待修補版本正式發布後儘速升級。由於兩個月前修補重大漏洞PHP2Shell（CVE-2026-109618、CVE-2026-109619）之後，隨即出現大規模掃描與漏洞利用嘗試，使得PHP預告修補的資訊格外受到資安界重視。 這次PHP發…", "topic": "資安", "time": "2026-12-17 14:56", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181432"}]}, {"id": "a01250bf02f7", "title": "WMO 與 Google 完成四國洪水預報測試，AI 可補預警缺口但仍須仰賴國家機關", "summary": "世界氣象組織（WMO）16 日公布與 Google 合作的洪水預報測試報告。這項評估在捷克、奈及利亞、烏拉圭與 […]", "topic": "AI／半導體", "time": "2026-12-17 14:50", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://technews.tw/2026/12/17/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-17/"}]}, {"id": "5878326a8d46", "title": "國泰人壽、華邦電公開 AI 控管實例！Atlassian 揭 AI 規模化三大關鍵決策", "summary": "當企業紛紛導入 AI，許多高階主管卻面臨「個人好用、公司無感」的尷尬現況，全球企業軟體公司 Atlassian […]", "topic": "AI／半導體", "time": "2026-12-17 14:42", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/atlassian/"}]}, {"id": "f8c2d463dccc", "title": "愛立信：生成式AI行動數據流量占比18個月增至5倍，上行傳輸需求也將增加", "summary": "新聞 根據 愛立信（Ericsson）公布的2026年11月版行動趨勢報告 ，預估2027年全球5G用戶數將超越4G，成為主流的行動通訊服務。隨著AI應用逐漸普及，行動網路也將面臨不同於過去的流量需求。愛立信針對一個成熟行動通訊市場進行量測，發現短短18個月內，生成式AI占行動數據流量的比例增至原來的5倍，上行流量占比也同步提高。未來隨著多模態AI、AI代理人（AI Agent）及實體AI（Physical AI）等應用發展，電信商除了…", "topic": "AI／半導體", "time": "2026-12-17 14:41", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181430"}]}, {"id": "4c57fc8a4193", "title": "歐洲精品股摔至四年新低 2027 復甦前景不明", "summary": "歐洲精品業復甦前景日益低迷，美國和中國兩大市場需求疲軟，多家券商相繼下修精品股目標價，拖累歐洲精品股跌至四年來 […]", "topic": "台股盤勢", "time": "2026-12-17 14:40", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/european-luxury-stocks-face-uncertain-2027-recovery-outlook/"}]}, {"id": "e15fb929d185", "title": "小摩上調Palo Alto Networks目標價至493美元", "summary": "摩根大通維持Palo Alto Networks「加碼」評等，目標價從415美元調升至493美元 TradingView", "topic": "總經／匯率／加密", "time": "2026-12-17 14:38", "isNew": true, "tickers": ["PANW"], "sources": [{"media": "Google 資安", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4TUZFR05VX3pHUU5iNXBxV0JvbkEyRWNlRmllVU12SDNMdENQREpINWxsa0M2aGprRTlmcTJOeGhsQ20xendPeTdSQTVaZ1VDdlp3ZzdMMWwzenhzamZRVHI0M3pONVVmaFE?oc=5"}, {"media": "Google 資安", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KS1B0Y1luWlpucGRRUEk0Yk9RUDdTb3dMamJGekFEVWVqUVJfV1J5S2F3U2RJZ3d6OG9EOU1PUkE1ZnE3NVZLY1MyQkgxb1N1VHc0Sk1LNFlnN1g2M19nYUdsMmRmTE80M3pkMA?oc=5"}, {"media": "Google 資安", "category": "Google 新聞／其他", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnRUc5cmpsck9NZXdiXzg0dkYySlJiWmlEb2F3UHpHTUhhbDN2ZFVwQkhrOHkwenlyc2ZQYXVZWWI4YWJpazVZSXVfOGIxZmpwZTRhSUZtRm5iWDIzcFItSEt3M0M5YlNBc1BKVg?oc=5"}]}, {"id": "b378ec2eeec7", "title": "Anthropic開放Claude帳號登入第三方應用程式，首批支援22款外掛", "summary": "新聞 Anthropic推出 Sign in with Claude測試版 ，開放開發者在第三方應用程式、網站及Claude外掛程式中加入Claude登入選項，讓使用者透過既有Claude帳號註冊或登入其他服務，首批已有22款外掛程式支援。 Claude可透過外掛程式串接外部應用程式及工具，並依據對話內容推薦相關服務。例如使用者撰寫文章需要引用文獻時，Claude可推薦學術研究資料庫，過去新用戶往往得先註冊帳號才能使用。 如今使用者可直…", "topic": "AI／半導體", "time": "2026-12-17 14:37", "isNew": true, "tickers": [], "sources": [{"media": "iThome", "category": "Google 新聞／其他", "url": "https://www.ithome.com.tw/news/181426"}]}, {"id": "f3eeddcaa8f4", "title": "Anthropic 急要算力？傳首度幫 AI 基建商分攤利息", "summary": "AI 資料中心開發商的融資成本急遽攀升，傳出 Anthropic 合作夥伴 TeraWulf 為興建美國肯塔基 […]", "topic": "AI／半導體", "time": "2026-12-17 14:35", "isNew": true, "tickers": [], "sources": [{"media": "科技新報", "category": "科技新報", "url": "https://finance.technews.tw/2026/12/17/anthropic-data-centre-partner-pays-steep-borrowing-cost-on-5bn-debt-sale/"}]}]};
+    const INITIAL_PAYLOAD = { updatedAt: "2026-12-17 17:48", news: [
+      {
+        id: "twse-close-1217",
+        title: "台股收盤暴漲 1,400.71 點收 38,267.23 點！台積電收 2,090 元，三大法人買超 129.5 億元",
+        summary: "受美股費半勁揚 5.99% 激勵，台股今（17）日開高走高收復 10 日線與 38,000 點，成交值 7,366.66 億元；三大法人中投信買超 168.78 億、自營商買超 56.94 億，惟外資逆勢賣超 96.22 億元。",
+        topic: "台股盤勢",
+        time: "2026-12-17 15:06",
+        isNew: true,
+        tickers: ["2330", "2454", "2308", "3037"],
+        sources: [
+          { media: "中央社", category: "中央社", url: "https://www.cna.com.tw/news/afe/202612170138.aspx" },
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/money/story/5612/9946311?form=udn_ch2_common3_cate" },
+          { media: "ETtoday", category: "ETtoday", url: "https://www.ettoday.net/news/20261217/3290396.htm" },
+          { media: "風傳媒", category: "Google 新聞／其他", url: "https://www.storm.mg/article/11191851" },
+          { media: "東森新聞", category: "Google 新聞／其他", url: "https://news.ebc.net.tw/news/business/586062" }
+        ]
+      },
+      {
+        id: "btc-rebound-1217",
+        title: "比特幣午後反彈重回 45,121 美元；巨鯨 1,500 萬美元抄底後掛 45,999 美元止盈",
+        summary: "比特幣今（17）日自凌晨 43,840 美元低點止跌回升約 2.57%，下午盤站穩 45,121 美元附近；鏈上監測顯示昨日全數成交 1,500 萬美元買單的巨鯨持續掛單區間操作。",
+        topic: "總經／匯率／加密",
+        time: "2026-12-17 16:26",
+        isNew: true,
+        tickers: ["BTC"],
+        sources: [
+          { media: "鉅亨網", category: "鉅亨網", url: "https://news.cnyes.com/news/id/6696502" }
+        ]
+      },
+      {
+        id: "tw-cyber-limitup-1217",
+        title: "數位雲端與資安族群大漲 4.7%！中華資安 507 元、資拓宏宇 81.6 元雙雙鎖漲停",
+        summary: "受惠後量子密碼（PQC）遷移與 AI 資安防護升級題材，純資安指標中華資安（7765）與政府專案主力資拓宏宇（6614）今日同步亮燈漲停，零壹（3029）亦穩步走高。",
+        topic: "資安",
+        time: "2026-12-17 13:42",
+        isNew: true,
+        tickers: ["7765", "6614", "3029", "6590", "3529"],
+        sources: [
+          { media: "風傳媒", category: "Google 新聞／其他", url: "https://www.storm.mg/article/11191851" },
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/search/tagging/1001/%E8%B3%87%E5%AE%89" },
+          { media: "工商時報", category: "工商時報", url: "https://www.ctee.com.tw/news/20261214701503-430206" }
+        ]
+      },
+      {
+        id: "tonhen-pqc-eu-bank-1217",
+        title: "同亨取得 PQC 認證盤中亮燈漲停 48.4 元；歐洲銀行業因應 AI 網攻大增資安支出",
+        summary: "同亨（5490）法說報喜前三季淨利年增 88%、AT100U 納入 PQC 支援；國際端歐洲大型銀行也因 AI 攻擊激增被迫大幅拉高資安預算，支撐美台資安股評價。",
+        topic: "資安",
+        time: "2026-12-17 10:02",
+        isNew: true,
+        tickers: ["5490", "6590", "7765", "PANW", "FTNT"],
+        sources: [
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/search/tagging/1001/%E8%B3%87%E5%AE%89" },
+          { media: "CMoney", category: "Google 新聞／其他", url: "https://cmnews.com.tw/article/cmoneyairesearcher-1f831c1e-f9be-11f1-8634-ae2b6c6158c6" }
+        ]
+      },
+      {
+        id: "nvda-china-halt-1217",
+        title: "合規商品也不賣！輝達 AI 晶片銷中踩煞車，牽動台灣供應鏈",
+        summary: "外媒披露輝達已通知中國客戶暫停出貨數款合規 AI 晶片，大幅逆轉既往策略，加上美國跨黨派議員持續施壓出口管制，市場緊盯台系 AI 晶片與伺服器供應鏈影響。",
+        topic: "AI／半導體",
+        time: "2026-12-17 08:30",
+        isNew: true,
+        tickers: ["2330", "3443", "3661", "2449", "3017"],
+        sources: [
+          { media: "科技新報", category: "科技新報", url: "https://technews.tw/2026/12/17/nvidia-halts-china-ai-chip-sales-taiwan-supply-chain/" }
+        ]
+      },
+      {
+        id: "nsf-1t-hearing-1217",
+        title: "國安基金擴編至 1 兆元獲財委會公聽會共識，部分學者主張直上 2 兆元",
+        summary: "立法院財委會今舉行修法公聽會，朝野立委與學者均認同台股邁入百兆市值後現行 5,000 億元額度偏低，最大交集為擴至 1 兆元，有助穩定大型權值股市場信心。",
+        topic: "台股盤勢",
+        time: "2026-12-17 11:30",
+        isNew: false,
+        tickers: ["2330", "2303"],
+        sources: [
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/money/story/5607/9945627" },
+          { media: "工商時報", category: "工商時報", url: "https://www.ctee.com.tw/news/20261217700125-439901" },
+          { media: "中央廣播電臺", category: "Google 新聞／其他", url: "https://www.rti.org.tw/news?uid=3&pid=1058030" }
+        ]
+      },
+      {
+        id: "optical-sat-ipc-1217",
+        title: "穩懋強攻 585 元漲停引爆衛星與光通訊題材；實體 AI 點火工業電腦亮五燈獎",
+        summary: "低軌衛星升級與 AI 資料中心 800G/1.6T 高速光收發需求帶動穩懋鎖漲停；同時 Edge AI 與機器人、工業資安題材激勵工業電腦族群集體大漲。",
+        topic: "光通訊／衛星／機器人",
+        time: "2026-12-17 10:42",
+        isNew: false,
+        tickers: ["2455", "4991", "3491", "3081", "4979", "3163", "6426", "4916", "7750", "2464"],
+        sources: [
+          { media: "自由財經", category: "自由財經", url: "https://ec.ltn.com.tw/article/breakingnews/5675392" },
+          { media: "工商時報", category: "工商時報", url: "https://www.ctee.com.tw/news/20261217700885-430201" }
+        ]
+      },
+      {
+        id: "micron-earnings-preview-1217",
+        title: "美光今晚盤後放榜！市場估 FY27 Q1 營收 619.5–623 億美元、EPS 37.99–38.50 美元",
+        summary: "HBM 與資料中心需求仍強，但消費級 NAND 均價回落引發「超級週期下行」爭論；今晚美光下一季指引（共識約 670 億美元）及千億美元回購動向將成記憶體股風向球。",
+        topic: "AI／半導體",
+        time: "2026-12-17 10:00",
+        isNew: false,
+        tickers: ["2330", "3037", "3189", "8046", "2383"],
+        sources: [
+          { media: "鉅亨網", category: "鉅亨網", url: "https://news.cnyes.com/news/id/6696078" },
+          { media: "鉅亨網", category: "鉅亨網", url: "https://news.cnyes.com/news/id/6695073" }
+        ]
+      },
+      {
+        id: "openai-anthropic-1217",
+        title: "OpenAI 200 億美元融資傳尚未募足；Anthropic 灰度測試新模型 Fable-Next",
+        summary: "《財富》雜誌指 OpenAI 以 1.25 兆美元估值籌資遇阻，11 月完成 110 億美元後剩餘資金募集困難；同時 Anthropic 已展開 Fable-Next 大規模灰度測試。",
+        topic: "AI／半導體",
+        time: "2026-12-17 09:30",
+        isNew: false,
+        tickers: ["2330", "3443", "3661", "2308", "3017"],
+        sources: [
+          { media: "鉅亨網", category: "鉅亨網", url: "https://news.cnyes.com/news/id/6696282" },
+          { media: "群益期貨", category: "Google 新聞／其他", url: "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26121700186" }
+        ]
+      },
+      {
+        id: "power-storage-1217",
+        title: "華城產能擴至 90GVA 搶攻電網與資料中心；亞福推「儲能變碳權」G-RESET 新規",
+        summary: "華城（1519）看好變壓器缺口難解，台中廠 2027 Q2 投產將使產能倍增並開發資料中心電子式變壓器；亞福攜 Gold Standard 讓儲能調度可換算國際碳權。",
+        topic: "電力能源",
+        time: "2026-12-17 11:00",
+        isNew: false,
+        tickers: ["2308", "2301", "8996", "6781", "3211"],
+        sources: [
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/money/story/123828/9945521" },
+          { media: "MoneyDJ", category: "Google 新聞／其他", url: "https://today.line.me/tw/v3/article/XYmZ9qX" }
+        ]
+      },
+      {
+        id: "biotech-novartis-anji-1217",
+        title: "美 FDA 核准諾華乾燥症首款標靶針劑 Khondaya；安基生技 AJ305 獲 TFDA 一期許可",
+        summary: "諾華針劑每 4 週施打一次，兩項三期試驗顯示重症患者疾病評分多降 2.8 分並已向歐中日送件；安基生技蟹足腫標靶新藥預計明年啟動收案並力拚上市櫃。",
+        topic: "生醫藥品",
+        time: "2026-12-17 10:00",
+        isNew: false,
+        tickers: ["NVS"],
+        sources: [
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/money/story/5612/9944298" },
+          { media: "短新聞", category: "Google 新聞／其他", url: "https://www.shotnews.tw/news/9dc40e44b4384" }
+        ]
+      },
+      {
+        id: "giant-wro-lifted-1217",
+        title: "巨大獲美國 CBP 正式撤除暫扣令，台灣廠產品全面恢復輸美並鎖漲停 84.90 元",
+        summary: "美東時間 12 月 16 日 CBP 公告撤銷去年 9 月發布的 WRO 暫扣令，巨大（9921）今日跳空漲停並有逾 8,000 張買單高掛。",
+        topic: "台股盤勢",
+        time: "2026-12-17 09:31",
+        isNew: false,
+        tickers: ["9921"],
+        sources: [
+          { media: "工商時報", category: "工商時報", url: "https://www.ctee.com.tw/news/20261217700710-430201" },
+          { media: "經濟日報", category: "經濟日報", url: "https://money.udn.com/money/story/5607/9945271" }
+        ]
+      }
+    ] };
     let NEWS_DATA = INITIAL_PAYLOAD.news || [];
     let UPDATED_AT = INITIAL_PAYLOAD.updatedAt || "";
 
@@ -283,13 +487,13 @@
     const SOURCES = ["全部","鉅亨網","中央社","自由財經","經濟日報","工商時報","科技新報","ETtoday","Google 新聞／其他"];
 
     const TOPIC_STYLE = {
-      "台股盤勢": "bg-stone-100 text-stone-700 border-stone-200",
-      "資安": "bg-violet-50 text-violet-700 border-violet-200",
-      "AI／半導體": "bg-sky-50 text-sky-700 border-sky-200",
-      "光通訊／衛星／機器人": "bg-cyan-50 text-cyan-700 border-cyan-200",
-      "電力能源": "bg-emerald-50 text-emerald-700 border-emerald-200",
-      "生醫藥品": "bg-teal-50 text-teal-700 border-teal-200",
-      "總經／匯率／加密": "bg-amber-50 text-amber-800 border-amber-200"
+      "台股盤勢": "bg-slate-800/80 text-slate-300 border-slate-600/50",
+      "資安": "bg-violet-500/15 text-violet-300 border-violet-400/30",
+      "AI／半導體": "bg-sky-500/15 text-sky-300 border-sky-400/30",
+      "光通訊／衛星／機器人": "bg-cyan-500/15 text-cyan-300 border-cyan-400/30",
+      "電力能源": "bg-emerald-500/15 text-emerald-300 border-emerald-400/30",
+      "生醫藥品": "bg-teal-500/15 text-teal-300 border-teal-400/30",
+      "總經／匯率／加密": "bg-blue-500/15 text-blue-300 border-blue-400/30"
     };
 
     function loadSet(k, fb){ try{ const r=localStorage.getItem(k); if(r) return new Set(JSON.parse(r)); }catch(e){} return new Set(fb); }
@@ -332,7 +536,7 @@
       document.getElementById("toastText").textContent = msg;
       el.classList.remove("opacity-0","translate-y-2");
       if (toastT) clearTimeout(toastT);
-      toastT = setTimeout(() => el.classList.add("opacity-0","translate-y-2"), 2400);
+      toastT = setTimeout(() => el.classList.add("opacity-0","translate-y-2"), 2600);
     }
 
     function applyPrefsUI() {
@@ -341,26 +545,26 @@
 
       document.querySelectorAll("[data-fz]").forEach(btn => {
         const active = btn.dataset.fz === state.fontSize;
-        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-white text-zinc-900 shadow-sm" : "text-stone-500 hover:text-zinc-800"}`;
+        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-slate-700 text-white shadow-sm" : "text-slate-400 hover:text-slate-200"}`;
       });
       document.querySelectorAll("[data-view]").forEach(btn => {
         const active = btn.dataset.view === state.viewMode;
-        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-white text-zinc-900 shadow-sm" : "text-stone-500 hover:text-zinc-800"}`;
+        btn.className = `px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? "bg-slate-700 text-white shadow-sm" : "text-slate-400 hover:text-slate-200"}`;
       });
 
       const tNew = document.getElementById("toggleOnlyNew");
-      tNew.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyNew ? "bg-yellow-300 border-yellow-500 text-amber-950 shadow-sm" : "bg-yellow-50/80 border-yellow-300 text-amber-900 hover:bg-yellow-100"}`;
+      tNew.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyNew ? "bg-teal-400 border-teal-300 text-slate-950 shadow-sm" : "bg-teal-500/10 border-teal-400/35 text-teal-300 hover:bg-teal-500/20"}`;
 
       const tWl = document.getElementById("toggleOnlyWatchlist");
-      tWl.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyWatchlist ? "bg-red-600 border-red-600 text-white shadow-sm" : "bg-red-50/80 border-red-200 text-red-700 hover:bg-red-100"}`;
+      tWl.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyWatchlist ? "bg-rose-500 border-rose-400 text-white shadow-sm" : "bg-rose-500/10 border-rose-400/35 text-rose-300 hover:bg-rose-500/20"}`;
 
       const tMg = document.getElementById("toggleOnlyMerged");
-      tMg.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyMerged ? "bg-indigo-600 border-indigo-600 text-white shadow-sm" : "bg-indigo-50/80 border-indigo-200 text-indigo-700 hover:bg-indigo-100"}`;
+      tMg.className = `px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition ${state.onlyMerged ? "bg-indigo-500 border-indigo-400 text-white shadow-sm" : "bg-indigo-500/10 border-indigo-400/35 text-indigo-300 hover:bg-indigo-500/20"}`;
 
       document.getElementById("kpiCardAll").classList.toggle("kpi-active", !state.onlyNew && !state.onlyWatchlist && !state.onlyMerged && state.topic === "全部" && state.source === "全部");
-      document.getElementById("kpiCardNew").classList.toggle("kpi-active-amber", state.onlyNew);
-      document.getElementById("kpiCardWatchlist").classList.toggle("kpi-active-red", state.onlyWatchlist);
-      document.getElementById("kpiCardMerged").classList.toggle("kpi-active-indigo", state.onlyMerged);
+      document.getElementById("kpiCardNew").classList.toggle("kpi-active-cyan", state.onlyNew);
+      document.getElementById("kpiCardWatchlist").classList.toggle("kpi-active-hit", state.onlyWatchlist);
+      document.getElementById("kpiCardMerged").classList.toggle("kpi-active-merge", state.onlyMerged);
     }
 
     function renderCardView(filtered) {
@@ -369,7 +573,7 @@
         const hits = getHits(item);
         const hasHit = hits.length > 0;
         const primaryUrl = (item.sources && item.sources[0]) ? item.sources[0].url : "#";
-        const topicCls = TOPIC_STYLE[item.topic] || "bg-stone-100 text-stone-700 border-stone-200";
+        const topicCls = TOPIC_STYLE[item.topic] || "bg-slate-800/80 text-slate-300 border-slate-600/50";
         const timeShort = (item.time || "").slice(5) || item.time || "";
         const mergedCount = (item.sources || []).length;
 
@@ -377,23 +581,23 @@
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <div class="flex items-center gap-1.5 flex-wrap">
               ${item.isNew
-                ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md transition ${unread ? "new-badge hover:brightness-95" : "bg-stone-100 text-stone-500 border border-stone-200 hover:bg-stone-200"}">${unread ? "新進 · 點擊已讀" : "已讀"}</button>`
+                ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md transition ${unread ? "new-badge hover:brightness-110" : "bg-slate-800/80 text-slate-400 border border-slate-700 hover:bg-slate-700"}">${unread ? "新進 · 已讀" : "已讀"}</button>`
                 : ""}
               <span class="text-[11px] font-medium px-2 py-0.5 rounded-md border ${topicCls}">${esc(item.topic)}</span>
-              ${mergedCount >= 2 ? `<span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-md">合併 ${mergedCount} 家報導</span>` : ""}
+              ${mergedCount >= 2 ? `<span class="merged-badge text-[11px] px-2 py-0.5 rounded-md">合併 ${mergedCount} 家</span>` : ""}
             </div>
-            <time class="text-[11px] text-stone-500 font-mono tabular-nums">${esc(timeShort)}</time>
+            <time class="text-[11px] text-slate-400 font-mono-tech tabular-nums">${esc(timeShort)}</time>
           </div>
 
-          <h2 class="news-title font-bold tracking-tight ${hasHit ? "text-red-700" : "text-zinc-900"}">
-            <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-4 decoration-1">
-              ${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-red-600 mr-2 align-middle -mt-0.5"></span>' : ""}${highlight(item.title, hits)}
+          <h2 class="news-title font-bold tracking-tight ${hasHit ? "text-rose-200" : "text-slate-50"}">
+            <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-teal-300 transition">
+              ${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-rose-400 mr-2 align-middle -mt-0.5 shadow-[0_0_8px_rgba(251,113,133,0.8)]"></span>' : ""}${highlight(item.title, hits)}
             </a>
           </h2>
 
-          <p class="news-summary text-stone-600">${highlight(item.summary, hits)}</p>
+          <p class="news-summary text-slate-300/90">${highlight(item.summary, hits)}</p>
 
-          <div class="pt-2.5 border-t border-black/5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+          <div class="pt-2.5 border-t border-slate-700/45 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
             <div class="flex flex-wrap gap-1.5 items-center">
               ${(item.tickers || []).length
                 ? (item.tickers || []).map(t => {
@@ -401,10 +605,10 @@
                     const label = TICKER_NAMES[t] ? `${t} ${TICKER_NAMES[t]}` : t;
                     return `<span class="text-[11px] px-2 py-0.5 rounded-md ${isHit ? "watchlist-hit-badge" : "watchlist-miss-badge"}">${esc(label)}</span>`;
                   }).join("")
-                : `<span class="text-[11px] text-stone-400">未標記個股</span>`}
+                : `<span class="text-[11px] text-slate-500">未標記個股</span>`}
             </div>
             <div class="flex flex-wrap gap-1.5 items-center sm:justify-end">
-              ${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] font-medium px-2.5 py-0.5 rounded-full border border-stone-200 bg-white/90 text-stone-700">${esc(s.media)} ↗</a>`).join("")}
+              ${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] font-medium px-2.5 py-0.5 rounded-full border border-slate-600/60 bg-slate-900/70 text-slate-300">${esc(s.media)} ↗</a>`).join("")}
             </div>
           </div>
         </article>`;
@@ -412,32 +616,32 @@
     }
 
     function renderTableView(filtered) {
-      return `<div class="card-surface rounded-2xl overflow-x-auto"><table class="w-full text-left border-collapse">
-        <thead class="bg-stone-50 border-b border-stone-200 text-[11px] font-semibold text-stone-500"><tr>
+      return `<div class="win-shell rounded-2xl overflow-x-auto"><table class="w-full text-left border-collapse">
+        <thead class="bg-slate-950/60 border-b border-slate-700/60 text-[11px] font-semibold text-slate-400"><tr>
           <th class="px-4 py-3 whitespace-nowrap">狀態 / 時間</th>
           <th class="px-4 py-3 min-w-[280px]">合併頭條與摘要</th>
           <th class="px-4 py-3 min-w-[140px]">相關個股</th>
           <th class="px-4 py-3 min-w-[160px]">來源</th>
         </tr></thead>
-        <tbody class="divide-y divide-stone-200/80">${filtered.map(item => {
+        <tbody class="divide-y divide-slate-800/80">${filtered.map(item => {
           const unread = isUnread(item), hits = getHits(item), hasHit = hits.length > 0;
           const primaryUrl = (item.sources && item.sources[0]) ? item.sources[0].url : "#";
-          return `<tr class="${unread ? "item-new" : "bg-white hover:bg-stone-50/70"} transition">
+          return `<tr class="${unread ? "item-new" : "hover:bg-slate-800/45"} transition">
             <td class="px-4 py-3 align-top whitespace-nowrap">
               <div class="flex flex-col gap-1 items-start">
-                ${item.isNew ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md ${unread ? "new-badge" : "bg-stone-100 text-stone-500 border border-stone-200"}">${unread ? "新進" : "已讀"}</button>` : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-100 text-stone-600">${esc(item.topic)}</span>`}
-                <span class="text-[11px] text-stone-500 font-mono">${esc((item.time || "").slice(5))}</span>
-                ${(item.sources || []).length >= 2 ? `<span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 px-1.5 py-0.5 rounded-md">合併 ${item.sources.length} 家</span>` : ""}
+                ${item.isNew ? `<button type="button" data-read="${esc(item.id)}" class="text-[11px] px-2 py-0.5 rounded-md ${unread ? "new-badge" : "bg-slate-800 text-slate-400 border border-slate-700"}">${unread ? "新進" : "已讀"}</button>` : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">${esc(item.topic)}</span>`}
+                <span class="text-[11px] text-slate-400 font-mono-tech">${esc((item.time || "").slice(5))}</span>
+                ${(item.sources || []).length >= 2 ? `<span class="merged-badge text-[11px] px-1.5 py-0.5 rounded-md">合併 ${item.sources.length} 家</span>` : ""}
               </div>
             </td>
             <td class="px-4 py-3 align-top space-y-1">
-              <div class="news-title font-bold ${hasHit ? "text-red-700" : "text-zinc-900"}">
-                <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-red-600 mr-1.5"></span>' : ""}${highlight(item.title, hits)}</a>
+              <div class="news-title font-bold ${hasHit ? "text-rose-200" : "text-slate-100"}">
+                <a href="${esc(primaryUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-teal-300 transition">${hasHit ? '<span class="inline-block w-2 h-2 rounded-full bg-rose-400 mr-1.5"></span>' : ""}${highlight(item.title, hits)}</a>
               </div>
-              <p class="news-summary text-stone-600">${highlight(item.summary, hits)}</p>
+              <p class="news-summary text-slate-300/90">${highlight(item.summary, hits)}</p>
             </td>
             <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.tickers || []).map(t => `<span class="text-[11px] px-1.5 py-0.5 rounded-md ${state.watchlist.has(String(t).toUpperCase()) ? "watchlist-hit-badge" : "watchlist-miss-badge"}">${esc(t)}</span>`).join("")}</div></td>
-            <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] px-2 py-0.5 rounded-full border border-stone-200 bg-white">${esc(s.media)} ↗</a>`).join("")}</div></td>
+            <td class="px-4 py-3 align-top"><div class="flex flex-wrap gap-1">${(item.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="source-chip text-[11px] px-2 py-0.5 rounded-full border border-slate-600/60 bg-slate-900/70 text-slate-300">${esc(s.media)} ↗</a>`).join("")}</div></td>
           </tr>`;
         }).join("")}</tbody></table></div>`;
     }
@@ -454,18 +658,18 @@
 
       document.getElementById("topicPills").innerHTML = TOPICS.map(t => {
         const active = state.topic === t;
-        return `<button type="button" data-topic="${esc(t)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-zinc-900 text-white border-zinc-900 font-semibold" : "bg-stone-50 text-stone-600 border-stone-200 hover:bg-stone-100"}">${esc(t)}</button>`;
+        return `<button type="button" data-topic="${esc(t)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-teal-400 text-slate-950 border-teal-300 font-bold" : "bg-slate-900/70 text-slate-300 border-slate-700/70 hover:bg-slate-800"}">${esc(t)}</button>`;
       }).join("");
       document.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => { state.topic = b.dataset.topic; renderAll(); });
 
       document.getElementById("sourcePills").innerHTML = SOURCES.map(s => {
         const active = state.source === s;
-        return `<button type="button" data-source="${esc(s)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-indigo-600 text-white border-indigo-600 font-semibold" : "bg-white text-stone-600 border-stone-200 hover:bg-stone-50"}">${esc(s)}</button>`;
+        return `<button type="button" data-source="${esc(s)}" class="px-3 py-1 rounded-full text-xs whitespace-nowrap border transition ${active ? "bg-indigo-500 text-white border-indigo-400 font-semibold" : "bg-slate-900/50 text-slate-400 border-slate-700/70 hover:bg-slate-800 hover:text-slate-200"}">${esc(s)}</button>`;
       }).join("");
       document.querySelectorAll("[data-source]").forEach(b => b.onclick = () => { state.source = b.dataset.source; renderAll(); });
 
       document.getElementById("watchlistTagsContainer").innerHTML = [...state.watchlist].map(c =>
-        `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] watchlist-hit-badge">${esc(c)}${TICKER_NAMES[c] ? ` ${esc(TICKER_NAMES[c])}` : ""}<button type="button" data-rm="${esc(c)}" class="ml-0.5 text-red-400 hover:text-red-700 font-bold">×</button></span>`
+        `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] watchlist-hit-badge">${esc(c)}${TICKER_NAMES[c] ? ` ${esc(TICKER_NAMES[c])}` : ""}<button type="button" data-rm="${esc(c)}" class="ml-0.5 text-rose-300/70 hover:text-white font-bold">×</button></span>`
       ).join("");
       document.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => {
         state.watchlist.delete(b.dataset.rm);
@@ -484,11 +688,11 @@
         return true;
       });
 
-      document.getElementById("resultSummary").textContent = `顯示 ${filtered.length} / ${NEWS_DATA.length} 則新聞`;
+      document.getElementById("resultSummary").textContent = `SHOWING ${filtered.length} / ${NEWS_DATA.length}`;
 
       const container = document.getElementById("newsContainer");
       if (!filtered.length) {
-        container.innerHTML = `<div class="card-surface rounded-2xl p-10 text-center space-y-2"><div class="text-sm font-semibold text-stone-700">目前沒有符合篩選條件的新聞</div><button type="button" id="btnClearFilters" class="text-xs px-3 py-1.5 rounded-lg bg-zinc-900 text-white font-medium hover:bg-zinc-800">重設所有篩選</button></div>`;
+        container.innerHTML = `<div class="win-shell rounded-2xl p-10 text-center space-y-2"><div class="text-sm font-semibold text-slate-300">目前沒有符合篩選條件的新聞</div><button type="button" id="btnClearFilters" class="text-xs px-3 py-1.5 rounded-lg bg-teal-500 text-slate-950 font-bold hover:bg-teal-400">重設所有篩選</button></div>`;
         const btn = document.getElementById("btnClearFilters");
         if (btn) btn.onclick = () => {
           state.topic = "全部"; state.source = "全部"; state.search = "";
@@ -562,7 +766,7 @@
       state.readIds.clear();
       saveSet("gh_tf_read_v1", state.readIds);
       renderAll();
-      toast("已重設黃底標示");
+      toast("已重設未讀標示");
     };
 
     document.getElementById("btnRefresh").onclick = async () => {
@@ -577,7 +781,7 @@
         renderAll();
         toast(`已抓取最新 news.json（${NEWS_DATA.length} 則）`);
       } catch (e) {
-        toast("目前無法讀取遠端 news.json（本機預覽或尚未部署）");
+        toast("尚未偵測到 news.json（請先在 GitHub Actions 執行一次）");
       } finally {
         icon.classList.remove("spin-anim");
       }
