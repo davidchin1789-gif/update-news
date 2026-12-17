@@ -1,14 +1,128 @@
 {
-  "updatedAt": "2026/12/18 07:25:26",
+  "updatedAt": "2026/12/18 07:55:02",
   "count": 80,
   "news": [
+    {
+      "id": "8d45412c93d6",
+      "title": "黃仁勳婚外情牽出晶片走私案！盧特尼克表態：應調查他",
+      "summary": "〔財經頻道／綜合報導〕輝達（NVIDIA）執行長黃仁勳捲入婚外情風波，如今更牽扯美國晶片出口安全。美國商務部長盧特尼克（Howard Lutnick）在聯邦參議院作證時，遭議員質疑黃仁勳與涉嫌將...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 07:51",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676411"
+        }
+      ]
+    },
+    {
+      "id": "ec8d0e1be84b",
+      "title": "空污不只傷肺也可能影響腦內免疫細胞，加速阿茲海默症惡化",
+      "summary": "長期吸入細懸浮微粒（PM2.5），不只可能影響呼吸道與心血管健康，也可能傷害大腦。最近，美國凱斯西儲大學（Ca […]",
+      "topic": "台股盤勢",
+      "time": "2026-12-18 07:50",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/18/air-pollution-reprograms-brains-immune-cells-harms-healthy-brains-and-accelerates-alzheimers-disease/"
+        }
+      ]
+    },
+    {
+      "id": "e55ebc81c4c2",
+      "title": "荷蘭大學以 AI 代理人設計類腦晶片，全晶片驗證縮短至 3 小時內",
+      "summary": "荷蘭埃因霍芬理工大學（TU/e）用自家超級電腦 Spike-1 以開放權重模型驅動 AI 代理，協助完成類神經 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 07:40",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/18/tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer/"
+        }
+      ]
+    },
+    {
+      "id": "28aa8aef8e1a",
+      "title": "12／18盤前｜央行揮「貨幣緊縮、信用鬆綁」組合拳 除了營建股 誰受惠、誰受害？",
+      "summary": "12／18盤前｜央行揮「貨幣緊縮、信用鬆綁」組合拳 除了營建股 誰受惠、誰受害？ 工商時報",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-18 07:39",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbkhVRFV4S1k3MzVISkt1eDVCSzBtV2ItQmpsVTB4cFRCTFVHVVlhbFAzQzVmemJ3anRUTVZfR3F2S3FfMkh2Tk5veU5JcnpwQ0lxRk1LcWF4Q3dnalJN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "51d4ee1165e7",
+      "title": "資安大廠 Fortinet 爆重大漏洞 修補後仍恐遭後門帳號潛伏 - 商傳媒",
+      "summary": "資安大廠 Fortinet 爆重大漏洞 修補後仍恐遭後門帳號潛伏 商傳媒 - SUN MEDIA",
+      "topic": "資安",
+      "time": "2026-12-18 07:31",
+      "isNew": true,
+      "tickers": [
+        "FTNT"
+      ],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQZnFXdlkwa3ZwbVVkT1RmOVlLYk12a0hISGU3dEVUVV9pcEdDRTBSWkVXLVJMc3NwWVQ4OEdFSDA2Y2llS0JoT2ZLZDJIN1c3MUJWOEZHUjNOMjZNRnhFeHVfNV9pVl9pUU92R2EyTjFqR2N2LWJiQWFUalcxWmVFbGVMMmJ5b1IzR0ItLUJvQ3YweHpITmVvcXFfaFQtYzhjdy1Dc29seDBQcXNBY0U0cHBoU0FiZ3pURmVUWXlQUDJ1RUNEeXZmVUNFZlFROFduQnVublRDenI5V2gzeXh6TkFlNlNwR0cwYnlZV2NOeXFKOGg5N1QxS2MyTktCeXRlZjRYYnRVRVFub2lNSlptTEVIYjhNLW5QclpNckJzX2NZSlV4MzdLVDJlcjVBV0NITUJWNWJmOWVoelRDeDVPekRuSmZuUUd0azJpQ3NkdzA2allQTzZVS0JFSWJiQW5uLXlyUjY2dGRtWllFQnlNdXNrT3FQQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fb7bb578d472",
+      "title": "數位發行時代怎麼禁遊戲？伊拉克禁售〈GTA 6〉恐難奏效",
+      "summary": "在路上搶劫老奶奶的「電動代步車」、親手粉刷家中的牆面，甚至停下腳步，讀完遊戲裡的一本言情小說。自2026年11 […]",
+      "topic": "台股盤勢",
+      "time": "2026-12-18 07:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/18/iraq-bans-gta-6-sales-with-fines-of-up-to-640000/"
+        }
+      ]
+    },
+    {
+      "id": "05683d4f21ba",
+      "title": "美光營收年增逾 360%，財報亮眼卻難阻盤後重挫逾 7%",
+      "summary": "記憶體大廠美光最新財報及財測均優於市場預期，但投資人對記憶體產業的成長期待已相當高，股價不漲反跌。根據外電報導 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 07:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/18/micron-earnings-beat-fails-high-expectations-shares-drop/"
+        }
+      ]
+    },
     {
       "id": "0314b9e71273",
       "title": "盧特尼克稱黃樂很快被起訴！美司法部長駁斥這樣說",
       "summary": "輝達國安風波持續延燒，美國商務部長盧特尼克（Howard Lutnick）週四赴國會作證，疑涉中國間諜案的黃樂（Alice Huang）及其丈夫康偉（Kang Wei）很快都將遭...…",
       "topic": "AI／半導體",
       "time": "2026-12-18 07:21",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,7 +138,7 @@
       "summary": "總部位於瑞士聖加侖（St. Gallen）的新創 Weight Space Labs 發表 Theta，這是一 […]",
       "topic": "AI／半導體",
       "time": "2026-12-18 07:20",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -40,7 +154,7 @@
       "summary": "台股今天穩了？道瓊狂飆千點、輝達暴漲近12% 美光Q1獲利暴增8倍、台指期夜盤大漲1538點 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-18 07:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -51,12 +165,30 @@
       ]
     },
     {
+      "id": "44e0ff574e0b",
+      "title": "台積電ADR收盤勁揚7.1% 台指期大漲1538點",
+      "summary": "台積電ADR收盤勁揚7.1% 台指期大漲1538點 UDN",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 07:10",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfdmpaR0N3emVCbkNxdXltYTdVd1ZDcTVtdm1yTG5YOUZlTTBZMktPMXZrb1p2amp4Wmt0LUFoaTBHVkJUelN1R1N3ZHVtQlE2?oc=5"
+        }
+      ]
+    },
+    {
       "id": "81bce94199dc",
       "title": "研究員寧願放棄漏洞賞金，也要公開蘋果「iOS 沙箱逃逸」零時差漏洞",
       "summary": "據 AppleInsider 報導，早在大約 5 個月前，在 GitHub 上註冊 lostfnm 帳號的資安 […]",
       "topic": "資安",
       "time": "2026-12-18 07:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -72,7 +204,7 @@
       "summary": "2026 年 11 月底安森美（onsemi）宣布旗下 EliteSiC JFET 技術獲 Nidec Mob […]",
       "topic": "台股盤勢",
       "time": "2026-12-18 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -88,7 +220,7 @@
       "summary": "輝達晶片流向成謎 中國AI實驗室浮上檯面 〔財經頻道／綜合報導〕輝達國安風波持續延燒。隨著美國媒體深入調查，一家位於中國浙江杭州的科研機構「之江實驗室」（Zhejiang Lab），也逐漸浮...…",
       "topic": "AI／半導體",
       "time": "2026-12-18 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -104,7 +236,7 @@
       "summary": "央行升息又鬆綁房市管制 建商、房仲額手稱慶 民報",
       "topic": "總經／匯率／加密",
       "time": "2026-12-18 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -120,7 +252,7 @@
       "summary": "台股鬼故事變多時，指數就可能超跌！陳奕光喊明年33000～55000點，台積電台達電、元大金統一超…怎麼選股一表看 財訊",
       "topic": "AI／半導體",
       "time": "2026-12-18 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2308",
         "2330"
@@ -139,7 +271,7 @@
       "summary": "「總裁想得比較多」央行升息準備中！維持利率不變2大理由已鬆動，楊金龍的關鍵考量點曝光 財訊",
       "topic": "總經／匯率／加密",
       "time": "2026-12-18 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -155,32 +287,34 @@
       "summary": "央行升息、房市鬆綁 法人點名2族群利多 ETtoday財經雲",
       "topic": "總經／匯率／加密",
       "time": "2026-12-18 06:44",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
-          "media": "ETtoday",
-          "category": "ETtoday",
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RV2FKTllocWhnSFpENHNtZldhSWQxRU1IeEprRDNZazNZNmJiV1VEV2djYm5pVDhVZzd6UTRVemtOaHNrZTJjMm1LVDFjTGpSZUHSAVBBVV95cUxOS0ZKREljX1RNMEx5OS0zcmlsUnVPanNGNy1odUo2cVpGOGNDR2ZCalJ1ZDRhYm1uNVRPclpmMExkUktpajBkdEFCcmlKMEF1dA?oc=5"
         }
       ]
     },
     {
-      "id": "f298dd31f5df",
-      "title": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝",
-      "summary": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝 鏡週刊Mirror Media",
-      "topic": "AI／半導體",
-      "time": "2026-12-18 06:29",
+      "id": "954d79f9498a",
+      "title": "12月18日重要財經行事曆",
+      "summary": "12月18日 五件財經大事搶先看 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-18 06:41",
       "isNew": true,
-      "tickers": [
-        "2330",
-        "2454"
-      ],
+      "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeGozZm9wTWdyeFV2LUcyb3FHcDBNV2o2UTFMQ1dTcHRmSHNiaEl4Q0tuakZST3hZTDZ0V25aR0R6LTV3RlQ5aXFya3ZuZ3ZVdjFhajhwYnFkSXhDaDFoUDJtRThmUQ?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03QzVGUzhlZHhBMDJYU0pLRS05WU96OUVzUG1kUW5MZWRzcnRTOFhqdU81UmdLUDJBU3FRdTliWG92cXY0X2I0M0l4STQyWWZfRGIxVHUzRkRDd9IBX0FVX3lxTE9YX1JLRjBORFBZOXhrRTFUazBpUmVmalRGbjhrdkw1dEx1SmtOS2k0S3ZmRU9BSWp1QTlPaUs2cEdjYm1CNFFuUnVLQnUyUTVabG9TMHc1NkszT3VfSDdr?oc=5"
+        },
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fRF9QMDd1WnN5UlRGSXZKME43V25CV0F4TG05VlRlS2VScVFwWHZrd1lrakFfaXl2V0lHbHBUazBfaTFzUl9HQ2RialhWNHh5bng2bXlKbVBSQdIBX0FVX3lxTE1ydGlfQVpEelEyVHBabVJKNDQyOEVUcGxIV2d0VEtkYTZ5SC10NFdfZEpqNXI4MV9rN3NmSW1PczJjazlVa3RkZ1p4akM2d3k4T21nX21reGhjUllZSzE0?oc=5"
         }
       ]
     },
@@ -222,7 +356,7 @@
       "summary": "美股、台股ADR齊揚助攻！台指期夜盤狂飆1538點 站回4萬關卡 Yahoo股市",
       "topic": "台股盤勢",
       "time": "2026-12-18 06:27",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -238,7 +372,7 @@
       "summary": "美股連二揚！輝達飆近12％領軍半導體強彈 費半重返萬點、道瓊大漲逾千點 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-18 06:11",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -254,7 +388,7 @@
       "summary": "證交所攜手台新證券 共同舉辦推動優質企業啟航資本市場交流會 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-18 06:03",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -279,6 +413,11 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5676387"
+        },
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fZXFISXB0MlpOaTBKc2Z5bHVVS0d0aXhJVHp1aHpNZ2dJZzhyR2V5ZXBvbkR4dzRqaWNMaEdsZUI2ZnNzNkpKWEhrVFBpSjh1eWdFempFenN3WGxDQnNn0gFkQVVfeXFMTndSYnNTQzlwNjBTY0x4RGpVQ0pLMTdBeTB3TjV0dUVNN3pSSm9MR1Y1cllBQ29SOENLSlJtdWwtOE5MNERZOGFVNHJjekJxUnBVRkRBcVdMX25CRkdreTNvYVpUbA?oc=5"
         }
       ]
     },
@@ -288,16 +427,11 @@
       "summary": "快訊／台指期夜盤飆逾1500點！4萬點收復 台積電夜盤漲4.13％ ETtoday財經雲",
       "topic": "AI／半導體",
       "time": "2026-12-18 05:56",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
       "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqRWd1QngzNzZhUHM1a2J6bEJNbzlRb2R6eUowT1NTMkRUUlZWX2pNTy1MUTE2MXVDRTB3Y3Q0WTlQaXRERUU4emxXeWZna2xa0gFQQVVfeXFMUGpFZ3VCeDM3NmFQczVrYnpsQk1vOVFvZHp5SjBPU1MyRFRSVlZfak1PLUxRMTYxdUNFMHdjdDRZOVBpdERFRTh6bFd5ZmdrbFo?oc=5"
-        },
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
@@ -338,7 +472,7 @@
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sQ1dORi1jVDZJWWw0bk5uZWxTbTJfanRyMDBSdVhTYndKZ3lLdnlHS0hXQnh3YWtRaVZRdDZwOHREeVpmWUotSzU2VUdVUXdKOHdBUjg2REw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95UkJsd2NfeVBTS2lIMTh0cXBDTzcxS3pUVUlRZ0FOVXdXdGd2U1JTaEppWnhRc2R3OUJBT2FHY1FiRFgxUWdVR3NMcVY1WkFtY3B3eWdR0gFbQVVfeXFMUEtibVM0VHZyc2NTTWpCVjhaRXlvckgyb1d6YzNOanNBaml5bEhMa3RzYWp6WGdmX3dTZ2VwN3AxTmxPRkxhT0QwcFVBNHdXU2lQQl90OEZjbzhZdw?oc=5"
         }
       ]
     },
@@ -607,6 +741,22 @@
       ]
     },
     {
+      "id": "8b5b15d3712d",
+      "title": "央行：房市鬆綁態度還是很審慎，升息具平衡效果- 新聞",
+      "summary": "央行：房市鬆綁態度還是很審慎，升息具平衡效果- 新聞 MoneyDJ",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-18 05:24",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGlMNFgtWVc2SGhNVUZ1al9faEJrY21HMklNOC1PSVIwUTN6MFBEWVdINVJkcVZ1d08zb3duVDJxbUJLQkgtQTNfb0QxRGxDejJjM29rVWFSZlcwT2NmdG5Wclg4bjZfLUZCbEpfdk5OdElJZ2RHTllEQXpuRUJYa1VTZlJxd0N3RmpscXA4LXVpUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ed901e933542",
       "title": "中東油輪遇襲加劇供應疑慮 國際油價續漲",
       "summary": "中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。 路透社報導，布倫特原油期貨上漲3.48美元或4.04%，收在每桶89.66美元。 美國西德...…",
@@ -633,29 +783,13 @@
       "summary": "12月17日期交所夜盤行情 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-18 05:10",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yc1dlZ3cwT0lTcXRYYWxUREJIdmZBX013ZzFGMmdCSG1ycnZKMmo2bFJ4bWhkbG5qVFVDOEFma3NPdWl6TDFqT1RHX2dEMXN3X1ZEamRWOTFsLUHSAWBBVV95cUxNLWozQmhVT2ZlTXp5Z3dRcm9iajRsb25HRHBkNWJZempYdHE4YWdYSHI1TVltanVOc0diNTdUVW4tYWF1MjlZUHlpT1UzWU9vR3d2RVlRaGxyTGN5VEF5RDg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0a39ed56311e",
-      "title": "12月18日 五件財經大事搶先看",
-      "summary": "12月18日 五件財經大事搶先看 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-18 04:38",
       "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "經濟日報",
           "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fRF9QMDd1WnN5UlRGSXZKME43V25CV0F4TG05VlRlS2VScVFwWHZrd1lrakFfaXl2V0lHbHBUazBfaTFzUl9HQ2RialhWNHh5bng2bXlKbVBSQdIBX0FVX3lxTE1ydGlfQVpEelEyVHBabVJKNDQyOEVUcGxIV2d0VEtkYTZ5SC10NFdfZEpqNXI4MV9rN3NmSW1PczJjazlVa3RkZ1p4akM2d3k4T21nX21reGhjUllZSzE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yc1dlZ3cwT0lTcXRYYWxUREJIdmZBX013ZzFGMmdCSG1ycnZKMmo2bFJ4bWhkbG5qVFVDOEFma3NPdWl6TDFqT1RHX2dEMXN3X1ZEamRWOTFsLUHSAWBBVV95cUxNLWozQmhVT2ZlTXp5Z3dRcm9iajRsb25HRHBkNWJZempYdHE4YWdYSHI1TVltanVOc0diNTdUVW4tYWF1MjlZUHlpT1UzWU9vR3d2RVlRaGxyTGN5VEF5RDg?oc=5"
         }
       ]
     },
@@ -692,12 +826,28 @@
       ]
     },
     {
+      "id": "ae5229652de4",
+      "title": "法人看央行升息半碼 營建、資產、金融股將受惠",
+      "summary": "法人看央行升息半碼 營建、資產、金融股將受惠 經濟日報",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-18 03:26",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6djJKTWxZdnJ5RlJGdXpJenJSQ2ZoWjE3ZnNvR2FpbVY4M2dUYU9fLWxtVG9EVGZGUFA3LXhKTElqdWxLUlc3WkFsTUU0ZTY1SFE5d3VOeXNHZ9IBX0FVX3lxTE1yVXRTNGc3ZzY1UGs4cTBWMTBIeVd2dGNKYnVQZzRlMlFzRUJtaU9GWEFKUS1JSERfVnVlSldHT2lfRUlSbkN0eUJicmVkaHpMencxZU9LY1VpQ0lsMVg4?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b44d84516436",
       "title": "後量子加密技術升級資金聚焦- 日報",
       "summary": "後量子加密技術升級資金聚焦- 日報 工商時報",
       "topic": "資安",
       "time": "2026-12-18 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -758,20 +908,66 @@
       ]
     },
     {
-      "id": "555412a99e45",
-      "title": "東南亞中小企業搶進AI 數位基礎落差成最大轉型路障",
-      "summary": "東南亞中小企業搶進AI 數位基礎落差成最大轉型路障 Yahoo股市",
+      "id": "3f20adb92308",
+      "title": "德州 AI 用電卡關 影響180GW算力 衝擊緯創、鴻海、廣達等出貨",
+      "summary": "德州 AI 用電卡關 影響180GW算力 衝擊緯創、鴻海、廣達等出貨 經濟日報",
       "topic": "AI／半導體",
-      "time": "2026-12-18 02:26",
-      "isNew": false,
-      "tickers": [
-        "1303"
-      ],
+      "time": "2026-12-18 02:57",
+      "isNew": true,
+      "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQTDNDeUNoV09QWjZvVkhud19OVWlrMGw5NGdLdFhxM0NtZnZnaVZma2l0YVctNW8xRWYxMTZsUGNBeGxOS0JpUXdBc0dEQWVibUotUV9sNkpPNk1IaFFqU2xGaEJHMlNjX2VWTmI3QjhYZDA3ZGF6QzdITWRSb1Y0VEMxaGxXcl9MMlFPS1NMRGtBYmhrVFJXMko5bjU4UVFzUW9KTG1VSzNVOFVaSS15WUxBUHZqOFhDeDdXR2ZLLWR6OEJmOHFTU1FldzItMTVQdVdwcnN0LUZkOEpPOFNCR09iZnBiMjZheGtiSk84VU85NXhhaXBUQkd5SUFDSkp2LVF1cnVrekZ1MWZfakl6dHp5eXJGT2JJVXFxeXptcEkxRE5EZndFZFViWXB6b0NmY1RlRDdQTWFBeUZ4VEpDVWxlRGdqamk0cWZ4UERjeDkzbFJXamhnVGxrOWM3WWE3Y2tWSEJhRQ?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SLVRYOHhxR01zZkNySnRzT2JEOWp6Nl9oa29NZTZ3YTlleUMwbjFTamZwM0pXMXBka1RreWJTTTlscEgtSWIzdEZUelNsMmhXdVFsRDZGa01YUdIBX0FVX3lxTFBzcTN0cHRKWW5jaUFkSVVRbHplemZCMElxWTZzaGhDb2dBd2ZRWHVYckFHQ3VQTXVNa2M0TmhLeURsX290bFROeU5vR2RGcGdxU1JsRGM2bHVkVTZMQTRJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "26b83ab3fc2e",
+      "title": "三星唱旺記憶體 看好2030仍供不應求 | 產業熱點 | 產業",
+      "summary": "三星唱旺記憶體 看好2030仍供不應求 | 產業熱點 | 產業 經濟日報",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 02:51",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UZmgxeXhMS241MFJ6eThIcGJHcE5DNlpFc0xZRXdPT0k5akxyLXdqOHNBT0hnNXQwdVhuYzJRZkhlbEVyakxqaWJNR3BsMGlrVHZHTXRPWXhrdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3bf0d68e96c0",
+      "title": "鴻海集團衝刺業績 多路進擊",
+      "summary": "鴻海集團衝刺業績 多路進擊 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-18 02:47",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0RSTnBXV3VjNkVFbjU1eTRxdjc4blZwLVdORlNSNjVTb1FrTlFDRWMzWktUUk5nOXBTanlzcjVRQk12dVRrU05TNGFBWnNrc1A4Q09FcmlhZ9IBX0FVX3lxTFBPQ2RxLVhweUhfTVhpd1hvUHlpa2gtdnY0X1RPUUpkUXNvSkJ5b0FKT1hCNW1tSmtVdk5UYU1VX1pJb3JFOEtReV9tVmxvUXF5a1JHTmlvaWtQU3JCaGx3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "81814696cb90",
+      "title": "鴻海驚爆員工盜賣輝達晶片 集團報警配合調查",
+      "summary": "鴻海驚爆員工盜賣輝達晶片 集團報警配合調查 經濟日報",
+      "topic": "AI／半導體",
+      "time": "2026-12-18 02:47",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UVmhlVmhYSjZHUklQdFlVb2tZTmNKUHEtNk90NEpqcVQ3YndUVlhCVFV0LUN3ZTdvUzdfdDJ2UjJwRHlSb3Z2QlR0S3BmY3pxZnVaaU5KUVNjQdIBX0FVX3lxTE5PX1RnU1dYZGZqWVdsazlSdjlVNzl3QVMtTzJrS0tNVUgzNEdlNGE3YWMxWXNqb2J1bTRDMUl3SzM1UmpJSVdEUGNtTlJ1Z0xKa2Vka2g2RktFXy1DSWgw?oc=5"
         }
       ]
     },
@@ -794,17 +990,12 @@
     {
       "id": "0c2936e192cf",
       "title": "歐洲央行如預期升息、英國意外按兵不動 歐股收高",
-      "summary": "歐洲央行今天升息1碼，一如市場普遍預期；英國央行則出人意料地按兵不動，未連續升息。上述利率決策公布後，歐股漲幅擴大，3大股市今天均收高。 倫敦FTSE 100指數上漲99.64點或0.95...…",
+      "summary": "（中央社倫敦17日綜合外電報導）歐洲央行今天升息1碼，一如市場普遍預期；英國央行則出人意料地按兵不動，未連續升息。上述利率決策公布後，歐股漲幅擴大，3大股市今天均收高。",
       "topic": "總經／匯率／加密",
-      "time": "2026-12-18 01:54",
+      "time": "2026-12-18 01:44",
       "isNew": false,
       "tickers": [],
       "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5676366"
-        },
         {
           "media": "中央社",
           "category": "中央社",
@@ -845,22 +1036,6 @@
       ]
     },
     {
-      "id": "8b952840befb",
-      "title": "4億元賠償款沒人領！3萬人次投資人快查 金管會推「錢找人」",
-      "summary": "4億元賠償款沒人領！3萬人次投資人快查 金管會推「錢找人」 ETtoday財經雲",
-      "topic": "台股盤勢",
-      "time": "2026-12-18 00:24",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXlwb0tqNVMwSkFVVlhXbUFJRGRfR2ROWFI3YndwcU9sSzY1dEpYbENadVQzZUszSXN3UmM0dEdJc1JjUUxIdDZCT1E0X2hj0gFQQVVfeXFMT2c1eXBvS2o1UzBKQVVWWFdtQUlEZF9HZE5YUjdid3BxT2xLNjV0SlhsQ1p1VDNlSzNJc3dSYzR0R0lzUmNRTEh0NkJPUTRfaGM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7438a344d080",
       "title": "全球掀起PQC升級浪潮 偉康科技搶攻後量子數位信任商機",
       "summary": "全球掀起PQC升級浪潮 偉康科技搶攻後量子數位信任商機 iThome",
@@ -877,22 +1052,6 @@
       ]
     },
     {
-      "id": "933b09b67cb5",
-      "title": "Fed明年還要升息幾次？哈瑪克估還需數次 古爾斯比憂AI熱潮推高物價",
-      "summary": "Fed明年還要升息幾次？哈瑪克估還需數次 古爾斯比憂AI熱潮推高物價 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-18 00:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55ME9JcmhEc056WVUtSGJYLTVFUnpJTi1FbW1WN1p6cmQtOHdLU1JGRC1QX2lQZ1VhSmd6RWxvR2lFbWFlMjNqUElBNklrbVU?oc=5"
-        }
-      ]
-    },
-    {
       "id": "685ba53c586c",
       "title": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景",
       "summary": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景 經濟日報",
@@ -905,22 +1064,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdEJBaHptZV9CMEw3eTJnU01GLTFPelJ0czJBOV9ocVlHY1ltalFxS3BIanBETEdHc0hKUkdVOHNmYkI1Z3RGaFA3MGRrNGgxc3hMX1FGVEtpZ9IBX0FVX3lxTFByN29pOWlfUU9iOExKYWJfMUVSMVlLWFdMbU95b0gtd1N0aGVnY2N1a0RITjduY1VlWkxUU2dqemU1enllVXR4dmJCYmc0RjZPdGFtZkpjWDNrWTNZQU0w?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c44a3222c8d7",
-      "title": "軟體股2027年有望翻身跑贏大盤！瑞穗點名六大首選 甲骨文、Snowflake入列",
-      "summary": "軟體股2027年有望翻身跑贏大盤！瑞穗點名六大首選 甲骨文、Snowflake入列 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-17 23:20",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jQW1hbnVJaU1tUEg2ZTZFZjRUTlZDaDNtVFdOdzMyajl5N092ZFlkWWZ0UE4xX0NoQm51UkRyczF2eUdra3JaZnl5ZGo3RWs?oc=5"
         }
       ]
     },
@@ -1053,106 +1196,6 @@
       ]
     },
     {
-      "id": "3d2775804993",
-      "title": "盤中速報 - 英特爾(INTC-US)大漲5%，報56.33美元",
-      "summary": "盤中速報 - 英特爾(INTC-US)大漲5%，報56.33美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 22:48",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02TWE4OFBxSWJsZWpmcy1XYmtrVTBrbTF2R3ZFemZfcDFFYTlhbC04aVY4cUlvSmxxNTQwUGZOM29udXBJZGtkcF9zZ1pDams?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bfaf1519115f",
-      "title": "盤中速報 - 高通(QCOM-US)大漲5.05%，報165.15美元",
-      "summary": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.06%，報167.21美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 22:48",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMc2o1ZEEwandVUW5TUlAydjgzSERZOFJOa094RGM0N21Sb0Y5QzhINnhHeENCOEJVR1N0NERPN0I1ZUhXbmx6Uk1XRDhyYXc?oc=5"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTmNmajVoSWJxVkFyODBNbXdRaWozc1lBeU9mZW8yTDRZNHQ1SHhfdXp6UDF5WDNub1BoUlRQVFMwNTZGTndYRUNSbExuSnc?oc=5"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JZFd2SktJQkdHZmdZRUQ2cndrM0FGaDBsTmlqWmN0NGdUMkJLbDd5clg1Nll3WVRveEMzb2tiVEoyZWQtbDdlU0ZEY3lHTTQ?oc=5"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5icGU3TWNJaHp4bmwzOE8zZ1pfaWprb3cwcl9CT2dPaGNwNFlIcnVWcUlPejNSSjc1djFiOGt4NVRJVWZzNmV3aFhrbDAyV0k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ff8d578739f6",
-      "title": "盤中速報 - 超微電腦(SMCI-US)大漲5.08%，報24.21美元",
-      "summary": "盤中速報 - 超微電腦(SMCI-US)大漲5.08%，報24.21美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 22:46",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMk9KWVAxOHVUTnM4UWVvRFJ1VnhGRWIzUjlVUlhWZUFQTmIzTHdXZHN0S2ZZUVU5M2ZQZVo3eGtrcnpxaWpWSzlwNW00Zmc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "411fe716426e",
-      "title": "盤中速報 - 連貫(COHR-US)大漲5.13%，報272.26美元",
-      "summary": "盤中速報 - 連貫(COHR-US)大漲5.13%，報272.26美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 22:45",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSF9SXzdtd2lON3N6Q2p4Q0JLVnFnUXBhX3cyUmFkNjZJNmtnaFhSaVlMZmc3MF9zdE1kRHlScU0wTl9NUWxYRlJWTUkzdDA?oc=5"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GV3VFWVlxdHdDV1ZwVmU1Z1Z6MjdRTXpJeG5ZZHVzRV9zZk92Sm5jR0RuWG5uSW1ZSTZvMmk0Sl9qcFpBTi1QQWtFTS1LSjA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9822747d9af0",
-      "title": "快訊／美股開盤噴發！輝達大漲逾7％ 費半飆近5％",
-      "summary": "快訊／美股開盤噴發！輝達大漲逾7％ 費半飆近5％ ETtoday財經雲",
-      "topic": "AI／半導體",
-      "time": "2026-12-17 22:40",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LeFplT0xyekRSS1I2YmVMVzZhWGpjNDdRTUtvbjg2VllOdkQ5Ujh1RzFNSG00OUh3Ym0yc1VrQWdvZG84SmF4YnRLNnlrUngxSWfSAVBBVV95cUxNaXJfVElNV2NHaDdhbGtxcU9YNm13SXhVNmdRd2xVOFM5WHduc1hQNnY1S0NMa3MtVVVvWk9Qa0lXVVI4VE0xY3JqSUFlMF9KUQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "748b51637d17",
       "title": "威剛斥資 1.72 億元認購撼訊私募股，布局電競與工控市場",
       "summary": "記憶體模組廠威剛於公告，將斥資新台幣1億7,157.5萬元，全數認購顯示卡廠撼訊科技本次發行的250萬股私募普 […]",
@@ -1165,24 +1208,6 @@
           "media": "科技新報",
           "category": "科技新報",
           "url": "https://finance.technews.tw/2026/12/17/adata-invests-nt172-million-to-subscribe-to-tul-corporations-private-placement-shares/"
-        }
-      ]
-    },
-    {
-      "id": "6f5f063aceb3",
-      "title": "Palo Alto Networks to acquire Clutch Security to strengthen AI security",
-      "summary": "Palo Alto Networks to acquire Clutch Security to strengthen AI security TradingView",
-      "topic": "AI／半導體",
-      "time": "2026-12-17 22:27",
-      "isNew": true,
-      "tickers": [
-        "PANW"
-      ],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbS12SlNBbkFmUVltVlRQVXFkTWY5Z2xfSzRxalhmYzlmTmlnVzd5MW1MQlJOTERLZUlxLWhTZGxBUWRfOU9IMUN5NUFnM3QwRXZlTm1Xc1lOanRuX3dDa1gzM1VuaFQtb2d4UHZubTlKano4cWhaRnluaVJNemxFZC1DYUVxMWxPbkdDX0dJQjhFS3FMcGU5cDJpTFRXSmZfR1dadDhxOTNCNk5RbWZ0V20wOEd2WHRGWEFCWDlUS3NMSHNPcnAzWFRxNm9iUQ?oc=5"
         }
       ]
     },
@@ -1295,66 +1320,20 @@
       ]
     },
     {
-      "id": "7d62dc859dd1",
-      "title": "中信金併安泰銀 金管會：員工股東權益皆會綜合考量",
-      "summary": "（中央社記者蘇思云台北17日電）中信金宣布以新台幣310億元取得安泰銀所有股權，安泰銀工會質疑事前未有任何溝通。金管會表示，目前尚未收到中信金申請案，不評論假設性議題，合併案對於客戶、員工、股東的權益保障，審核時皆會綜合考量。",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 21:58",
-      "isNew": false,
-      "tickers": [],
+      "id": "64a81e5e9c71",
+      "title": "Palo Alto Networks (PANW) to Acquire Clutch Security",
+      "summary": "Palo Alto Networks (PANW) to Acquire Clutch Security TradingView",
+      "topic": "資安",
+      "time": "2026-12-17 22:00",
+      "isNew": true,
+      "tickers": [
+        "PANW"
+      ],
       "sources": [
         {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612170366.aspx"
-        }
-      ]
-    },
-    {
-      "id": "57aefb15ac2e",
-      "title": "歐洲央行升息1碼符合預期 持續緊盯通膨壓力",
-      "summary": "（中央社法蘭克福17日綜合外電報導）歐洲中央銀行（ECB）今天一如外界預期宣布升息1碼（25個基點），使基準存款利率達到2.75%，這是ECB今年最後一次升息。央行強調持續緊盯通膨壓力。",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-17 21:57",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612170365.aspx"
-        }
-      ]
-    },
-    {
-      "id": "1b40fa22f158",
-      "title": "美國擴大半導體技術出口管制台灣未獲豁免，經濟部聲明將爭取更便利措施",
-      "summary": "針對美國商務部於15日宣布將量子與半導體等關鍵軟體及技術納入出口管制，其中備受矚目的晶背供電相關電子設計自動化 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-17 21:50",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/17/taiwan-has-not-been-granted-an-exemption-from-the-u-s-s-expanded-export-controls-on-semiconductor-technology/"
-        }
-      ]
-    },
-    {
-      "id": "03bb8682d8ab",
-      "title": "台指期夜盤上半場開高走高 多空交戰39K、挑戰月線",
-      "summary": "台指期夜盤上半場開高走高 多空交戰39K、挑戰月線 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-17 21:44",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ncjlrcFd3dEVTMWpJeER6QkJNWEM0ekFpclJIcXlGOHlhYllFeGVJRzJlSDliMEZVZXZzWmFxSkZFUDJ5UDhXcEwtSXlzUUJ3WWc2Q1FVS2ZDemvSAWBBVV95cUxNRjJEVC1rTjFsd1A3UXBKTHQ0enpITk9HZmF1YjFaNVhENzVoOWJKemgwU1BNSmtTVjlhQmYtemJIaWs4YjBER1lKWjVlWmszeEdmOTNhX1hlLVRoVW43X2I?oc=5"
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVFdfVzNoR3dvd1hIVUZqZy04aHlvUFRVakRlYklyb1FGZzNvN3FkNTFpa3dpM0ktWlJSVzV2b250dDVPeEhKeTNwaGxrVkRDMEdiYjB3TExTTXhGTUlvb2lkOGhTbU5NbUtHNUpBcXdhekRDb3l1Y0hBMUE1eWZMSFQwa2MyRTlCa1NMUUlDeDVjQm5VU2pUZFlXTjJpcjg1dUdoLUZ5MUk4QVJ2WG5hSg?oc=5"
         }
       ]
     }
