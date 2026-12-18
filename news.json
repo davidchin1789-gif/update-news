@@ -1,19 +1,67 @@
 {
-  "updatedAt": "2026/12/19 06:29:48",
+  "updatedAt": "2026/12/19 07:03:16",
   "count": 80,
   "news": [
     {
-      "id": "70412c2f2c03",
-      "title": "美AI發展政策不明 台股短線仍震盪、價差交易為宜",
-      "summary": "美AI發展政策不明 台股短線仍震盪、價差交易為宜 ETtoday財經雲",
+      "id": "6c13bf797f69",
+      "title": "中東石油運輸持續 油價互有漲跌",
+      "summary": "（中央社紐約18日綜合外電報導）市場權衡中東船隻遇襲與石油出口維持韌性之際，油價今天互有漲跌。",
+      "topic": "台股盤勢",
+      "time": "2026-12-19 06:35",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612190010.aspx"
+        }
+      ]
+    },
+    {
+      "id": "6a5769073b3a",
+      "title": "AI前景疑慮緩解 美股連3天走揚",
+      "summary": "（中央社紐約18日綜合外電報導）市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢。",
       "topic": "AI／半導體",
-      "time": "2026-12-19 06:05",
+      "time": "2026-12-19 06:28",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612190009.aspx"
+        }
+      ]
+    },
+    {
+      "id": "e0b0ff43fdd9",
+      "title": "立院通過AI紅利普發現金｜新聞事件整理與重點摘要",
+      "summary": "立院通過AI紅利普發現金｜新聞事件整理與重點摘要 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 06:13",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY3dEYnNNem5vSVVfUVVyNnNXM1VlOV9zUmlFVjNReHJVaTZITlBOeFloU2diTnB3ZGUwV0xWYkFWYWNqNDctQVVVaUMycWlCUUs0OTJTeWJVMXlPdHJSZDBaUTdJV0RZX0FuckNObWFYdXpyQUJLMU5WaE1YbEU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "70412c2f2c03",
+      "title": "美AI發展政策不明 台股短線仍震盪、價差交易為宜",
+      "summary": "美AI發展政策不明 台股短線仍震盪、價差交易為宜 ETtoday財經雲",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 06:05",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WVFJ5c0xZUHVKTW1aamUxVnhjYnBWT0Z5NF9VeHhKWnkyWWF1OWdoWkFQT0lsWjVRYkRYdUhYWDlQdlhkVUdWVHpfY0p4WEJDcnfSAVBBVV95cUxOWjhjSUhUTFUtWVVUUkttVEVhOXhZNE5Ga3BoSHFLVWNvX1NoTW41MnlwcTRVaFo4c045Mjg2a1ZGdVo4UEk4Y3pfS2dCdWNXUQ?oc=5"
         }
       ]
@@ -220,7 +268,7 @@
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wc2tBQjItSzV1aWNBc3N4OEphVmJHMmlsN1hyTEtlWWpHVzFVb2ZmQ0laelhtaUN0eFZuTWxmM3NqblZhdk1Db0JQVFpfbmV4YjhGTEhCRms?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95NWVYZDQzNmxwd1poaFVaRExyS254ZDlCVFRjdzdmUFM4TUp4bXpEUDdNUEYzald1UkNPZURnaW5pWDE0NWpxaUN6UHFNbUVzZUFuTFJ30gFbQVVfeXFMTldjVHYza2ttQnpfMXdHNzY2T2R0UkFvYnlPUUdvVGh3Y3RNX3F5S2VKTk93aHpmZWN3Y2thWXRGTklraEM4bHdhejhZd042VTdLRnFPM2taRTk0MA?oc=5"
         }
       ]
     },
@@ -295,6 +343,22 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyLW9GbGcwUWY1ZUtmUTZXVGZmTE0wWGNVSTBfQ0k2ZjFiVEc1T04xeWlnT0VzRVBBdm5EeWl2Nkp0YTVuclRiSlJZRTNqdF8xWUNPRTdR0gFbQVVfeXFMT1dWWG5Wc2Nqbjg2cXBwWlpCdHdLUng5U0wtWEF3THZyVW9PVDI5QnRPNWdUbWk1MHdTU3A4SG5TTFFjUTFHSXA0c2hYVE14WnhfWDVjUE1Mb2lxRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "82ce8005b46f",
+      "title": "12月18日期交所夜盤行情",
+      "summary": "12月18日期交所夜盤行情 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-19 05:18",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTm1IcTZpNEs5cTNGQUhTdk9vdnlYU2xPRkI2WkhqUVhQRUNTYy05LVVNTlNzTVc0dktWS0FuazZicWRrYjV2YmNpdG00U0NCdjFaMjBnaFhWTTTSAWBBVV95cUxPcmJRZzJHcm1oTklVT0Z3TDJhZFBWbGJEcktNX1hFU01vai1mbXpHb1dDQnJtSnh2VDQyMHR5ejBQYlE2dk81Nlhsa0pLeGxsXy1renhybkw1ZXBFQkJPVkw?oc=5"
         }
       ]
     },
@@ -474,6 +538,11 @@
           "media": "Google 資安",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HbmlwSGxscVp3WHM0OWJZTUNLVGc0Y19SU3FSVi1RdjhvTjVEaHhjUnpjQzVWV0paNVVqUWIwRTBQcXU2NHpQTy13QUNHLVNWSzdacUFfWEQ1SzRiQm9fSThtVGFIaFdTNHpz?oc=5"
+        },
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSV3FsVDBaWUpjTE1KeFZldk1yb0hsdFpfRmp3VHVaaGhFbDU0bTZTaDJ6TWp5VHN5UEpBcUo4ZmtkSE5STkJobWJVN3RucVRhMjJuMTVVTjVHcUk1aTdfMVhuUkw4UjNOVTA4?oc=5"
         }
       ]
     },
@@ -506,6 +575,22 @@
           "media": "工商時報",
           "category": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUHltQVktejZIREl0b2JOZl82eXZLOEtIMGdsUDFWR1U3SkhpQng3VkZMQ0Y2azVtS2VpOUMyLWI4V3UzYmkxTUc4SmxyTm9WU0ZXbTM0SWE4SDNjNkw0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "57a8f97cc36b",
+      "title": "日本央行2026年第三度升息｜新聞事件整理與重點摘要",
+      "summary": "日本央行2026年第三度升息｜新聞事件整理與重點摘要 Yahoo股市",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-19 02:56",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xZWt3RThRRGdtZTdOWXJKaVdpVVRpUVh1aFFjeGJSekxCZEdnX3BHZllhaEVKMWZLX01tcERkd25VU09Jc09zbW1jMldjQ0hTTHFHNXNGd3RxRl9oRkxKZ0U0NjBNWjR5RUJYbTlOSVNPUVBoX1JoNkRQNko1Tms?oc=5"
         }
       ]
     },
@@ -696,22 +781,6 @@
       ]
     },
     {
-      "id": "24c53c457fff",
-      "title": "AI寫程式走向行動化 Claude Code手機版實測引關注",
-      "summary": "AI寫程式走向行動化 Claude Code手機版實測引關注 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 00:11",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNnluTExiZmlZSllkQ09hLUZ4aFhfU01mRzc4aEhsc25mQVlseDFUaGt0dk52bVR1YllCOEV0SUNmRnFOZzR4VERrVUM5UkRCLUhtSFRJR1NqRjBnU1ZBMnd5VS1MN3ZZbVFUSU9pNUtXcGUtaHpPbUJvTEN6emNUOERvc1EtWDV4LXplc1ZXU0E0NkFmLUN3OC1CV3FJUWM5S2FvMkR5VDVsbUlFYWVmSjNiaHdYM1RObTRCRUhXQXY3TVF5b1c0NHJLR0VRTE83UFU3Y1ZSdTNOeFQ2WVNuNHhaNmVSZFVqOUJLbWctemlFbTVrTGJoX09IcE9OQ29hT2R3RU1VT2R6QzlVSUYyT3RVS0F5WmxMc3picUlmREhKemhWREc5RGRvWE5VZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "340b4deb2236",
       "title": "日中韓半導體競爭升溫！台灣不能只靠台積電 完整產業鏈成關鍵",
       "summary": "日中韓半導體競爭升溫！台灣不能只靠台積電 完整產業鏈成關鍵 經濟日報",
@@ -726,22 +795,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyUnJXcVFXRE1PUnBQanBGLVFEQXN1a0VwX0hjQTlJMUI1T2tubWM4RndVWUk4eDNRcldOSXo5UnpXRE5wTFFSRVByRVE1VWV5WWt3SzlJcUxSZ9IBX0FVX3lxTFBuajJqSnU2S3Rxd3QyMmZJTU9tV3dPVTg3RWpVS1pYdkMyYmtZNFYycnFvZDJfYjlPVEV1RExCa0I3RDhWWjEtMG1lcG5Bd2VENnJIandVZG91NVRTY0tF?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "00fb6a7d469d",
-      "title": "企業生日快樂／聯博投信導入AI 提升流程效率",
-      "summary": "企業生日快樂／聯博投信導入AI 提升流程效率 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 00:07",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTFgtUFhpTlNyS0lrczdNS1paRlFadHBVQjlscjZhMVlwbU8xVEh6YlZha0ZPSXBIOGlqUHFEaVBObldfSGl0LW9pWFRzTlloVUZNaGsyNEswUdIBX0FVX3lxTE9zd3VnZDByV0t1R01QV2hlRkRyZkQ2QmVKdHNEcVBiUWdxVjk4WVk2UGttaThaMmw0bVB6UUYwYnFPWEItb2N3eF9xYWdNNkVfN2RzUHo2MzRjUUlMeVVJ?oc=5"
         }
       ]
     },
@@ -1327,64 +1380,6 @@
           "media": "iThome",
           "category": "Google 新聞／其他",
           "url": "https://www.ithome.com.tw/news/181487"
-        }
-      ]
-    },
-    {
-      "id": "c04f38638041",
-      "title": "今彩539第115305期 頭獎4注中獎",
-      "summary": "（中央社台北18日電）今彩539第115305期開獎，中獎號碼16、06、03、09、21；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-18 22:06",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612180339.aspx"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612180318.aspx"
-        }
-      ]
-    },
-    {
-      "id": "0c062dc342bf",
-      "title": "大樂透第115115期 頭獎槓龜",
-      "summary": "（中央社台北18日電）大樂透第115115期今晚開獎。中獎號碼為48、40、26、08、04、49，特別號01；派彩結果，頭獎槓龜。",
-      "topic": "台股盤勢",
-      "time": "2026-12-18 22:04",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612180337.aspx"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612180323.aspx"
-        }
-      ]
-    },
-    {
-      "id": "f44d7ede66ff",
-      "title": "玉山金參加「2026 FinTech Taipei」 展現AI、跨業與跨境金融實力",
-      "summary": "「FinTech Taipei 2026 台北金融科技展」今（18）日於台北世貿中心展覽一館登場，玉山金控攜手子公司銀行、人壽、證券、投信子公司聯袂參展。今年以「並肩出擊...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-18 22:02",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677385"
         }
       ]
     }
