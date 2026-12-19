@@ -1,20 +1,150 @@
 {
-  "updatedAt": "2026/12/20 05:24:57",
+  "updatedAt": "2026/12/20 05:55:35",
   "count": 80,
   "news": [
     {
-      "id": "65e7b62db3c2",
-      "title": "Canton Network主網啟用ML-DSA-65後量子數字簽名算法",
-      "summary": "Canton Network主網啟用ML-DSA-65後量子數字簽名算法 鉅亨網",
-      "topic": "資安",
-      "time": "2026-12-20 05:03",
+      "id": "0b51f1bf6ab2",
+      "title": "盤中速報 - LayerZero大漲8.68%，報0.73美元",
+      "summary": "盤中速報 - LayerZero大漲8.68%，報0.73美元 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-20 05:45",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "鉅亨網",
           "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JbHhkRm9lWE94bUNtZnF5VUdZTk9RR1VJaWEtd0kzWEpqQXdCcU5lNFVhSldKMUN2SWFpNHBCRzhQUEJiNGJFZ0pHdWtlVUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2M040WUJaaWswWk1kWlZYTlNJZDZwNDVrd015bUVTOWhUdnFhb0xHZFFrVXpJZ1FPRndva3F6dTZXOWJkVVRUZDZDbEV4b1U?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ebd4bd19e48a",
+      "title": "不設最低法定人數，LayerZero擬就費用開關舉行鏈上投票",
+      "summary": "不設最低法定人數，LayerZero擬就費用開關舉行鏈上投票 鉅亨網",
+      "topic": "台股盤勢",
+      "time": "2026-12-20 05:39",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QTmR5QUpUUEdOV3pfTGpoTU1jcnlPYVJaZWQzOUJtMlc2Wl9DUXBLQkVkc1NrWTlEdFRfZFNiYVFXQVAxN0pseTVveGtKdjg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c7240a6d0fab",
+      "title": "10台廠2個人列美黑名單 經部：台美合作共同打擊違規轉運",
+      "summary": "〔記者高嘉和／台北報導〕針對美國商務部工業與安全局（BIS）於美東時間十二月十八日發布出口管制清單，其中包括我國十家企業及二名個人。經濟部強調，台美將持續合作，共同打擊違規轉運，也會主動瞭解廠商違規情形，將強化法規基礎及產業界宣導，呼籲業者勿因圖謀暴利，以身試法。 部分已遭我國地檢署起訴 經濟部…",
+      "topic": "台股盤勢",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782895"
+        }
+      ]
+    },
+    {
+      "id": "809811298278",
+      "title": "輝達晶片流中爭議 川普稱商務部長與財長化解歧見",
+      "summary": "〔編譯魏國金／綜合報導〕美國總統川普十八日表示，他會見了財政部長貝森特與商務部長盧特尼克，以化解兩人因輝達晶片違反出口管制，流入中國一事所爆發的嫌隙。 川普在其位於佛州的海湖莊園，向媒體表示，他剛與這兩名重要閣員會面。前一天盧特尼克在參院聽證會上多次將矛頭指向貝森特。 川普說，「我們剛剛開個會，…",
+      "topic": "AI／半導體",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782898"
+        }
+      ]
+    },
+    {
+      "id": "d1e07c25b943",
+      "title": "禁止採購輝達晶片 商務部新增47家實體 美貿易黑名單 10台廠+2人上榜",
+      "summary": "〔編譯魏國金／綜合報導〕美國商務部十八日公告新一波貿易黑名單，被列入「實體清單」的四十七家企業或個人禁止採購輝達人工智慧（AI）晶片，包括台灣十家企業與兩位個人，其中瑞仕通科技與阿普洛科技被加註「註腳四」（Footnote 4），面臨更嚴格的出口管制措施。 瑞仕通、阿普洛 面臨嚴格管制 …",
+      "topic": "AI／半導體",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782893"
+        }
+      ]
+    },
+    {
+      "id": "60a3b73c54f7",
+      "title": "川普稱台灣晶片是「中國製造」 美方澄清：對台政策沒有改變",
+      "summary": "〔記者黃靖媗、高嘉和／綜合報導〕美國總統川普十八日在佛羅里達州海湖莊園與韓國總統李在明舉行雙邊會時，談及晶片出口管制議題，多次表示「晶片是在中國製造的」，之後又說「是在台灣製造的」，引發外界高度關注。美國官員隨後以背景方式澄清，美國的晶片或半導體政策並未改變，「我們的對台政策也沒有改變，不支持任何單…",
+      "topic": "AI／半導體",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782897"
+        }
+      ]
+    },
+    {
+      "id": "936c3786192d",
+      "title": "向美爭取更正與移出清單 智邦重訊隔離華運 德晉二度切割前董事",
+      "summary": "〔記者高嘉和／台北報導〕美國商務部祭出最新出口管制黑名單，台灣共十家企業與二名個人上榜，波及上市櫃公司。上櫃公司德晉科技二度切割前董事王凱平；網通大廠智邦科技也因英文名稱「Accton Technology Corporation」遭美方標註為列管業者華運國際物流的「別名」（Alias），昨緊急發布…",
+      "topic": "台股盤勢",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [
+        "2345"
+      ],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782896"
+        }
+      ]
+    },
+    {
+      "id": "56d77fad235f",
+      "title": "黃樂案整合收網 BIS封殺晶片跨國非法轉運",
+      "summary": "美超微內鬼與黃樂案兩大違法輸中案 勾勒出晶片走私路徑 〔記者高嘉和／綜合報導〕美國商務部工業暨安全局（BIS）於美東時間十八日祭出最新一波四十七個實體的出口管制「實體清單」（Entity List），將過往外界視為獨立事件的兩大AI（人工智慧）晶片走私案正式「收網整合」。這份清單不僅顯示跨國走…",
+      "topic": "AI／半導體",
+      "time": "2026-12-20 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/paper/1782894"
+        }
+      ]
+    },
+    {
+      "id": "e26f7f064bb6",
+      "title": "英飛凌氮化鎵專利戰 英諾賽科侵權產品維持在德禁售",
+      "summary": "英飛凌氮化鎵專利戰 英諾賽科侵權產品維持在德禁售 ETtoday財經雲",
+      "topic": "台股盤勢",
+      "time": "2026-12-20 05:24",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DNWJPMml4NHAwamdLdUZDd3RCN2JXSF84WXctWnFfM2lzR1E2RDdkMjhyS1VtYWRMQVZWeWRMYzdoMDlGMm5JbWVHNWo5Q0p6WFHSAVBBVV95cUxQLXFaLW9MXzVwdUF6LUR5WHUweWdrSmdGZGhubC1sUmFxSlVfelhEbTZXY2VtWDdiRmo2bnZfZ081M1ZTcldnbk5ocjQ1OGRJWQ?oc=5"
         }
       ]
     },
@@ -24,7 +154,7 @@
       "summary": "量子電腦恐破解現行密碼 資安業者呼籲企業升級後量子防護 商傳媒 - SUN MEDIA",
       "topic": "資安",
       "time": "2026-12-20 04:55",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -900,22 +1030,6 @@
       ]
     },
     {
-      "id": "11b36634eee2",
-      "title": "切割中國！美TP-Link Systems改名Arqorem 原因全說了",
-      "summary": "〔財經頻道／綜合報導〕Wi-Fi路由器製造商TP-Link集團成立於中國，2022年至2024年間逐漸分拆為兩個獨立實體，其中美國實體TP-Link Systems的總部位於加州爾灣，中國...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 16:01",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677924"
-        }
-      ]
-    },
-    {
       "id": "f90c8a5052be",
       "title": "〈大衛像〉都已經 500 歲了，為何 Netflix 電影拿來開玩笑還會被告？",
       "summary": "還記得 Netflix 動作電影〈鬼影特攻：以暴制暴〉（Six Underground）中，有一幕是劇中角色在 […]",
@@ -944,22 +1058,6 @@
           "media": "科技新報",
           "category": "科技新報",
           "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/"
-        }
-      ]
-    },
-    {
-      "id": "b0f6b5b5128b",
-      "title": "女兒一家搬回娘家月付1萬！7旬夫婦客廳被霸占只能躲臥室 3年後崩潰了",
-      "summary": "〔財經頻道／綜合報導〕好心讓女兒一家搬回娘家住，沒想到最後連自己的家都快待不下去！日本一對70多歲夫妻，兩人每月合計領取25萬日圓（約台幣5.07萬）年金，名下有一棟35年屋齡的透天厝，還有18...…",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-19 15:35",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677873"
         }
       ]
     },
@@ -996,38 +1094,6 @@
       ]
     },
     {
-      "id": "88f75c89ff8f",
-      "title": "日本人寧願領低薪也不離職？真正讓他們下定決心走人的竟是「這件事」",
-      "summary": "〔財經頻道／綜合報導〕薪水低、休假難請，這些乍看之下最容易成為員工抱怨公司時首先提出的問題，但實際上，卻不見得是促使員工下定決心離職的關鍵。根據日本人力資源研究機構「PERSOL Researc...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 15:25",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677717"
-        }
-      ]
-    },
-    {
-      "id": "048f69d805c7",
-      "title": "不是打電話！川普曝透過「代表」與黃仁勳溝通",
-      "summary": "〔財經頻道／綜合報導〕美國總統川普週五（18日）表示，他透過代表（representatives）與輝達執行長黃仁勳溝通，關於被問及新加坡雲端運算公司Megaspeed的前高管黃樂時，川普表示，...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 15:07",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677864"
-        }
-      ]
-    },
-    {
       "id": "63c58d0cb764",
       "title": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
       "summary": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價 鉅亨網",
@@ -1044,22 +1110,6 @@
       ]
     },
     {
-      "id": "37e2f4de66ec",
-      "title": "台企被列美晶片管制黑名單！許美華曝「超慘結果」：公司可以收了",
-      "summary": "輝達（Nvidia）AI晶片走私風波持續延燒，美國政府週五宣布將47個實體列入出口管制黑名單，其中包含12家台灣企業及個人上榜。反紫光奇遊團成員許美華表示，該名單恐怕只是第一波，...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 14:54",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677637"
-        }
-      ]
-    },
-    {
       "id": "06339331a9df",
       "title": "台企遭列美國出口管制清單 經部：部分已被地檢署起訴",
       "summary": "（中央社記者梁家柔台北19日電）美國商務部工業暨安全局（BIS）今天發布出口管制清單，包括10家台灣企業及2名個人。經濟部表示，這次被美方納入的企業與個人，部分已因相關案件遭台灣地檢署起訴，未來也會與美方共同合作打擊違規轉運，並主動瞭解涉案廠商出口資料與違規情形，未來也會強化法規基礎及產業界宣導。",
@@ -1072,22 +1122,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612190106.aspx"
-        }
-      ]
-    },
-    {
-      "id": "8e5bb1b9423d",
-      "title": "好市多綠色價標有玄機！老會員都看過 隱含意義一眼就懂",
-      "summary": "〔財經頻道／綜合報導〕好市多（Costco）相當受到消費者歡迎，其中一個原因就是商品價格，而許多消費者都知道好市多在價格標籤上藏有玄機，價格尾數藏有降價優惠，但很少人知道的是，好市多除了常見的白...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 14:40",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5677718"
         }
       ]
     },
@@ -1298,38 +1332,6 @@
           "media": "工商時報",
           "category": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IQ09BQTZFRmQ2SlRGbHBZeW1seTB0ME5BR1J3eDdfYWlJXzk4SGpCbWZDNXdIdmUxMllJTTNEbkJxWnY2SXBuQ0NIUDNQQld2bDNLVVdVRlpMN292eERz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e771b521f60a",
-      "title": "輝達不賣晶片反而更賺？伯恩斯坦揭「以租代售」暴利潛力",
-      "summary": "輝達不賣晶片反而更賺？伯恩斯坦揭「以租代售」暴利潛力 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 13:33",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uSkYyeHgzbHlCbV8xeFRjZHplcGRTOGp6MEszTzlyeVh1R0lpRGhfRXBWb0ZCTi1sdWl3T2thUVk4S1pFTUJYbnJ1ekVnZTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5dcf2f9d678e",
-      "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
-      "summary": "暢銷作家迪帕克·喬普拉（Deepak Chopra）近日發表評論指出，生成式 AI 的產文速度驚人，僅需約 4 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 13:30",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/"
         }
       ]
     }
