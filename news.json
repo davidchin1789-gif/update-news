@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/20 04:22:42",
+  "updatedAt": "2026/12/20 04:57:07",
   "count": 80,
   "news": [
     {
@@ -440,6 +440,35 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5678048"
+        }
+      ]
+    },
+    {
+      "id": "16ae716c621f",
+      "title": "討論牆| AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？",
+      "summary": "討論牆| AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？ LINE TODAY",
+      "topic": "資安",
+      "time": "2026-12-19 20:48",
+      "isNew": true,
+      "tickers": [
+        "OKTA",
+        "PANW"
+      ],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QU2V2MGRuOHlLeENjOUlOSmNhOE5GdFNIajVxQXpuLVpSNHV6WDVjQlY1S0NLLVlkYkFhbm5wZnJlbGhlcTEzdXE0TTlicXRtTElqLXZxUDQ4MjFucTdpaEwyVjE?oc=5"
+        },
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yOUVWbGEzMGFLSXl3QUZkNzR3Sl9mYlVpM1NmODRkSHBJX2MxS3RSS0QtRnE0TW9TTHQxbXp3Z09CdkNxN0pKaHBSTU03VkljVGlLbV9VaTI?oc=5"
+        },
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUDVORzYzbHRIRzcxSzdnR3EwRjhaTDF6UkQ4TEpJUUpOeVRKbGRpWV9OM1VLQ0lLNHZtZk10elpEbFRwZ05BWmQtLVc4dDQ?oc=5"
         }
       ]
     },
@@ -900,24 +929,6 @@
       ]
     },
     {
-      "id": "974038fe6d0a",
-      "title": "Datos clave: Palo Alto Networks eleva sus proyecciones para 2027; Wells Fargo sube el precio objetivo y Burry adopta una posición corta",
-      "summary": "Datos clave: Palo Alto Networks eleva sus proyecciones para 2027; Wells Fargo sube el precio objetivo y Burry adopta una posición corta TradingView",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 16:00",
-      "isNew": false,
-      "tickers": [
-        "PANW"
-      ],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jbDU0WjlxVlRoYXFpN3F4VlBsOHVpREQ0YWtyYnhwSG9rVlpuMV9ybjlfLUFhM3FRYlJqTVdxa3NwQWQ1TzdvUVZMVHc3ekJ2TEhKNVRaZ1U2dlNldGVqTUxvNkZpR1dyUVNhNQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "50e5f9cd0bf7",
       "title": "同問題換個語言問 AI，耗電量可能差上百倍",
       "summary": "最近美國密西根大學（University of Michigan）電腦科學家發現，同道題目換種語言問 AI，耗 […]",
@@ -1058,22 +1069,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612190106.aspx"
-        }
-      ]
-    },
-    {
-      "id": "e8abab6aff42",
-      "title": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠",
-      "summary": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠 鉅亨網",
-      "topic": "資安",
-      "time": "2026-12-19 14:45",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVVkh4cDBZOWtaZUtMR1p1YXRpNExiYTh6b1lZaDBpbGpHTm9IdnB3OXh4N2FGRFYzM2lRYld6c1ZoQ3BXWTVBN3RQSlJpRDAzWXJV?oc=5"
         }
       ]
     },
@@ -1332,6 +1327,22 @@
           "media": "科技新報",
           "category": "科技新報",
           "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/"
+        }
+      ]
+    },
+    {
+      "id": "ff84958bd503",
+      "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈",
+      "summary": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 13:10",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUWlUMFAxQXpEdUppZnF0M2JxZFU4bjNZcFBqNE5RNTVKLUU3cHdqamtUeEZsdHhyZzcwanVjSkY5bE00VlUtdzlEclRSQk0?oc=5"
         }
       ]
     }
