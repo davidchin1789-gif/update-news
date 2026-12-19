@@ -1,30 +1,14 @@
 {
-  "updatedAt": "2026/12/20 03:55:12",
+  "updatedAt": "2026/12/20 04:22:42",
   "count": 80,
   "news": [
-    {
-      "id": "e06d79f29c92",
-      "title": "ANUU 24小時上漲10.8%",
-      "summary": "ANUU 24小時上漲10.8% 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-20 03:36",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OUTZ0LXd0dlNiRXhFZzM1VUw4VUdiT2FHNy1MTW1rZkZJTmFfT1pvLXEwLUJyUzVWZkhNakVYcmdES2VCd2RGdmtlNHEtNjQ?oc=5"
-        }
-      ]
-    },
     {
       "id": "bd51689e6e23",
       "title": "愛馬仕邀鄭農軒打造藝術櫥窗- 日報",
       "summary": "愛馬仕邀鄭農軒打造藝術櫥窗- 日報 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-20 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -72,7 +56,7 @@
       "summary": "國泰金獲利動能強勁- 日報 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-20 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -606,11 +590,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5678072"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pXzdmd2YyU0dwLU5fcENYX21hd2ZhUUR5OVFOMzdTV000MFVqVjlCdkhaalgyYlNIcTZRUW1Ea0I2MjhTN1FyRWtlU3dNaUk?oc=5"
         }
       ]
     },
@@ -770,7 +749,7 @@
       "summary": "日本八王子高校攜手美馬樂團踩街嘉義管樂節數千人冒雨同歡- 生活 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-19 16:49",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -926,7 +905,7 @@
       "summary": "Datos clave: Palo Alto Networks eleva sus proyecciones para 2027; Wells Fargo sube el precio objetivo y Burry adopta una posición corta TradingView",
       "topic": "台股盤勢",
       "time": "2026-12-19 16:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "PANW"
       ],
@@ -1337,6 +1316,22 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uSkYyeHgzbHlCbV8xeFRjZHplcGRTOGp6MEszTzlyeVh1R0lpRGhfRXBWb0ZCTi1sdWl3T2thUVk4S1pFTUJYbnJ1ekVnZTA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5dcf2f9d678e",
+      "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
+      "summary": "暢銷作家迪帕克·喬普拉（Deepak Chopra）近日發表評論指出，生成式 AI 的產文速度驚人，僅需約 4 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 13:30",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/"
         }
       ]
     }
