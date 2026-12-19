@@ -1,14 +1,80 @@
 {
-  "updatedAt": "2026/12/19 22:22:37",
+  "updatedAt": "2026/12/19 22:57:13",
   "count": 80,
   "news": [
+    {
+      "id": "716529a2e231",
+      "title": "雲端埋入電子遊戲誘餌 研究：成功拖延AI駭客並使攻擊成本翻倍",
+      "summary": "雲端埋入電子遊戲誘餌 研究：成功拖延AI駭客並使攻擊成本翻倍 Yahoo股市",
+      "topic": "資安",
+      "time": "2026-12-19 22:37",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQVEtOUUtKRWptdFI0MndvNmVlTU9mc0JveUFfOVdBWGNET0NkQmtLNXNmVlE1ZVlDa1E5U0RXTnBXSFBxWWJGSGlLa0RkQlJ3NzNWLXVybEt5RTkwNk5HLWd5WnU3TFdQMktHcVdadXpwazhMajRVOUpramhHVFVQYkxRQ3dfd1VYZnN6N0E1WHpQRGxWWVhLV1hYLWJMN1FDR2hkY2xOdG51ZkdIOGJIbXZZaW1EbDlSa0Nza1ZvMnNYWGJaUlQ0OXVYZUczTVo0NjNaSkhQYUN0QnJNWnc0ZHQwdVFXVzFDNkFKanZYYzRodm9RbnZzemhtNVFId2IyWVhxdlpOSWNZWFo5SlFVdFRGa2tNWGl4clBMRFFZc2hpSjZHWkJONUJkU0oxOFE3VjQxcGF5NzA3dmxzS0Y5enVrZmFwczgzTFFPVUo2Zk1VcVByRjlDY215alpMZEYtbVpVeVBzU3g2czNTeW1OUWdlbWoyWElhWTVkMF9EVG9OakVMd2xnb2VrekxRU09FVGRTV0daaVM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d5a9e02bc27e",
+      "title": "股神為何連1股輝達都沒買！巴菲特接班人一席話洩端倪",
+      "summary": "〔財經頻道／綜合報導〕股神巴菲特一手打造的波克夏（Berkshire Hathaway），坐擁3040億美元股票投資組合，至今卻連1股輝達都沒買，甚至未持有任何晶片股。巴菲特接班人阿貝爾（Gre...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 22:34",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678157"
+        }
+      ]
+    },
+    {
+      "id": "9caae1753e7d",
+      "title": "台股狂跌動搖AI投資信心！外媒示警募資潮恐踩煞車 揭2027年三大隱憂",
+      "summary": "台股狂跌動搖AI投資信心！外媒示警募資潮恐踩煞車 揭2027年三大隱憂 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-19 22:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOZUtWNWQ0eTA0d2RybEg3M3FBZ2E1MHBwVVFfa1QyaU5ONWNXM0s3bzhQM1hzVFZmQVJxd202Yk9tYS1Qa0dhWjVBVDl6d29IQU04QkI3Y05kZ3RCdTI5V1ZGbThyaTFselpTLXlIUDJFd0ZWQkFMc0xjVUV4TEZlLWttU3FoQ2hyZUtiTF9MYWNxY3F5Q0ZCUUN0aXlhLXFDNzlfQy1hY2pSNWsyUE5ydTJ0T3M2S0EyT250XzktSU1rOVhyTjBzenJoWVNmMXFwSG9mRVAwbHIzWUY2Vmp2NHBUVk5hQVpOMG1BNEtQQ25ucmJoUE9ycC1ScHAwck9aam1OTkRfU0IzNW5ZZlAxQkFyeWYyVlQxYk9XMEltMUkzSTU0S2lIX0NFWW9PYjM2blNvTzZjejBxbWdENE95Ums1M0lwUkRKOHdFRjJfRDVGc3RCd0dnYzdTdHVrdTgxZ0hjSk1WTmtSUDVYaS1QcHVqcEdIVGdjcHlDTndjTjFtTXdScWtCOGpsVXpfLXltMzJCTEpUWDJzbE1mVVg1RTdQaVhYYkNCR2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6307687d20f7",
+      "title": "華電網搶攻主權AI、後量子資安 標案進度未定、審慎看明年",
+      "summary": "華電網搶攻主權AI、後量子資安 標案進度未定、審慎看明年 ETtoday財經雲",
+      "topic": "資安",
+      "time": "2026-12-19 22:24",
+      "isNew": true,
+      "tickers": [
+        "6163"
+      ],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tU3dfX0hKT0dLdjg0QWpPbUowTmp2NGpCZ1g4ZmhxOEVOaTcyVU9fa2c3dWdHd2NXc1pMTWsyY1ptalc3RWhtQkQxNnNVN0sxekHSAVBBVV95cUxOX1p3dkpGRGZFTlA5MGpOTW9sUURkVk5OdEdVZVRMSUlxUGsxR2ZleWJpUXNuVU5hdi1RVUhaU21DRndNTnR5RUJ5eW5iYU5zVw?oc=5"
+        }
+      ]
+    },
     {
       "id": "318d350d3e63",
       "title": "供應鏈業者推 MCP 工具 AI 助手能直查 EDI 交易紀錄",
       "summary": "供應鏈業者推 MCP 工具 AI 助手能直查 EDI 交易紀錄 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-19 22:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,7 +90,7 @@
       "summary": "東聯互動攜手南港警推數位防詐 趣味互動教民眾識破騙局 ETtoday財經雲",
       "topic": "台股盤勢",
       "time": "2026-12-19 22:12",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -40,7 +106,7 @@
       "summary": "Meta推口袋AI裝置 獨立珠寶商靠AI簡報省下數小時 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-19 22:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -51,28 +117,12 @@
       ]
     },
     {
-      "id": "5b16aa1113bd",
-      "title": "AI通膨＋高赤字＋戰火夾擊 2027全球債市動盪恐成最大風險",
-      "summary": "AI通膨＋高赤字＋戰火夾擊 2027全球債市動盪恐成最大風險 自由時報",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 21:57",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PLXNzczNsQzNqUFpFMVAyaEsxTXlfNS1FNUZxazZOWlFTbnZqRDVpVUktOVZ4N1MxWkEwMlFIcTVjSUdJbEhwdk1QQkVJV2lFcmZ5U0RzNG8?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5cc4e99289cc",
       "title": "美對中國汽車絕地封殺！至少15年禁止進入美國市場",
       "summary": "〔財經頻道／綜合報導〕美國國會12月17日最終通過一項法案，將禁止中國製造的汽車進入美國市場，禁令至少長達15年。這項決定被視為美國汽車製造商及工會的一大勝利，法案支持者則認為，此舉也有助於強化...…",
       "topic": "台股盤勢",
       "time": "2026-12-19 21:53",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -109,7 +159,7 @@
       "summary": "〔財經頻道／綜合報導〕退休不再是職涯的終點！隨著通膨侵蝕購買力、人均壽命延長，加上退休金制度面臨不確定性，愈來愈多美國退休族重返職場。美媒《Kiplinger》盤點5大適合退休族的副業，包括房地...…",
       "topic": "台股盤勢",
       "time": "2026-12-19 21:26",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -477,7 +527,7 @@
       "summary": "智邦重訊澄清公司非屬美列管清單 與華運無股權、控制關係 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-19 18:43",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2345"
       ],
@@ -702,22 +752,6 @@
       ]
     },
     {
-      "id": "6bf8ec97115a",
-      "title": "台股3萬9為何守不住？陳重銘揭背後原因「記憶體最慘」 下周反彈看1關鍵",
-      "summary": "台股3萬9為何守不住？陳重銘揭背後原因「記憶體最慘」 下周反彈看1關鍵 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 17:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOajZoSlowYlB1RGVqZmRDWHhLVFdBUWdEeG1sN0M5RlZrSFJyaUtpeXVkVGVIUmY1NXFHZnl3WkYtQ0ZpbWJ0cC1TaFQ5OW5laFplc2dneUZaS1pmLW9ybkpEVl9fb2hZbVQzSlRxSVJEelhzUkdWUENla09DVGRrTVY2dmc4NVM1YlczaEQ2ZXoyRWNXZ2x4RkFzYTl4N2VXVUUzTzM5MVVqdlVMSzlHckw0bkJEMnVTYWVOUVhVeFlCWkZ4VFBlNlhXcVlSRVE5VERqOFE5bzl5MWxOUUFhTFB1X0NISGR2d1lTQ3JnLTFEMDNGZFVub3BZQS1idkU1UkQyTG1Id0pYcXZQWmJCejl2YkhCWjJEMkFjUEQ3aHpJeU9rdmJqN2Mxbm5MQUpMa29qeTZsNjRIcUgxY0xrS2htQjl0cEVYVm1scUNQcThQcVBxSkNNMXg3ajdFVldZSkZEejRyUW43WXNQeDhER3JBczd5bGlkTkRKU3lGRUxyX2hzTTNWMHdyY2tNR3Z2MFA2aXNnMDlxT0daVGk4eXE4aWFRTTVJclZBcnlwRzBRZWc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5db02c1de534",
       "title": "加油不急！下周油價不調整 95無鉛每公升32.7元",
       "summary": "加油不急！下周油價不調整 95無鉛每公升32.7元 ETtoday財經雲",
@@ -748,11 +782,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5677956"
-        },
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2aEFoTjBfOGl2ZEhXWV9QLURMV3ZuZzZQMGdvRi12TThXa1RtbXBjanhGc0RIeGtFMzMwU20tNm1kTVJnWlkzT196bGkxYjNzQl9qWnViV1hROEs2N21v0gFkQVVfeXFMUHk0bHd4Tld2TnNOTEVxazE4ak5HVEVQdlJXLUh4TVdKakVpeVFicWptNE1hOE01ZHRwUWwxTDJyQk80MmViSEhHeVZUVVNVU1h4R1JGMGkweXlVMEdXT3dJam9PXw?oc=5"
         }
       ]
     },
@@ -1238,7 +1267,7 @@
       "summary": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險 鉅亨網",
       "topic": "AI／半導體",
       "time": "2026-12-19 14:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1302,45 +1331,13 @@
       "summary": "風暴來襲！德晉等10家遭列美國黑名單！經部坦承：部分已遭檢方起訴 鉅亨網",
       "topic": "台股盤勢",
       "time": "2026-12-19 14:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IYUxlV0JnbkxwNGVSUzJUTlJvUnpHRVhnOVRONGZCaGFybWVRU3pvZFBFRDZGUVA2NXoxV1BoMTA1MWFWaVUxSWZrcUY4MTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "833c93ccd095",
-      "title": "ETtoday新聞雲",
-      "summary": "ETtoday新聞雲 ETtoday財經雲",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 14:02",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45OTdrWDJoMl80d005NjBxMWJ1SDdGT2pmM2NaNjdWWGRWbXFhem40WkhxNkpUOTVueGE5c3NKeHBtVFA0US1CbkdSSk1ab05FWkE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9abe532c6b3d",
-      "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
-      "summary": "今年 4 月的 Google Cloud Next 上，Google 首度在同一代 TPU 中推出兩款產品，分 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 14:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/"
         }
       ]
     }
