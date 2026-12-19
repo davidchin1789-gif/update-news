@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026/12/20 04:57:07",
+  "updatedAt": "2026/12/20 05:24:57",
   "count": 80,
   "news": [
+    {
+      "id": "65e7b62db3c2",
+      "title": "Canton Network主網啟用ML-DSA-65後量子數字簽名算法",
+      "summary": "Canton Network主網啟用ML-DSA-65後量子數字簽名算法 鉅亨網",
+      "topic": "資安",
+      "time": "2026-12-20 05:03",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JbHhkRm9lWE94bUNtZnF5VUdZTk9RR1VJaWEtd0kzWEpqQXdCcU5lNFVhSldKMUN2SWFpNHBCRzhQUEJiNGJFZ0pHdWtlVUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f9dd06ff7c18",
+      "title": "量子電腦恐破解現行密碼 資安業者呼籲企業升級後量子防護 - 商傳媒",
+      "summary": "量子電腦恐破解現行密碼 資安業者呼籲企業升級後量子防護 商傳媒 - SUN MEDIA",
+      "topic": "資安",
+      "time": "2026-12-20 04:55",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOSllhTFlES18xTGlfMzFFYUxaMHREZUtNZTBubzRyNTFkbnZ4ZmlwQmtabmFDMEVKSklZdFRuNkljTTU1cm11UmZsUjgwQjhybDc1TXFpRGplWERrbjlqYURncG5VMklkMWdBWU5EWS1SMlVaVlV2S1AzU3F4Zkw0VG45VlBLcDJDWFJaSVQ1UHdnd3J4RF9PM09raXFpZmdOXzVSblZ6NlljS0xuU1VmWG5NdVFFbGUxRTBUd2NIbFJGaG13SzdvWTNveUtWMlN1VzVqSjlQaGp0TU9zdmU1OVh5Y3FhS1ZvNkFGNjdYSTZTOWlCQzhDNnljYjRBcm5XYmJuUmVnRnVpNS1EWkZpVDNOdU9tU1BqN3RvM2dMMEw4YnY0M3V6TmhjM1N6eENHenZ3QmtnUzY4b2I2Q2ZFd0x5cXJaaDJEVENpb3g2OThHemhCYWN6Sl85emNnaTVWM0FoUXNYRE81NzhsWXNjUTZqeFA3SWVGMHBMbXhTMW9sTXJjeDE0ZGdycU1fSzM3Z2RlajdReUZZRmpFeERR?oc=5"
+        }
+      ]
+    },
     {
       "id": "bd51689e6e23",
       "title": "愛馬仕邀鄭農軒打造藝術櫥窗- 日報",
@@ -440,35 +472,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5678048"
-        }
-      ]
-    },
-    {
-      "id": "16ae716c621f",
-      "title": "討論牆| AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？",
-      "summary": "討論牆| AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？ LINE TODAY",
-      "topic": "資安",
-      "time": "2026-12-19 20:48",
-      "isNew": true,
-      "tickers": [
-        "OKTA",
-        "PANW"
-      ],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QU2V2MGRuOHlLeENjOUlOSmNhOE5GdFNIajVxQXpuLVpSNHV6WDVjQlY1S0NLLVlkYkFhbm5wZnJlbGhlcTEzdXE0TTlicXRtTElqLXZxUDQ4MjFucTdpaEwyVjE?oc=5"
-        },
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yOUVWbGEzMGFLSXl3QUZkNzR3Sl9mYlVpM1NmODRkSHBJX2MxS3RSS0QtRnE0TW9TTHQxbXp3Z09CdkNxN0pKaHBSTU03VkljVGlLbV9VaTI?oc=5"
-        },
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUDVORzYzbHRIRzcxSzdnR3EwRjhaTDF6UkQ4TEpJUUpOeVRKbGRpWV9OM1VLQ0lLNHZtZk10elpEbFRwZ05BWmQtLVc4dDQ?oc=5"
         }
       ]
     },
@@ -1327,22 +1330,6 @@
           "media": "科技新報",
           "category": "科技新報",
           "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/"
-        }
-      ]
-    },
-    {
-      "id": "ff84958bd503",
-      "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈",
-      "summary": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-19 13:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUWlUMFAxQXpEdUppZnF0M2JxZFU4bjNZcFBqNE5RNTVKLUU3cHdqamtUeEZsdHhyZzcwanVjSkY5bE00VlUtdzlEclRSQk0?oc=5"
         }
       ]
     }
