@@ -1,14 +1,30 @@
 {
-  "updatedAt": "2026/12/20 01:53:13",
+  "updatedAt": "2026/12/20 02:25:38",
   "count": 80,
   "news": [
+    {
+      "id": "a238772589be",
+      "title": "飆股的故事／美時新藥題材帶動 股價近來漲幅不小成市場焦點 | 集中市場 | 證券",
+      "summary": "飆股的故事／美時新藥題材帶動 股價近來漲幅不小成市場焦點 | 集中市場 | 證券 經濟日報",
+      "topic": "生醫藥品",
+      "time": "2026-12-20 01:46",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03bncyb0RxdmFPOVFJaHJiMU9yUUlQUHJ6OEpGbUxyaDU3aXllVHlmQ0RLX0dsVkI3SUdQWUlCMDhjMUJBb01xRHhvUDh0bjFYRUNfSFZ0czhJZw?oc=5"
+        }
+      ]
+    },
     {
       "id": "d76c7342114d",
       "title": "Palo Alto收購Clutch，將AI代理「非人類身分」管理納入Prisma AIRS",
       "summary": "Palo Alto收購Clutch，將AI代理「非人類身分」管理納入Prisma AIRS BigGo 財經",
       "topic": "AI／半導體",
       "time": "2026-12-20 01:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "PANW"
       ],
@@ -26,7 +42,7 @@
       "summary": "要求人民幣升值…錯過良機 | 國際專欄 | 專欄 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-20 00:56",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -58,7 +74,7 @@
       "summary": "保險小百科／資訊安綜合險 減輕網攻衝擊 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-20 00:39",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -151,22 +167,6 @@
       ]
     },
     {
-      "id": "f13ca54b1756",
-      "title": "氣象署發布大雨特報 範圍涵蓋北台灣8縣市",
-      "summary": "氣象署發布大雨特報 範圍涵蓋北台灣8縣市 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 23:54",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDZTJCWi10akpzeVl3Wlo0RVZFMV9UWHlvYUtxVE9xU29JZkdPVWgwQUlJYTdlbVVsNzlyS0M2ZS1GbVFEeGZCck9Hb2VRT1JnbkFqOXMxTHFzUdIBX0FVX3lxTE5GaUdqVWdCVV9IM2U3Tk9CTmlmbUxiSnVTS1dYNE5EblBrNi03ZEY1QUFNTWhhVjg2MkRRZVF3dGZKQTJBbFhLMHdQWUp5MFdZaVJZdkVaVF9EMkFrRHBj?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a1e1e3d74c95",
       "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周看好亞光、健鼎 | 台股擂台 | 證券",
       "summary": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周看好亞光、健鼎 | 台股擂台 | 證券 經濟日報",
@@ -197,6 +197,22 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pYUJubUJDTmNwaTkxd2lwRWNfTDI4Q1hNZ3NpZmlmczgyTm82QnVORjFtMDBMSWFISDRfWl83Nm5YVURHSDREbHdQeWZtQ3RuNGJhVlpNekE4dWRH?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e86803b1a5c3",
+      "title": "台化台新65購02 有看頭",
+      "summary": "台化台新65購02 有看頭 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-19 23:09",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KM1hyVmxDck1vQnN1QVBNYnFrbE1remVuQzhYSGt3b19DNXo1ZGRSV1pEcnNMUmhhZjFPZ3VUSEx3SmxKMTlyV3FoNy05VjZiWjRMNzh2al94UdIBX0FVX3lxTE1rekpaaXp1ZG56MzkyY3IyMEpmLTV4ZS1LdEMzZkJsaWNFSGNvUlFnOTNqTE4wc0ptM1N5ZzlGc0c5MU02cFYxRVdjdkVTbzNGZjlYTzdmZzRXQ01FLUl3?oc=5"
         }
       ]
     },
@@ -1065,6 +1081,22 @@
       ]
     },
     {
+      "id": "e8abab6aff42",
+      "title": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠",
+      "summary": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠 鉅亨網",
+      "topic": "資安",
+      "time": "2026-12-19 14:45",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVVkh4cDBZOWtaZUtMR1p1YXRpNExiYTh6b1lZaDBpbGpHTm9IdnB3OXh4N2FGRFYzM2lRYld6c1ZoQ3BXWTVBN3RQSlJpRDAzWXJV?oc=5"
+        }
+      ]
+    },
+    {
       "id": "8e5bb1b9423d",
       "title": "好市多綠色價標有玄機！老會員都看過 隱含意義一眼就懂",
       "summary": "〔財經頻道／綜合報導〕好市多（Costco）相當受到消費者歡迎，其中一個原因就是商品價格，而許多消費者都知道好市多在價格標籤上藏有玄機，價格尾數藏有降價優惠，但很少人知道的是，好市多除了常見的白...…",
@@ -1248,7 +1280,7 @@
       "summary": "晶片兩日暴漲15% BTIG：別急著抄底！走勢酷似網路泡沫熊市反彈 鉅亨網",
       "topic": "AI／半導體",
       "time": "2026-12-19 14:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1303,38 +1335,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMHNnaUp3R0JzWndncFB6MngzOUZheGtXRm1YYzVMbHZFTzRuMEg3UlNMZDNUWHIyMnJwekhHdElWaENtZll1bFA4bDc0TTBTZ2hLenpmb1h3d9IBX0FVX3lxTE9Fdjg3dkdRV21vSzRBdXIwbUR3dHp1Z0hqLUF0SUpIVklydk9FdHJqZ3hUVUFhR3dpRFB2QVRyUG5KY3ZJOUotd3dkVkxnUHg5LVZDTjJQckNrY2U1NGdJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ed3dde1dc6f1",
-      "title": "搶攻2千億早午餐商機！拉亞推手標泰奶早餐貓下去白天吃烤全雞- 生活",
-      "summary": "搶攻2千億早午餐商機！拉亞推手標泰奶早餐貓下去白天吃烤全雞- 生活 工商時報",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 13:52",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84akJjYnZ1V0JzQkFhdVpyMzZEOXg0MGEwbWJERUhzV3pFZk1rU25OQUdyQXVQVzhkSFRSdDc4YVZtSGhTOWhrTUo1ckhlZFAzbnppSnRiZXdEX0M0RllF?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a3927e288b87",
-      "title": "TABA成立20週年！黃志鵬籲台灣企業加速布局非洲市場深化台非經貿合作- 商情",
-      "summary": "TABA成立20週年！黃志鵬籲台灣企業加速布局非洲市場深化台非經貿合作- 商情 工商時報",
-      "topic": "台股盤勢",
-      "time": "2026-12-19 13:48",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IQ09BQTZFRmQ2SlRGbHBZeW1seTB0ME5BR1J3eDdfYWlJXzk4SGpCbWZDNXdIdmUxMllJTTNEbkJxWnY2SXBuQ0NIUDNQQld2bDNLVVdVRlpMN292eERz?oc=5"
         }
       ]
     }
