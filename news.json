@@ -1,14 +1,56 @@
 {
-  "updatedAt": "2026/12/22 04:29:11",
+  "updatedAt": "2026/12/22 05:14:34",
   "count": 80,
   "news": [
+    {
+      "id": "a2a41286c78c",
+      "title": "【即時新聞】CrowdStrike(CRWD)等AI資安股獲美銀點名，預期2030年市場規模將達4120億美元！",
+      "summary": "【即時新聞】CrowdStrike(CRWD)等AI資安股獲美銀點名，預期2030年市場規模將達4120億美元！ CMoney投資網誌",
+      "topic": "資安",
+      "time": "2026-12-22 05:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVR2WERnazBlOEQ1X2I3Rm1OMTBNakVVVE5hR290LXA5bTFfdU5QVXNFQkZDVFJsYjR2OVVQbEhtVDdoMS1iNWg4RXg3RHo0ZWo3a2sxUjFPcGhONlF0SS1JWWJZSlQ1UnFVdkRWSWNXekxLRGVFN3FRSnBOcEo3bnhFSnF5Sk5kMmFYVS01b2M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6595665bd54a",
+      "title": "黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先",
+      "summary": "輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。 根據紐約時報（New York Ti...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 04:54",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GbXNCV2NfR3dPVklUaHJoZ1BrcVl3LURuU2lselEybVNxNWttTm9CZWdLSlhCMXpVLU4xN2FJSFlSakRveUwteGxOS0tacWk2c3ZibGxPamlzd9IBX0FVX3lxTE5GeUZsblZRTVF1b1hlRUR0aEFCSHdJS2NjdFNMeWk0RWhQeTRBRGFKN0hsZ1VXNXp4OFRBb2dvT1dXWHFVcU8xbzJMd0RRVUUxZ2Nsb1FHRk4tNGdLNzJz?oc=5"
+        },
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679853"
+        },
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612220006.aspx"
+        }
+      ]
+    },
     {
       "id": "f6194dfb9270",
       "title": "禍不單行…AI代理又出包",
       "summary": "禍不單行…AI代理又出包 UDN",
       "topic": "AI／半導體",
       "time": "2026-12-22 03:58",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,13 +66,29 @@
       "summary": "法人：台股短線買大不買小 看好五大族群 UDN",
       "topic": "台股盤勢",
       "time": "2026-12-22 03:56",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lTWdmel96dnpaN0ZsYUJrbzI1YWJPVDYxRzZoZUNoZy1sQ0NlNHJsOXNkZk8tUnNCS0dOU25sZHdraTRWbnJZQWNqWGN1T0800gFWQVVfeXFMTTJ2SVhMcXl3djBKdXFHTDR0RzYxMjVpZGNsYjRJZi1mblVoVmdwUlI3b0Y2Ujd5dExvb1ZrS0xOSm8wc2t6czg1cktQMEFra3VhSGwxQ3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "10aae297c326",
+      "title": "台塑年終獎金保底三個月 工會喊上調至四個月",
+      "summary": "台塑年終獎金保底三個月 工會喊上調至四個月 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-22 03:28",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVlJMZ3VsWm5jeDhaNUp6Yld2UjRfQ0ZlM2hzeXhvTUpGQkJvZ0h2T0o0NFBzVjVMYmJPU3hhamktQlRhRm9mWTMybkdQZ21HVE13WGtCWTBrUdIBX0FVX3lxTE9JQXJsN3Q5anBKaGFnRG8zTHc1VmdUTDBjNDBxaC04NzFXZWROLXdFZExzSmlOcGNlenBNYU9sSy03Y2ZaUWJpU2NvTHpUNmJZM0VINThoZldhYjlGRElZ?oc=5"
         }
       ]
     },
@@ -149,6 +207,27 @@
       ]
     },
     {
+      "id": "4617a0d8d5ce",
+      "title": "東典、誠美材換股攻先進封裝材料- 日報",
+      "summary": "光通訊薄膜濾光片大廠東典光電、偏光板及機能膜材大廠誠美材今（21 日）召開重大訊息說明記者會，宣布依照《公司法 […]",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-22 03:00",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "工商時報",
+          "category": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oN09IUTg2aUY0VVdvV0lqeTBfNDJCc3lzcFJSVjdnUG5Md0JLdU9BTmtxanNPSFZ2aDhUaWNtRlNrOWFKMHd5WVB6ZzBxR3d3NGQzamdsQWRKWmdXbW9R?oc=5"
+        },
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/21/eoc-cmmt-stock/"
+        }
+      ]
+    },
+    {
       "id": "6a7fe5f7eb34",
       "title": "權值F4齊衝台股年底作帳行情發燒- 日報",
       "summary": "權值F4齊衝台股年底作帳行情發燒- 日報 工商時報",
@@ -183,18 +262,18 @@
       ]
     },
     {
-      "id": "a1099773fb83",
-      "title": "全球央行掀黃金儲備競賽 美國坐擁逾8,100噸居冠",
-      "summary": "全球央行掀黃金儲備競賽 美國坐擁逾8,100噸居冠 Yahoo股市",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-22 02:39",
-      "isNew": false,
+      "id": "a00d3067c95d",
+      "title": "微軟CEO示警「AI網攻愈來愈精密」：防駭像課永久稅| 全球財經| 全球",
+      "summary": "微軟CEO示警「AI網攻愈來愈精密」：防駭像課永久稅| 全球財經| 全球 UDN",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 02:58",
+      "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNbllEeHlRT2xwVjNnMUhsVXQxNm16RnZvVjdqNUprc3RsdEp2b0JYOEJEMGhWNm5zckp4NmdEQTV2cGYyMDBzUGxuQWlVZ3hmbUVrNGEyTjdPVmpGTGw3TFRSemozNU05NkxwN1h3TDB0WF9UN2pFYUw5alBRd3BjU05wNy14LXZFQ0NlYmx1QnFHNVhjUG9UTjFqRm1ZMHRuVEd4VDJWNHMtOWNpLU93bVlTbGVLQU12OTBLdmVqdU9hVW9VNW9oWngtM1IxTjNuQnhlRHNkTFpvQmg0Yld4RFJHd0VzZFN3WVAyMjdpdHdWNHRwYVl4T2NldDJsOFNsRmprbnFUTmhvZXZWZzBqMllMVFhLaVdFczUzMWVjUm5WanRDVGJhX2xJckhaem45Z0NxY0JpZ0tuUm1rZ3hBMnJoRXFWNjA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85QWRBMFJJUlg4OVZOczFMWHNTMmoyMnR2UENvQTZiZ3NtTFBxT3FXTTlWSWNSRGx6bDdwNUxkNHdrN2tRSGd2akZtWU1KQ0wx?oc=5"
         }
       ]
     },
@@ -204,7 +283,7 @@
       "summary": "綠色證券認證 44家獲標章 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 02:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -220,7 +299,7 @@
       "summary": "綠色證券認證助企業籌資 提升國際能見度 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 02:23",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -231,23 +310,18 @@
       ]
     },
     {
-      "id": "73bcfdecf032",
-      "title": "廣達伺服器大將楊麒令明年退休 繼任人選還在找",
-      "summary": "（中央社記者吳家豪台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令今天下午向伺服器部門BU9及雲達員工發出內部信，宣布將於2027年1月4日退休，為將近28年的廣達職涯劃下句點。",
-      "topic": "台股盤勢",
-      "time": "2026-12-22 01:38",
+      "id": "b16f4e549608",
+      "title": "AI基建股遭錯殺？老手點名13檔 從記憶體到發電設備",
+      "summary": "AI基建股遭錯殺？老手點名13檔 從記憶體到發電設備 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 02:02",
       "isNew": false,
       "tickers": [],
       "sources": [
         {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WGdOT2lNMTFETzR2M3ZraWJCdmNxWklROUtQbF9Va21XdDZ5c0pzT2dacjh4QWFUdy0tUWpkSzhfYURhdThQVUZadU1fcmt60gFQQVVfeXFMTzhYZ05PaU0xMURPNHYzdmtpYkJ2Y3FaSVE5S1BsX1VrbVd0NnlzSnNPZ1pyOHhBYVR3LS1RamRLOF9hRGF1OFBVRlp1TV9ya3o?oc=5"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612210297.aspx"
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vbXdwblNtY25vV0R2LTFHemYwOG1HOGJxR09qUmEzZFc5UUJfbnNHNWdRbzRFRUlDY2NGbG9EUjUteGZRaWlCSHRuT1VzYm8?oc=5"
         }
       ]
     },
@@ -385,22 +459,6 @@
       ]
     },
     {
-      "id": "e03693322c9c",
-      "title": "自主AI代理引爆責任漏洞 2027年身分盜用恐陷失控",
-      "summary": "自主AI代理引爆責任漏洞 2027年身分盜用恐陷失控 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 01:25",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORmtLdlV1ellRdGcxMERpcVpMOFhFOGktY2JfYjI1dTJHNkNBWnVySjhMel9GdzJZMWJqczB3NTY4MVduWE5HSXcxbkJkbVVYdnptMHM3c0RUWmFRUFdhZGtUQV9wX0pMellVSTA0TmZObHhod1Q0OWxiRFJQRnlDRFQ4amxhcnFEeW9heElCMFBJMWlCdmtmSEdJS0dJemdfWEs2VUhfamhySUVNNnN6QXJtR0xxVzkxQjNBODFXZWFwdTJZNVNVU2dDekVqZzRHMjJITXlqT3ZhWlUtYmZ5WHFKY0NBZHNlbF85dG5RYlFwOGtOOFFwRDRSMTJEVnIzdThUMV9DTV91dW9jOWZOQVl4UkZVam1nYTBKWS1LNlNFTnZJM1h4LW5OMUdsNWtkRUdzX3NPYlYzTkJ1a0s5WW9Zc195S255?oc=5"
-        }
-      ]
-    },
-    {
       "id": "97339e61da7d",
       "title": "緯創集團衝刺算力布局",
       "summary": "緯創集團衝刺算力布局 經濟日報",
@@ -422,7 +480,7 @@
       "summary": "今展科跨足機器人關節 經濟日報",
       "topic": "光通訊／衛星／機器人",
       "time": "2026-12-22 01:23",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -438,7 +496,7 @@
       "summary": "聯亞上月 EPS 2.31元 經濟日報",
       "topic": "光通訊／衛星／機器人",
       "time": "2026-12-22 01:20",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "3081"
       ],
@@ -500,6 +558,22 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5icngtVGI1OVItTmRnYW1zSXhqZ1NEYXNvQU8tYlhNZWlfV1B4LTJ4YnFUTDVDQVREVFpFVGNvYzZKMnFPd2ZpYWRoSVUxczVQZ3U1QllubHNsd9IBX0FVX3lxTE1JUTFRTWtjcFhVaWJuWTY3aXpzSzBzTTd4M19fNFNTaWtUX3d6bXVLZ2luM0Z6ak5RWm9yZzlHTk5kVHhqckVlTVBRa3VsM3hPd0RaeVFVeFluMXhqX2hZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fe7d7eea21a5",
+      "title": "AI自動化衝擊就業 歐盟半數稅收命脈面臨萎縮危機",
+      "summary": "AI自動化衝擊就業 歐盟半數稅收命脈面臨萎縮危機 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 01:12",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQQmZwUDh0dU96M2pnVjdlZU9Ec1JmOGE3akRUdTNwOEI5ZUVBTl8wZnZXc3F3TkJ4UVdSU1k5aWVjb1hMSkJ3N2JKNjJSRWdFQ1JVWVNaR2xXcjhmLWNxOV9UaUZ6SS1VOURuSUM5VHZ0Qk1qRHdYZkprdzNFbDFhTXBiVHFQUzBSU09ZTV8xWkFPdnNveXZLRXZtVGFrdEozWTltdUZqVldMaWVoOHY3d1BjWGtvVjBBNHh4dWwtVUp5MEQ1emFJOHExYzJlMm9mLTM5dTdxS3dJclh4NmNqeHJwdXQ2QWNraUtkZUlPQmpsTFdmNk16TXpJa0xhS0F3dE9yRDE1Yml6M0ZRNElCU3FWZkhSSXF1S0d4ajFmNV80NGZsQ0RaRzV3enE3LXRfLTZnRHBBbk04S295M1dnVXp6MWNkd2l2X2tWU2xXU0hQTDlXdno1RzVIdw?oc=5"
         }
       ]
     },
@@ -566,22 +640,6 @@
           "media": "Google 資安",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxSl9JZnpnSkxmR1FVRVM5SlEtdFVIaHo1UHdhNXVSTG9wRTVLalNPWE9IM0NiY3FnY1gtLUNEc0VBQng1ZEtPT3N1QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e41575a9a914",
-      "title": "企業導入AI轉向信任競賽 重塑流程成效可翻兩至三倍",
-      "summary": "企業導入AI轉向信任競賽 重塑流程成效可翻兩至三倍 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 00:06",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOSmIyNzJBakdfUVNObFhQWU9EVTNpcXlwdXk3Q1JVZGJYSFpnZ2tjN1c0WGVaUTlERkU0SjdmbkRINFdsa1VkZ01ZcjQwa2lab3JPdG41azhQOEhnV2E4aWs1R0tKWkpVVElSdGd6ZUFNRDBmaHJua3M3ZEpZTG0wOTFXcjdNNG9QY0NuZWRqOHFpb19jR3J3RnA4Smc3Nk5ZeHZ2NHltNHlTZ2VRLUhOd0IyU2k0ZW92elRsRzRuMFNlYXBkaGxTNzZYZ1EzV0pUbzVHTlRzcDhmN3ZiNFhtdkYwTXZWUXBBNkh3NWpMU2hnLTc2RG5Db2d4dktUYWZkcVM4OG9qVVFIckE4NkVxOG5qb3I5OTRkdEctOHd3TDhvRm1ZUEdVc1RwMEVJODl1a3o1eWRjVDB5T3R3blVsTFJDUk9fWlNIci0wN0VoSkVSc09QbXVBVjZTNFROQVFRRWxfcFpQWQ?oc=5"
         }
       ]
     },
@@ -1020,6 +1078,27 @@
       ]
     },
     {
+      "id": "5a953969b1d1",
+      "title": "廣達伺服器大將楊麒令明年1/4退休 繼任人選待拍板",
+      "summary": "（中央社記者吳家豪台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令今天下午向伺服器部門BU9及雲達員工發出內部信，宣布將於2027年1月4日退休，為將近28年的廣達職涯劃下句點。",
+      "topic": "台股盤勢",
+      "time": "2026-12-21 22:00",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612210297.aspx"
+        },
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WGdOT2lNMTFETzR2M3ZraWJCdmNxWklROUtQbF9Va21XdDZ5c0pzT2dacjh4QWFUdy0tUWpkSzhfYURhdThQVUZadU1fcmt60gFQQVVfeXFMTzhYZ05PaU0xMURPNHYzdmtpYkJ2Y3FaSVE5S1BsX1VrbVd0NnlzSnNPZ1pyOHhBYVR3LS1RamRLOF9hRGF1OFBVRlp1TV9ya3o?oc=5"
+        }
+      ]
+    },
+    {
       "id": "9dccce111313",
       "title": "NASA 影像揭露火星冰層上的近乎完美圓洞",
       "summary": "在火星南極終年冰封的荒原上，布滿著一層層淺淺的凹陷，看起來宛如一片巨大的乳酪。然而，在 2017 年美國太空總 […]",
@@ -1068,28 +1147,12 @@
       ]
     },
     {
-      "id": "9b988e246fd4",
-      "title": "盤中速報 - 大零幣大跌8.85%，報642.8美元",
-      "summary": "盤中速報 - 大零幣大跌8.85%，報642.8美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-21 21:54",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EM0p1Q1RhckwteGVFZzIyLUVRaHUtdkdoUXozamhPRDNUa21IczNYRzYxck9aLV9wVkVSa1VaYVRubENjSTdaS1U2Z19iLU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "49e586aa3b15",
       "title": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元",
       "summary": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元 鉅亨網",
       "topic": "總經／匯率／加密",
       "time": "2026-12-21 21:54",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "BTC"
       ],
@@ -1292,54 +1355,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5679737"
-        }
-      ]
-    },
-    {
-      "id": "064146dff46b",
-      "title": "薪情好 電子零組件、金融保險業平均累計總薪資破百萬",
-      "summary": "（中央社記者潘姿羽台北21日電）根據主計總處最新薪資統計，今年前10月工業及服務業本國籍全時受僱員工累計總薪資每人平均為新台幣71萬1040元，年增4.79%。觀察主要行業別，受惠AI紅利的電子零組件、電腦電子光學製品製造業，以及金融保險業，累計總薪資已經突破百萬元。",
-      "topic": "AI／半導體",
-      "time": "2026-12-21 20:37",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612210279.aspx"
-        }
-      ]
-    },
-    {
-      "id": "d412b99feb88",
-      "title": "台新銀行攜手中華徵信所 推動ESG供應鏈管理平台",
-      "summary": "隨著全球邁向淨零排放，法規與供應鏈永續管理要求日益嚴格，掌握自身ESG現況與低碳轉型方向，已成為企業提升長期競爭力的重要課題。台新銀行攜手永續生態圈夥伴「CRIF中華徵信...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-21 20:30",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679735"
-        }
-      ]
-    },
-    {
-      "id": "8ddbe3f9f57b",
-      "title": "永豐、京城合併 12/28起數位服務陸續暫停、元旦ATM停機",
-      "summary": "永豐銀行、京城銀行於明（2027）年元旦起正式合併，為維護各項業務穩定運作、客戶權益及交易安全，旗下各項數位化服務將自下週一（12月28日）0時起，依公告排程陸續暫停或終...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-21 20:15",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679728"
         }
       ]
     }
