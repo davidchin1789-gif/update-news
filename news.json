@@ -1,14 +1,46 @@
 {
-  "updatedAt": "2026/12/22 03:36:25",
+  "updatedAt": "2026/12/22 04:29:11",
   "count": 80,
   "news": [
+    {
+      "id": "f6194dfb9270",
+      "title": "禍不單行…AI代理又出包",
+      "summary": "禍不單行…AI代理又出包 UDN",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 03:58",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyR29lM0x3Z0xYaEhrd19wSkFNaUNuVWN2aEZScWNFWEZfM0VrZHBxVlBtTXNEY1JvRmowT3pWRkFMQ3JVTk1MTlZyUTZJOUc40gFWQVVfeXFMUGdQY0dUQlE1X0tqTkxZbG1UeWdSZncyeTNldmJRODRSejhmQTlFRFJQTTNKVERxS3QxdXV6dnBsYTFXQWdOSVFGQjBnTzhpZk5tMFc2SlE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dd9c472dfd42",
+      "title": "法人：台股短線買大不買小 看好五大族群",
+      "summary": "法人：台股短線買大不買小 看好五大族群 UDN",
+      "topic": "台股盤勢",
+      "time": "2026-12-22 03:56",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lTWdmel96dnpaN0ZsYUJrbzI1YWJPVDYxRzZoZUNoZy1sQ0NlNHJsOXNkZk8tUnNCS0dOU25sZHdraTRWbnJZQWNqWGN1T0800gFWQVVfeXFMTTJ2SVhMcXl3djBKdXFHTDR0RzYxMjVpZGNsYjRJZi1mblVoVmdwUlI3b0Y2Ujd5dExvb1ZrS0xOSm8wc2t6czg1cktQMEFra3VhSGwxQ3c?oc=5"
+        }
+      ]
+    },
     {
       "id": "dff8b5f6919e",
       "title": "當心 AI 造成經濟驟停 | 國際專欄 | 專欄",
       "summary": "當心 AI 造成經濟驟停 | 國際專欄 | 專欄 經濟日報",
       "topic": "AI／半導體",
       "time": "2026-12-22 03:19",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,7 +56,7 @@
       "summary": "AI伺服器迎戰毫秒級瞬態衝擊 LIC結合BBU成緩衝新解方 DIGITIMES",
       "topic": "AI／半導體",
       "time": "2026-12-22 03:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -35,12 +67,28 @@
       ]
     },
     {
+      "id": "d56e3b7fef31",
+      "title": "精誠揪伴攻資安商機 瞄準中小企業",
+      "summary": "精誠揪伴攻資安商機 瞄準中小企業 經濟日報",
+      "topic": "資安",
+      "time": "2026-12-22 03:06",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82MEFXX2MxdXUtZEpGR2UzZ2ZadEtWdEE2VDNoaFRWZEdHS3BPbTNieExMNU1LWjZvQ3otUzFFVE1SMGdfUGo5eTlTTERQZXQ5QUxiS1ZOZUlUQdIBX0FVX3lxTE8zQ1Nva3d5TWQ0TVdCQWVWTURqQkhvRURFNGg3REtWZEN5bGpDOU1QeDBEMDFIdXE3djRLMTQ2YkYyMHpwYUVkcVZ3VGJwcm1KaTM5YUJuLWRIMjZpOEU0?oc=5"
+        }
+      ]
+    },
+    {
       "id": "0d82cd187bf3",
       "title": "台泥打入台積電供應鏈- 日報",
       "summary": "台泥打入台積電供應鏈- 日報 工商時報",
       "topic": "AI／半導體",
       "time": "2026-12-22 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -58,7 +106,7 @@
       "summary": "國泰證App 交易零時差再升級- 日報 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-22 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -74,7 +122,7 @@
       "summary": "指數單日大漲2.72％ 挺股市韓啟動穩定基金- 日報 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-22 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -90,7 +138,7 @@
       "summary": "金價震盪 靜待PCE數據 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-22 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -101,33 +149,12 @@
       ]
     },
     {
-      "id": "4617a0d8d5ce",
-      "title": "東典、誠美材換股攻先進封裝材料- 日報",
-      "summary": "光通訊薄膜濾光片大廠東典光電、偏光板及機能膜材大廠誠美材今（21 日）召開重大訊息說明記者會，宣布依照《公司法 […]",
-      "topic": "光通訊／衛星／機器人",
-      "time": "2026-12-22 03:00",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oN09IUTg2aUY0VVdvV0lqeTBfNDJCc3lzcFJSVjdnUG5Md0JLdU9BTmtxanNPSFZ2aDhUaWNtRlNrOWFKMHd5WVB6ZzBxR3d3NGQzamdsQWRKWmdXbW9R?oc=5"
-        },
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://finance.technews.tw/2026/12/21/eoc-cmmt-stock/"
-        }
-      ]
-    },
-    {
       "id": "6a7fe5f7eb34",
       "title": "權值F4齊衝台股年底作帳行情發燒- 日報",
       "summary": "權值F4齊衝台股年底作帳行情發燒- 日報 工商時報",
       "topic": "台股盤勢",
       "time": "2026-12-22 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -143,7 +170,7 @@
       "summary": "張忠謀開創晶圓代工模式 外媒回顧台積電市占破七成傳奇 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-22 02:59",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -161,7 +188,7 @@
       "summary": "全球央行掀黃金儲備競賽 美國坐擁逾8,100噸居冠 Yahoo股市",
       "topic": "總經／匯率／加密",
       "time": "2026-12-22 02:39",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -172,34 +199,34 @@
       ]
     },
     {
-      "id": "d56e3b7fef31",
-      "title": "精誠揪伴攻資安商機 瞄準中小企業",
-      "summary": "精誠揪伴攻資安商機 瞄準中小企業 UDN",
-      "topic": "資安",
+      "id": "ed9cb1832259",
+      "title": "綠色證券認證 44家獲標章",
+      "summary": "綠色證券認證 44家獲標章 經濟日報",
+      "topic": "台股盤勢",
       "time": "2026-12-22 02:25",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBodUhiNzh5bm51am9HOUpMdFBNa21mWVNYaXJ5aG5CQ1FIMlA2X3JzV2t5Zk5DRGtlNFFnNzdfc3NPUlE5OFBkNTZCWVoyWWhz0gFWQVVfeXFMUGtBNmt0eU5KNEJlbDBneFJSak9nd3kxMnhMbHBERzBpR1JVUHM4bjJaTWhJc2dkYjBwTkpUbjl6ek8xb1VsZC0teGNTM3MzWkRrR0lLSUE?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbGNGQlYxSUI0NEktNHN5MnRidWJjQi1mNjdZOXlhMTI3bTYyTlhGV2d5aG1QcHRNZ1pkR2pqWjNuX3FBa2tSY2lMd092Z1dZUGRJenFORUlta1HSAWBBVV95cUxObFJ6Unp4R1VwMW5lR0l6VUdkenhjVkttNkRMQkIzem9VRjdIUngtdkFuR0Yzb2JaQmJ3QkFqUDg5ZkNERWZXZGdKWkYyZG9kMUFWWVc5N21MVThWbkhOZHc?oc=5"
         }
       ]
     },
     {
-      "id": "b16f4e549608",
-      "title": "AI基建股遭錯殺？老手點名13檔 從記憶體到發電設備",
-      "summary": "AI基建股遭錯殺？老手點名13檔 從記憶體到發電設備 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 02:02",
+      "id": "77bc53f6f427",
+      "title": "綠色證券認證助企業籌資 提升國際能見度",
+      "summary": "綠色證券認證助企業籌資 提升國際能見度 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-22 02:23",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vbXdwblNtY25vV0R2LTFHemYwOG1HOGJxR09qUmEzZFc5UUJfbnNHNWdRbzRFRUlDY2NGbG9EUjUteGZRaWlCSHRuT1VzYm8?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaWVmQnkxYUVadmZ1M2p4TEJYYnlBREhKM0RGV3haTktadmZlR2NFNk5EQ0pwRGp3R1RoZUhfWEVRVnJLWlhsZ3oxelgyWl9PTWhVMEpDWXUzbkHSAWBBVV95cUxOU2RKZW56Q2ZzUFVCLTVMQVMyRnZKUXJWNy1GMGxUa0Zkdm5lcDBKRTNSaGpUNUNidkFSQVhzS2R4Q3VZdTZScHVxTVZOa0Y1WXNfOVBHSDZOYVUzbkZLNDY?oc=5"
         }
       ]
     },
@@ -209,7 +236,7 @@
       "summary": "（中央社記者吳家豪台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令今天下午向伺服器部門BU9及雲達員工發出內部信，宣布將於2027年1月4日退休，為將近28年的廣達職涯劃下句點。",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:38",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -251,7 +278,7 @@
       "summary": "後量子密碼學興起 啓碁、中磊、智易迎換機潮 | 市場焦點 | 證券 經濟日報",
       "topic": "資安",
       "time": "2026-12-22 01:31",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -267,7 +294,7 @@
       "summary": "大量產能滿到明年下半年 孵育半導體小金雞 經濟日報",
       "topic": "AI／半導體",
       "time": "2026-12-22 01:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -283,7 +310,7 @@
       "summary": "浪凡拓展事業 瞄準線上運彩 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:29",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -299,7 +326,7 @@
       "summary": "券商前11月賺2,101億 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:29",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -315,7 +342,7 @@
       "summary": "功率半導體廠接單旺 台半、強茂等加速拓海外版圖 經濟日報",
       "topic": "AI／半導體",
       "time": "2026-12-22 01:28",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -347,7 +374,7 @@
       "summary": "東典、誠美材合攻 AI 商機 經濟日報",
       "topic": "AI／半導體",
       "time": "2026-12-22 01:26",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -363,7 +390,7 @@
       "summary": "自主AI代理引爆責任漏洞 2027年身分盜用恐陷失控 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-22 01:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -379,7 +406,7 @@
       "summary": "緯創集團衝刺算力布局 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:23",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -390,18 +417,36 @@
       ]
     },
     {
-      "id": "3456282c44b4",
-      "title": "達欣工結盟日本建商",
-      "summary": "達欣工結盟日本建商 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-22 01:14",
+      "id": "78c58f71ba9a",
+      "title": "今展科跨足機器人關節",
+      "summary": "今展科跨足機器人關節 經濟日報",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-22 01:23",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "經濟日報",
           "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EekZxeXhYRUItM2xPWk5ncF8zSW4xRTczYl9aRUhrZE5zenZoUG5QT1VIczMxNjVONGkzQmRKNW1MREVUalFLRkdmTWFNcjA4R1lCVWlBbjlWUdIBX0FVX3lxTFBHbnhsYTY1clpZaEJXdFNGMHVKaXNmNjBNeVViVGowamtsSGY1MzNrbU1WZDQ5Qm1SYmdtYlM5bHh5LWpRSU5rVkItMlViV1VPMDZIOTRUVHdLUzZwekFR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNVE0S0lYb0pjMWNXejBQb1ppOVQ1aWozYkN3X3MyYjI3M2pkZ2pzVWw4WVp5cnI0Mjg4ckJxMTdoMVVFWFVuUlYwLUxEUWFDMm5uR1pRWGt0RDjSAWBBVV95cUxOSFBMdGdWR2lXSmJTdHVsZkE2RWluN3p2eVFRVlRjOFJ1U2NNS2MzRU1SdkhhaE5pTW9LYVFScTI5ckU5bk0tZmVKZnhGb2doalJhMG9lVnVzQm5zRWxjQjg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bceb3e65eca6",
+      "title": "聯亞上月 EPS 2.31元",
+      "summary": "聯亞上月 EPS 2.31元 經濟日報",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-22 01:20",
+      "isNew": true,
+      "tickers": [
+        "3081"
+      ],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKSGxuSXdNSjdWY1FCU0xEWm1XbnhVdTdwSUpFYnV0SWRDR2VNcGdDNWxHeTVVa1FmSnNWdjZBRURaVHhkVTFHajJtVS00U1lZSjVSdUl6YXRBYmvSAWBBVV95cUxPN3FwaTZMSGZteDcwMmQ1TGs5RF9IeVk5ZlBLTEdaaEpBb3JFZ0h6ME5OS3Y1WVEtdjZYUEtvUjZZWTk3YUoxTlV2RUFvRFZUd3BWcmRYWGZLRWdpSkhvdk4?oc=5"
         }
       ]
     },
@@ -427,7 +472,7 @@
       "summary": "豐興調降廢鋼收購價 鋼筋盤價連二跌 鉅亨網",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:13",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -448,7 +493,7 @@
       "summary": "高興昌投入高捷都更案 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:13",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -459,44 +504,12 @@
       ]
     },
     {
-      "id": "2ce9dc33e428",
-      "title": "權證資訊揭露平台升級 新增多元篩選條件、即時資料更新",
-      "summary": "權證資訊揭露平台升級 新增多元篩選條件、即時資料更新 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-22 01:10",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRmZKcnpEMDVVajR0SmN3N0F5MDZFY3BLTzVfbHFEcEFZZHEwUDlGcWxEckFYM3ZMNjZVbHJ1MWJkT0FjcTVqSDVFRHdLcW1kZmZjT2c2TUk5UdIBX0FVX3lxTFB0Y3pNcEhGTEpVSHVBMTZSYUM5eG1rVlhfakViR280RGw0QzlLMVQ3RlJ1RUd2T3F2OVNROU9DM1ctVUt1RVR2NzhjaUVJVnpqY21zN2h6UzBQdW1YU05n?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "34d79dc2a3cd",
-      "title": "證交所攜手台新證 助企業上市",
-      "summary": "證交所攜手台新證 助企業上市 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-22 01:10",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wVjBWV2xvcEF2WUtrMWZXMTNZcFo4b0I2OHRVWVhKMU9KaTZmdkg2M0MwMVRLNW90Q0FveHgwU3Z3azRHVlp4VWNoeW5OOHhmX2ktMDd5UzFBUdIBX0FVX3lxTFBvSG8wc0JsQjdSNzhpMW9VUmlrTloybTBTQUhSUkZ1aTg0em5oRDN4cW9mVlBtOTRwQjhwUzIzMVE5V21LYW5NR2JSRC16UUcwQlFCSnFzYkg0eUtHdlNv?oc=5"
-        }
-      ]
-    },
-    {
       "id": "50779a8da26a",
       "title": "智通期保證金調高",
       "summary": "智通期保證金調高 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-22 01:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -507,28 +520,12 @@
       ]
     },
     {
-      "id": "431fd6e5949b",
-      "title": "AI支出放緩也不怕！美銀看好這族群迎「新黃金時代」 點名7大受惠股",
-      "summary": "AI支出放緩也不怕！美銀看好這族群迎「新黃金時代」 點名7大受惠股 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 01:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wUFNDX3dXMEt0a1VrZmU3QnEyVGRtR1BUNzZUcEhfdy1zX2hxY2ktRG9wZmJWZ2M3c3ZERG1IeUdxT0pNWmc1dFlhLTU3LUU?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a7011b283561",
       "title": "Vals AI推稅務Agent評測基準 以美兩州複雜稅制考驗AI實戰力",
       "summary": "Vals AI推稅務Agent評測基準 以美兩州複雜稅制考驗AI實戰力 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-22 00:34",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -573,6 +570,22 @@
       ]
     },
     {
+      "id": "e41575a9a914",
+      "title": "企業導入AI轉向信任競賽 重塑流程成效可翻兩至三倍",
+      "summary": "企業導入AI轉向信任競賽 重塑流程成效可翻兩至三倍 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 00:06",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOSmIyNzJBakdfUVNObFhQWU9EVTNpcXlwdXk3Q1JVZGJYSFpnZ2tjN1c0WGVaUTlERkU0SjdmbkRINFdsa1VkZ01ZcjQwa2lab3JPdG41azhQOEhnV2E4aWs1R0tKWkpVVElSdGd6ZUFNRDBmaHJua3M3ZEpZTG0wOTFXcjdNNG9QY0NuZWRqOHFpb19jR3J3RnA4Smc3Nk5ZeHZ2NHltNHlTZ2VRLUhOd0IyU2k0ZW92elRsRzRuMFNlYXBkaGxTNzZYZ1EzV0pUbzVHTlRzcDhmN3ZiNFhtdkYwTXZWUXBBNkh3NWpMU2hnLTc2RG5Db2d4dktUYWZkcVM4OG9qVVFIckE4NkVxOG5qb3I5OTRkdEctOHd3TDhvRm1ZUEdVc1RwMEVJODl1a3o1eWRjVDB5T3R3blVsTFJDUk9fWlNIci0wN0VoSkVSc09QbXVBVjZTNFROQVFRRWxfcFpQWQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "75cd603cc162",
       "title": "市場憂心日半導體設備股下跌| 國際焦點| 全球",
       "summary": "市場憂心日半導體設備股下跌| 國際焦點| 全球 udn",
@@ -605,18 +618,18 @@
       ]
     },
     {
-      "id": "19427c9b8c2d",
-      "title": "限制加嚴 台半導體供應鏈5大考驗",
-      "summary": "限制加嚴 台半導體供應鏈5大考驗 udn",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 00:03",
+      "id": "ae008d9f890d",
+      "title": "日本清水建設攻實體AI 人形機器人前進工地驗證自主作業",
+      "summary": "日本清水建設攻實體AI 人形機器人前進工地驗證自主作業 Yahoo股市",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-22 00:01",
       "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSzU5OEtWUUJiaWdfUF9JN3FyT3gzOFVGS1BfeTNDSll1blV4c0d5VUl1c1VBVUVNa256TWlKdnJTVC1lRnJ4NEI0dl9EYU1U0gFWQVVfeXFMTkZVWE1EVFpVOTVfSXdEc3ZOVzVuejU3bF91b2tVWmFBdU9mT1pPckFJME1QZVgtWmVDdnNRaGJnbHd2TWtFS3E3QVRLYi1sRjRSOENnb0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQM0ZxeXpULTdWb3ZpcVlIVHZRTW96YlVleWFuek02Z0t5X0x5TU5IU3R3NmpXQnpxVlVGaTJnN0tDN18tZmJhX3BiaWxKcXhYblNHcXd1cVBIY1ZMYWdqWlU0YW92TjdjNFoyNzFjcW5rbE5XbVlFVnZteGhGaU9MV2FGNXEyV053WXhXU1RIaTVGREFHcGxVbGhiNmk1T0lnNlV5RnV6eFBGTGFpUmMzMXdwMWlUMF9UUkpLNjlOcng4Q3NaWGVMd2I3aEx2ZktVaXNqME1WM0xXZ1NtaC15ZGVrNW5EWjB2QmlZZzBPMlpqbzE5ZzNYNVFYS1JVV2pQM1JfMU9BWkM5Y3lWRWd5bU5DRy1NcjlCNVhCUzhxT1RnZHZISHJ5UFJaSGZIOTAwd0ZBclFrN190OXJlWjljenZNVk5kLTA2TWR2cUJxakc5ekN5aE8xbGdMYy1EZm9NLTlscEw5T2dTczc2akdMdVF4ZG40VTU3cXVxY2lTVQ?oc=5"
         }
       ]
     },
@@ -1055,6 +1068,56 @@
       ]
     },
     {
+      "id": "9b988e246fd4",
+      "title": "盤中速報 - 大零幣大跌8.85%，報642.8美元",
+      "summary": "盤中速報 - 大零幣大跌8.85%，報642.8美元 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-21 21:54",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EM0p1Q1RhckwteGVFZzIyLUVRaHUtdkdoUXozamhPRDNUa21IczNYRzYxck9aLV9wVkVSa1VaYVRubENjSTdaS1U2Z19iLU0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "49e586aa3b15",
+      "title": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元",
+      "summary": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-21 21:54",
+      "isNew": true,
+      "tickers": [
+        "BTC"
+      ],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Bd09qRzdoajRTeUwzZUtXaTNDakh4eHJOUWVVdEZIdVpUSU1LRE9fUmU1QjdnUDVZVExaMFJIbjlick94cXZhaWhnUXVTckk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6f1a549709b6",
+      "title": "新悦公益邁入第八年 攜手嘉義品牌力挺竹崎高中機器人隊赴美參賽",
+      "summary": "新悦公益邁入第八年 攜手嘉義品牌力挺竹崎高中機器人隊赴美參賽 經濟日報",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-21 21:53",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JWE5HZFZXSkUyQUtNWU1neDJTZXkzUjd0VmNuRHJEa0NXMlFvMEs1VWE4UmZ3V0V1MVgySmh3Nkg3SDNDaHh5NHBkWDJRdXh1ZHpWd2p1a1Ytd9IBX0FVX3lxTE81TXJ3LWVDLWlDMVYzbVZOOHNkeFRqMEp5TnhmblBmaEpMWjFEa2gzVjZuQVQ4S1hqaWFua0ZPYVlrQm11ZGFIYXhVcEU3Q3BWamRmb0FPZHkwSm4zV3JN?oc=5"
+        }
+      ]
+    },
+    {
       "id": "6291e7d6a92a",
       "title": "台鐵鋼琴演奏觸犯著作權法？ 智慧局：合理使用仍待釐清",
       "summary": "近日媒體報導台鐵台南站設置公共鋼琴，供旅客即興彈奏，經中華音樂著作權協會發函提醒涉及公開演出須取得授權。對此，經濟部智慧局今（21）日表示，未營利、領酬的非經常性特定活動...…",
@@ -1099,22 +1162,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5679768"
-        }
-      ]
-    },
-    {
-      "id": "23c7d6264c0b",
-      "title": "立凱電搶攻AI儲能商機 台南廠明年3月試產、拚2028年損平",
-      "summary": "立凱電搶攻AI儲能商機 台南廠明年3月試產、拚2028年損平 ETtoday財經雲",
-      "topic": "AI／半導體",
-      "time": "2026-12-21 21:18",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jbnV3MlhnNjBubjZBYUhBNUlBeHNkTzFQRUlsMklvVEI0TWdfaHJ2MjFQODgtRTRta0lCc21SWUZLNjdBRTdxMjZMemZjT05q0gFQQVVfeXFMT2NudXcyWGc2MG5uNkFhSEE1SUF4c2RPMVBFSWwySW9UQjRNZ19ocnYyMVA4OC1FNG1rSUJzbVJZRks2N0FFN3EyNkx6ZmNPTmo?oc=5"
         }
       ]
     },
@@ -1165,6 +1212,22 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQMUktVzc4cTBVblNNd1kyem92MEYtLU00WnYwYy1NZTB6YU92RUE5STVZUzRUM2NWbzhRcmpNWDRVdVJlSGdvNERXc0NQZnNjN2ZRRy1zUldKWGs0RmNCVHAzX0RaVTNscGk0b25BLTltTHRBb25wRkNwcXdGZlc2eTh2NWd0Wm1KU3NoVS02dkZ4bGI1WkFNOXNYT0tueTBPOWVJNXVmVkZ2RHQtQ1Z4ZmVFNV8wYVZFVHdXNHNtRVlNNk0yVlR3WlFHNlR0RW1qZWYzMHVvdW1rNUxZazFqckNiTm5WNGlQMXZacWJldVFaVGI0aUItOWVsV3A4RENKTTdWek93bVNWSlpyTFBTdzh1SFBlaURvb3liaGJWOWpBblR2d0ZwakdhQlZuVDAzNFhqLS1VY2RPTmg0T2huVDFpWFpvYVFWSzZCdVNnaTNjdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "790aac5b48b0",
+      "title": "【最新消息】中小企業資安服務上路，「軟體系統整合廠」創歷史新高！-起漲K線",
+      "summary": "【最新消息】中小企業資安服務上路，「軟體系統整合廠」創歷史新高！-起漲K線 CMoney投資網誌",
+      "topic": "資安",
+      "time": "2026-12-21 20:51",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 資安",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXFoUFhzOExBTnphNmJqdGxYOE9SM1hXMWRqTUdYOUphTzRwNF9pQnFwaEdJcFFKc18zamQzZ3hOZDF6dHQ5YjFGVjY2UWUzbzYyeEYyMnozeElndmJlb2VfR21pNmRKRjlPUVB1djJ6VHV1azJzR1owdWFobEpnTEZoQjY?oc=5"
         }
       ]
     },
@@ -1277,72 +1340,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5679728"
-        }
-      ]
-    },
-    {
-      "id": "c7194adcd18f",
-      "title": "國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報",
-      "summary": "國泰世華銀行昨發生部分用戶無預警收到「一次性動態密碼（OTP）」驗證簡訊一事。金管會銀行局今證實，國泰世華網路銀行及客戶服務系統遭到境外IP駭客攻擊，所幸已即時阻擋並無造...…",
-      "topic": "資安",
-      "time": "2026-12-21 20:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
-        }
-      ]
-    },
-    {
-      "id": "7024629a88ae",
-      "title": "遠銀Bankee社群圈活存年息增至3.435％ 高利定存年利率站上2.3％",
-      "summary": "遠東商銀Bankee社群銀行宣布提高社群圈500萬元額度內高利活存年息，由原本的2.6%調升至3.435%，利率增幅逾32%，讓全臺近4萬名既有社群圈主高利權益升級，遠銀...…",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-21 19:55",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679713"
-        }
-      ]
-    },
-    {
-      "id": "dc091f79527e",
-      "title": "67歲慘遭科技業淘汰、求職1年沒人要！他1決定迎來意外轉機",
-      "summary": "〔財經頻道／綜合報導〕AI浪潮正在改變科技產業，也讓資深從業人員面臨職涯轉型的挑戰。美國一名曾任職LinkedIn Learning的資深講師經理，去年5月在67歲時遭到公司資遣，原本以為憑藉多...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-21 19:49",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679708"
-        }
-      ]
-    },
-    {
-      "id": "77fdef0a6382",
-      "title": "台達電AI智慧製造方案 斬獲國際電感大廠訂單",
-      "summary": "台達電（2308）深化人工智慧（AI）在工業自動化領域的應用，整合精密控制與AI視覺檢測技術，推出共模電感（CMC）繞線機智慧製造方案，目前已成功導入國際大型電感製造商，...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-21 19:49",
-      "isNew": false,
-      "tickers": [
-        "2308"
-      ],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679711"
         }
       ]
     }
