@@ -1,36 +1,52 @@
 {
-  "updatedAt": "2026/12/23 04:33:03",
+  "updatedAt": "2026/12/23 05:27:01",
   "count": 80,
   "news": [
     {
-      "id": "1a58d21e05a0",
-      "title": "AI與量子運算雙重夾擊 Omdia示警資安版圖面臨重構",
-      "summary": "AI與量子運算雙重夾擊 Omdia示警資安版圖面臨重構 Yahoo股市",
-      "topic": "資安",
-      "time": "2026-12-23 04:07",
+      "id": "482a5339b8b4",
+      "title": "微軟示警AI發展密語交流 效率飆4倍恐脫離人類監管",
+      "summary": "微軟示警AI發展密語交流 效率飆4倍恐脫離人類監管 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 04:37",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNbTBnWUxWNVNBb1Y2VjhsSnVnT2NqZC1uNUlMdlJ2MUdaT0tERGxmVFY3MWg0YzJ3YVE4ZVMzdmhRa3FOX0J4d2Z5WXFLaXZadnBLOFhGSlZ5MHlsb3gtZGV5RGlPb2JWaXd4ZFVIdDJSZ2QwcWpJVGZiX2hLMFllMGR1SkxiMmd4VnhZdUV0VE1QbHhiOF9BYnBUeEd6am1JTG5fRTJJNWVLY2hESjhWTUFVOUx2MGhMMTUzNG16aUJ0V1RFaXlrQTRGSmZKQmE0a2NsNnB4U1V2c28zMGpZTVZOOTJtaWJnSzBqSTFKZzBFNGpRWHU4SndhWWpIa0hON2VyUHZvNDhYMVFmcGFWakdmcFFjdXFUYWxpZXI3bTh3eUR0VWd4czFKWWRycDJmTk0xZlU4OEg4SWZNQXJZcTdtZWNXcEZSVWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNanZabXlqUGpFMHJaNS1hYUZ5bEs2MThmZVp1VWg0VUo5RFUwdV9GdnlWdTdEQ1c0a2JNVHJGeFg5dGRKWmphRE5Wdi1lQU1rWi1pOFdMN3JQRXZXVjUxaDVzclIySXJNaFczT3RaMVRqbURKWFFpTkFkUVJXa0tQRlcyWnRlRlFxM0tmdjVhMzFTS04wLW9kRlJfRXhuenhPbTRpN1cyNUxTRnlwN1JpbU92S2swMlhjSV9Dc2lKd3F2Smt4RjI2UVkwb2dzdGdiSzJLQlMyb3BKeGd6TlVfVzhiSkUzUEVoUm5LbHdsTVM5Q3lKWjBYdnk0SktGb29GWjBHV0FXYjlicE9OSDZkZnRZX01yUlFlWGlHQzRPOUNOZU5yUkVXZWpFUzJlVTFzOUx0X2pUVFRQNXZlLS1xRzBuMmlKcENkWWMtLUV1NzBDNVEtaUdaT05WbTk?oc=5"
         }
       ]
     },
     {
-      "id": "c9c6afeede40",
-      "title": "亞馬遜首度宣布連接外部AI代理服務| 全球財經| 全球",
-      "summary": "亞馬遜首度宣布連接外部AI代理服務| 全球財經| 全球 UDN",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 03:20",
-      "isNew": true,
+      "id": "1a58d21e05a0",
+      "title": "AI與量子運算雙重夾擊 Omdia示警資安版圖面臨重構 - 商傳媒",
+      "summary": "AI與量子運算雙重夾擊 Omdia示警資安版圖面臨重構 商傳媒 - SUN MEDIA",
+      "topic": "資安",
+      "time": "2026-12-23 04:07",
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kNE1jNWlUdkxDSk1VbllLU181TEx2ZHdUQjZnNmRLdUx5TW9RbkhfVWV4eXQ5d05aSFNYdnJzWG9PRDNyUVkxWjRtN1ZxdVp1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOLWEwdHdHM1AtQWhpZ0lzRTZIX3RUaHl1QVRnSUw4U3lCQ1JzMDA4TFpJT3paT0FhYy14OXZ5Z2NkVjMxSzVJSHg3S2JQMEVxWXNVZGFrckZaWF9haTJvWEVoTkVFeWdCaWxTSzItcWJIYzl1cUIyRndndF9BYWRrcDdoTHZqV3hnbXBhTnM4NTlFQnJ5MTNiV0hNYTFsSEZNWjZNNG9UazRVMXBZT2tvOUxvcDRpTXotRzRMM2JQM3ZhQnRzaXNNUlNsYTZ3M3Z1ZVIyUk1CMVpub2hod0dxa0NaZnd3WUJwVjJ4bkc5ZnhDVlJ1QUg3YXp1ME5IWnZuS2N0azh2WWlTSlVwQ1pmSWgydjV1WnowcXZBV2xVdUprY2QtbUEwTTJqcEROX3lORWJoSnVVQWVqSjJQNXhmU09obGRNUS1OZGh2VnItamZwM2R1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "61e27fbc6ffa",
+      "title": "AI把寫程式變產線裝配 軟體工廠模式掀IT業爭議",
+      "summary": "AI把寫程式變產線裝配 軟體工廠模式掀IT業爭議 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 03:21",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNckhQS0JWYVM2Sjd0YVZKejIzSGVxZUhtdG5NXzRMeFdUc0k3T3g0SEo2a1BRNzdZVXZ1X3FPWG1EaTRSRWJ3aEUxYllXZUdjUXduZUhYN1hobExNcTdPdkFlQXQ0RXdfb2RFZzN5cXA4Uzl5ZVlYT3VyRHBBclVJSjdrUDltcGFZcC1GWWNVWWxqTkI1N3BNbTMtMUVWU2pNMExnUllCRDNZdF9EMkFJRGp6dHk4NTZrUUpQcnhmWjQyN1VhTXkydnV2U2M2c0lPZUlVdTFvN21hOU9vLU5qak4zbEE0VWIzUW1sT0dTV0FfRXJfM0hlYlZSSlQtS2JBdlJRcHhGN3hMZWlDWkpUcWZYeU5hLXZSVVBaS01Yd0cyUjV4RE5FZVFnNlRncDRIeUkwVWtFRkdDTzZacTZlTk5aVnhTdw?oc=5"
         }
       ]
     },
@@ -149,22 +165,6 @@
       ]
     },
     {
-      "id": "517815b38289",
-      "title": "需求熱崇越業績倒吃甘蔗- 日報",
-      "summary": "需求熱崇越業績倒吃甘蔗- 日報 工商時報",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 03:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hNU9GN3dPQnJzMDRtRHpQRkM4RnNreXNZZGlqSS14Q1NGOVIzYzhrdTZ3aFVJek1zWG91U3NYSGpRbjNSS2V4UmVQc2xCRkJ2NmFraGo3WktuT3h3WVJ3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "15a982054b6a",
       "title": "年底作帳行情燒台股封關前衝4萬點- 日報",
       "summary": "年底作帳行情燒台股封關前衝4萬點- 日報 工商時報",
@@ -181,28 +181,12 @@
       ]
     },
     {
-      "id": "53cc250afda9",
-      "title": "外資下修AI股目標價聚焦台積財測- 日報",
-      "summary": "外資下修AI股目標價聚焦台積財測- 日報 工商時報",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 03:00",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bnpQRWQ5eW8weGduWnlkOE9rd3ViQzJ3d1NxVEpUUE5LTzJ0QzBkbGRSZm5yTnVIZ0tMY1VNMmczYVN1SDU1NnJCSy02V3duczhkUkh5bm9HNFFCMmtJ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2eddcd52e1e5",
       "title": "台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格",
       "summary": "台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格 經濟日報",
       "topic": "AI／半導體",
       "time": "2026-12-23 02:20",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -213,34 +197,18 @@
       ]
     },
     {
-      "id": "40d834a10e61",
-      "title": "台化打造「化工廚房」 自主研發、量產更有底氣",
-      "summary": "台化打造「化工廚房」 自主研發、量產更有底氣 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 02:18",
-      "isNew": true,
+      "id": "ef288fa5dd83",
+      "title": "亞馬遜首度宣布連接外部AI代理服務",
+      "summary": "亞馬遜首度宣布連接外部AI代理服務 UDN",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 02:15",
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Zb3F3WnRFZkFtTm95dmV3ZTFJYl9JbE9uUkFpZE54cXNQbWtrdWVxOFRKNFFtclAzOHFnWGt1UlQ4RjRBdnphM21qWEQyemhOZkkybWpQSXdaZ9IBX0FVX3lxTE40eEhhdmluSDFyS3l4SHFQZlNKQWlrZlhtRVRTeFhYSTR6blRZVlhzdDlpdkEyYkVRaGpHQUtkVS1CdzdxV0JsZVhQQmdjSk5PMlpQNzFFa05wM05ieDhN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e676704f0977",
-      "title": "日本 JFE 鋼鐵出清台塑河靜鋼鐵持股",
-      "summary": "日本 JFE 鋼鐵出清台塑河靜鋼鐵持股 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 02:17",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iQ3R0S3Z2RWs3TGpnZG9sUHRPMWVTLW5EUDdJMmU0TE5qSHNDUWRBS3pjLVRTMkhFUG51MVZXalgxeUNWLURWbEM0LVVIT2JPS282SGZzQW1iZ9IBX0FVX3lxTE5wN0V1cWhHLWNPbXRiOXdRdlYtVVU1WTNTZkFNNmtibjBoQy12Vm5XX3JDQmpxZ29zY2JnbUZwbXBGeDhvbHNseVNzSHBMVzE2N2RBUmV6cDNjV3RSMjRJ?oc=5"
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kNE1jNWlUdkxDSk1VbllLU181TEx2ZHdUQjZnNmRLdUx5TW9RbkhfVWV4eXQ5d05aSFNYdnJzWG9PRDNyUVkxWjRtN1ZxdVp10gFWQVVfeXFMTzZ5NFlLam1LYUZaWkRFWVVlY2FXclJBUTcxTlpsQXdFNEk1SGplVl82SGZTcnMzM0F1QUFEUV8wbXN0aFd4V2UycFJtWEx5eGRkRENKY0E?oc=5"
         }
       ]
     },
@@ -266,7 +234,7 @@
       "summary": "新型網攻威脅大增…AI風險防禦保險業新戰場| 全球財經| 全球 UDN",
       "topic": "AI／半導體",
       "time": "2026-12-23 02:07",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -309,12 +277,28 @@
       ]
     },
     {
+      "id": "45cdf72e2062",
+      "title": "美晶片新法連盟友都反對！荷蘭首相、ASML說了什麼？",
+      "summary": "美晶片新法連盟友都反對！荷蘭首相、ASML說了什麼？ 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 01:47",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ySVdEaTd0NFpQZG9nTkRxT0tWSEFBaHN6NnNsVUIxaFcteDkzOXNHRlBiZ3FhVEtoVWpoNWxGblNRSExteHlLcEdrZ3BuMVE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c43ca6574021",
       "title": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一",
       "summary": "美國人事管理局推AI客服 首日接1.6萬通電話解決三分之一 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-23 01:46",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -736,18 +720,18 @@
       ]
     },
     {
-      "id": "d67603e2c610",
-      "title": "大學導入生成式 AI 面臨算力成本挑戰 專家提四策略打造實用培訓",
-      "summary": "大學導入生成式 AI 面臨算力成本挑戰 專家提四策略打造實用培訓 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 23:40",
-      "isNew": false,
+      "id": "947defb4f846",
+      "title": "台指期多空拉鋸整理 期貨商：短線拉回仍可樂觀看待",
+      "summary": "台指期多空拉鋸整理 期貨商：短線拉回仍可樂觀看待 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-22 23:55",
+      "isNew": true,
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOQTZTaTNPMW5qZjFOYnBhTnNUaXFFQ2xYTjRTbHVicVhLRnZDSjV5c1IyWkxCeDlrOGZSbUNPeUh0WnE5aUhxMmtLREgwdDQ5NXY4Y1p6RDN2QTI3Q2pHQ25zNHJ0enNrRUVPOUtSNm5TRTYwZDlFY09UdDdiVnZHMEI1Y2VzZHNrUG0zV0FsN2paMTgwYkFnb1VXanlUZWVGNlZjU3ItX3d5MDgtSTFPb2dydV9aTC1QckQybEtUN3BNM0pjemltVHZ6eWNlVFYzWkFaWm1zZjQtZWxkeUNJRmRLbkxkRWplSmJNV3A4QUxVcklJeFVrR0Y4WWo1RFVQUmp6UzRmdEdRbGhWUnFzR3ZSbDB2VEl3Qm9VZVNuNkdZYUlHN0hnRktGU2UyemZtaWsza1ZiS2V4QUdWX1IwNF91dDRScHd4a0FVam1zeERONHVyRlFYX0hnTHlCT2FtbnBZM3A1UXB1UnU1N05fdXFXS1JOLUw3RXN1enZUZHoxc0VqdnZ0SlZDak9TWjhCY0tma3dvS010YTZEXzBxQWtka3hyZw?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Mm9OMndiTm8tZ1AyX1IxOWgxd0xEeDFuWVk0ckJacEx1STh6cDljdzBlUndmcEg1NWhnQ09taFFrM1RnOGRaR0VGLWd0RElJMkROYTVMQjBDUHPSAWBBVV95cUxQVDRka1RCd0ZXZ213XzJoZ2gwUDJYbEN2eVRaR1V5Q3hqVXBMWHEwSHZlczNpLWU0bzQ3NW1xVWFZZElXU19JVFlDMlRHOFdrZkxCMmJjZVJoSGhTYndKRkg?oc=5"
         }
       ]
     },
@@ -920,6 +904,27 @@
           "media": "工商時報",
           "category": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ucnRBOW1NUWlsU1MwYzM5WDBwb2FtT2o2R01BU1RQMVFxTzZDMmFRUFdlQVY2OVlMNzltNjdHWkJsZDViSENkdUwwTzlacTZkZTZnTG0tWnJRSThwU3VJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "86c488604189",
+      "title": "美國眾院331比0通過AI晶片管制法案 中國半導體行業協會發聲明",
+      "summary": "美國眾院331比0通過AI晶片管制法案 中國半導體行業協會發聲明 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-22 22:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzYzhNd3Q2QTF2aTN1YnBYTlVaVVFtOWtFUkQtdFl1NzE3NnBnYkxKclQxMFpJNE1xUzJjajFtc0lNbHQ1aEpyREt1Ylp0VDg?oc=5"
+        },
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zWExfeDRUYlBkT3BPeFZNa2JySHhkQ21VWlJJZnZ3LTNRWkpLNFF5OFZnMlhIU3F3UFMxOHVPVXk1QWN4elpZS0hsODA4LU0?oc=5"
         }
       ]
     },
@@ -1120,22 +1125,6 @@
       ]
     },
     {
-      "id": "7446a5c6079e",
-      "title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
-      "summary": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2026-12-22 21:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85azVCU01TaFgyZzFQSEE4c2t3WHFBSXgzTFA2c3BBNEViZW1CNnI2clpLYWtVeU5ra0MzLWFkdmxGcXpfRHdKd1E4Yy1CNU5BYmozTlNHS2ZVRUnSAWBBVV95cUxNeW1DRTZvZWZzbklGVnNQN0lGZjM2OUNSZkFVZmdPeUpwYko3RGVzQ2FrNFUtOTA3QVNtTzNYS0JHVjhOcUNHWDBhcWhIS2Z1RExCMVVndDQwWmZuNVo4N2s?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2e8357fdacea",
       "title": "Cognizant 擴大與 Palo Alto Networks 合作，將 Prisma AIRS 導入 AI 安全服務",
       "summary": "Cognizant 擴大與 Palo Alto Networks 合作，將 Prisma AIRS 導入 AI 安全服務 BigGo 財經",
@@ -1315,6 +1304,22 @@
           "media": "工商時報",
           "category": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91ZFQ4U0pNMFMta0VzeFpnSjFRcmpmd0d4ZE5ETFNRZXN2b213V3ltOXBpZDVKZkJEMmJqWkhFWTczX1A4U2NCQlZEZjdvTjZ0NUlmblo1TUVyRXdIdlhn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "59c3820d4098",
+      "title": "鴻海子公司處分FSK全數股權 處分利益約6.4億元",
+      "summary": "（中央社記者鍾榮峰台北22日電）鴻海晚間代子公司準時達國際有限公司（JUSDA INTERNATIONAL LIMITED）公告，JUSDA處分全數FSK L&S Co., Ltd.股份，處分利益約1932.9萬美元（約新台幣6.4億元）。鴻海指出，處分目的為業務調整。",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-22 20:21",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612220287.aspx"
         }
       ]
     }
