@@ -1,14 +1,466 @@
 {
-  "updatedAt": "2026/12/23 15:56:03",
+  "updatedAt": "2026/12/23 16:46:48",
   "count": 80,
   "news": [
+    {
+      "id": "be3da0b5b6b6",
+      "title": "OpenAI 升級 Office 增益集，ChatGPT 對話跨 Word、Excel、PowerPoint 無縫接續",
+      "summary": "OpenAI 更新 ChatGPT 的 Office 增益集（Add-ins），使用者在手機、電腦及網頁版與 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:44",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/"
+        }
+      ]
+    },
+    {
+      "id": "0678199c681e",
+      "title": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223",
+      "summary": "今日漲停股｜台股大跌近1400點，資安、網通與生技逆勢突圍，智易、中華資安、東典光電強鎖漲停 1223 永豐金證券",
+      "topic": "資安",
+      "time": "2026-12-23 16:44",
+      "isNew": true,
+      "tickers": [
+        "7765"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPYWpjUkpTMDdLQjBIazdqX25WcW82RDhYaXIwMjNaTlhDTnhkNlM2aUhWXzNGR3pVNG5BTlNwdkhEZWJzZ3VOLVhySTJJNXBweXA4ZHluWktQa1h0WXZHZjVVTDVmTTBHZmxudGc2aDdaaXc0N2U2M2tJa0FiUWRTRkx2STRBcnByeFZjTXczNFg4RGQxMjVqc1dYQjlVVW1xTDJaeE9UcGNOMG9xOUg4NDR4b3FVLTNFMURtOF9tSk92d2RzSW1QS0QwakppTlRBWDdUYVQxd0ZLWDRQa21TWHN2LURQRy1EOHRKXzVfVDJVT3NKczAzT3BwbEFnakg4UlJGcms2SDZ5XzY1QXJvYktrVElDd25ENnRNYnhkdUF5YjlOZlRGVmlRQ1BrVGVmeEVvOHRpOXlyTE5aaENrcENKRjkxanNCcWJtM3AxeGZWZWJfTW5ZY01rUThaTW8xRnl5Ujd2RkIwM2lrc0wzVEU0cVlpZTBYLUYtV1pTcGxuSm5uUThISUxtblVlTUpaSU9OQzloSjNmb0pRZUFZVEx5RjFCRTF1RE5UaXZYU1lja3FzOWxtc0laUmRFVHQzdzRKa3lPeGxfOFZiM0E3UWRSV3FaZVpoZEZ6QktMRFFCYnJnM0Q0MHRYSWhLWlZBZEhPUGI3NUpSR2tFUnhmYnV5U3pwS3Y2bjlJMXp5TWV1dVJxWGtWSkNlbEppdzNsWWRXOEFvTnN1TklIUTFBbS1Rb3RVQllRLTU3UjVEOUFselNEZFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f1f2d13faea1",
+      "title": "卡位高成長照護機器人市場！長聯科技 12/24 以每股 46 元登錄興櫃",
+      "summary": "長聯科技今日舉辦興櫃前業績發表會，預計 12 月 24 日以每股參考價 46 元登錄興櫃，董事長李友錚表示，若 […]",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-23 16:42",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/23/care-robots/"
+        }
+      ]
+    },
+    {
+      "id": "57569efed68f",
+      "title": "深紫外光結合深度學習，台團隊新技術突破先進封裝檢測瓶頸",
+      "summary": "矽穿孔尺寸與品質直接影響晶片可靠度與製程良率，然而當前矽穿孔檢測技術面臨物理瓶頸。台科大、台大團隊為此合作開發 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:31",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/23/duv-light-ai-chip-tsv/"
+        }
+      ]
+    },
+    {
+      "id": "436b7e9df262",
+      "title": "幣安攜手凱基金、BNB Chain 探索RWA與穩定幣商機",
+      "summary": "全球領先的區塊鏈技術金融服務平台幣安（Binance）今日宣布，攜手台灣領先的金融集團凱基金控，以及全球第二大真實世界資產代幣化無許可制區塊鏈BNB Chain，三方簽署...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681702"
+        }
+      ]
+    },
+    {
+      "id": "fd32304c6dca",
+      "title": "47萬股東笑了！0056棄嬰變外資新寵 「這檔」狂敲13.98萬張",
+      "summary": "〔財經頻道／綜合報導〕受晶片管制法案衝擊，台股週三（23日）在台積電領跌下，指數開低走低，在電金傳齊跌下，指數跌1396點，收37271點，外資則轉買超103.9億元，而擁有逾47萬股東的華南金...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:30",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681715"
+        }
+      ]
+    },
+    {
+      "id": "ac2ca08fa6f9",
+      "title": "提前 11 秒偵測危險卻未示警，特斯拉 Autopilot 遭控失靈",
+      "summary": "（中央社華盛頓22日綜合外電報導）美國伊利諾州一名醫師於2025年車禍身亡，死者家屬對特斯拉（Tesla）提起訴訟，指控這家電動車製造商的駕駛輔助軟體在偵測到一輛聯結車橫越高速公路行車路線後，未能發出警告或啟動煞車。",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:30",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/23/tesla-autopilot-accused-of-failing-to-warn-drivers-of-danger/"
+        },
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612230147.aspx"
+        }
+      ]
+    },
+    {
+      "id": "995f3eabdc61",
+      "title": "兩大因素影響 TrendForce下修明年AI伺服器出貨年增率至28-29％",
+      "summary": "美國持續收緊半導體出口管制，加上AI伺服器關鍵零組件缺貨及出貨遞延問題未解，研調機構集邦（TrendForce）下修2027年全球AI伺服器出貨年增率至28%至29%，預...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:28",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681690"
+        }
+      ]
+    },
+    {
+      "id": "ecb6d04d07d9",
+      "title": "統一集團旗下DUSKIN攜手「吉伊卡哇」 搶攻歲末清潔商機",
+      "summary": "統一集團旗下DUSKIN樂清公司年度最大優惠檔期登場，今年再度攜手「吉伊卡哇」開發4款限定包裝酵素洗衣系列、洗手慕斯進入7-ELEVEN通路，搶攻歲末清潔商機。 DU...…",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:24",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681686"
+        }
+      ]
+    },
+    {
+      "id": "0ecc66c7711a",
+      "title": "國安基金才要擴編至1兆！ 陳冲轟：不該加碼反該裁撤",
+      "summary": "國安基金才要擴編至1兆！ 陳冲轟：不該加碼反該裁撤 ETtoday財經雲",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:24",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85THBpTDlMVlJoU1BlVGt0ejlHQlB5LXVIb1YyRXJtR2k4eHBIWUdsckltaGxTcjFlQ1loZnhNY0NtdnhvX1RUR3FMbFJzYnk3Q3fSAVBBVV95cUxQMXdQTjVoWHVuQW96WTNjYUdjRXhCMFhPTFhzckpZOWVRSnJEMm51cmNram9JYlEyb183eU13THVZbHgzU1o3aVg2djJmYUJUUA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "210c731242ca",
+      "title": "台股跌千點主動ETF殺瘋了！葉育碩點名「2檔爭爐主」吊車尾是它：進熊市才是照妖鏡",
+      "summary": "台股跌千點主動ETF殺瘋了！葉育碩點名「2檔爭爐主」吊車尾是它：進熊市才是照妖鏡 Yahoo股市",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:22",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPTndzS2pON1JoXzBkZERERnZGa1BYT1Z0QVRSdnhsRmFoX0FxcWV4VFZwclBMaWRTUHN1N2JUbHZLU0Y0bXNZMkRoRW1TUnBRUzFVNXU3SnFMb1VmZ05BSm9zUzlBeXJnYkVCYllLdXZwY2wxa3B3cENOaER1T2ljZWJmQS1JNjBJYmo0azd2ZzVJUk02amdFYWIxMlBIdE05cl9aWDdkRGN6Z1NrcG52R1hLUkJTaUdBZVEzQngtcHY4LURxUUhidDBaS3lzRjVybHRTcGlJOVE1bVlTMmJDM0lPaWxtNkpuZDVScUFQTTZrcUVHcTM1TkxycUhrQXNvSVpQUEFHRXBnY3FET3h3a05UajF6OHZtM2lzUW92Z3MtT2dqcVVQcV9FTjgzaThqQVhIc3JaQlUzMnFIVVl2MUFYbXJPdkZIYlh5Z0F2c2VBZXVBamRLMm9UbE4xazdYTHVTeUVEbG9pVnhHS1BMRXVGaVZwY2hKN1ZpNkR0Z1MzZkFyV3oxNUhYSVgtWHFzT2MtZUJ1UVYyRHg4eGtfNGd2azhZcWE4QUlOUzByeURyU1dRUUNKTnZSLUROeHNYajlwOGhIRjdHcTVnU0xPUUFtalo1cjNIZ1hRRko1YVRDRFVUV3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "12802fd67bc8",
+      "title": "99 美元的 iPhone 手機殼內建 AI 助理，Jarvis 能替你回訊息、操作 App",
+      "summary": "一款名為 Jarvis 的 iPhone 手機殼近日亮相，售價 99 美元（約新台幣 3,277 元），主打將 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:20",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://ccc.technews.tw/2026/12/23/siri-has-a-new-rival-and-its-built-into-a-99-iphone-case/"
+        }
+      ]
+    },
+    {
+      "id": "76ce84fc513d",
+      "title": "比通膨更棘手！全球央行明年迎5大考驗 AI退燒、Fed變法入列",
+      "summary": "比通膨更棘手！全球央行明年迎5大考驗 AI退燒、Fed變法入列 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:20",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WQTNITEluVXI4bmFZcVBCQndhNmtWNDB6cUgxQVVQMVd5cWxIMDRTYkVIaWJXU1hTY0NtTEMtcFVuVXlnQzVSVXRzRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "48484b5688e1",
+      "title": "台股崩跌1396點！投信前10大買超出爐 「這檔」4天狂掃10.75萬張、股價連3漲",
+      "summary": "〔財經頻道／綜合報導〕受晶片管制法案衝擊，台股週三（23日）在台積電領跌下，指數開低走低，在電金傳齊跌下，指數跌1396點，收37271點，雖然投信續賣超77.19億元，卻持續加碼台塑化，4天買...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:16",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681687"
+        }
+      ]
+    },
+    {
+      "id": "b55c25b791d3",
+      "title": "京元電明年資本支出392億元、年減21％ 2028年前先進測試擴產不停歇",
+      "summary": "半導體測試廠京元電子（2449）董事會今（23）日決議2027年度合併資本支出計畫為新台幣392億元，隨著前期廠房及無塵室等基礎建設陸續完成，2027年資本支出較2026...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:15",
+      "isNew": true,
+      "tickers": [
+        "2449"
+      ],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681672"
+        }
+      ]
+    },
+    {
+      "id": "d7755e155aac",
+      "title": "美國史上最嚴晶片管制來襲！中國市場再遭狙擊，五大設備商迎新考驗",
+      "summary": "美國眾議院 21 日以 331 票贊成、0 票反對，表決通過參議院版《2026 年出口管制現代化法案》（Exp […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:12",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/23/export-controls-modernization-act-of-2026-and-china-export/"
+        }
+      ]
+    },
+    {
+      "id": "279b27edb81f",
+      "title": "看好 2027 年房市量平價穩！永慶葉凌棋：新竹以北回穩、台中以南再跌 2~5%",
+      "summary": "央行信用管制政策出現轉向，永慶房產今日發布「2027 年第一季房產趨勢前瞻報告」，業務總經理葉凌棋表示，受惠政 […]",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-23 16:11",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/23/central-bank-credit-control-policy/"
+        }
+      ]
+    },
+    {
+      "id": "368bcfbff783",
+      "title": "台股失守3萬8千點大關 聯邦投信喊首季看漲、逢低分批布局",
+      "summary": "台股今日再度失守3萬8千點大關，市場氣氛一片低迷，不過，觀察三大法人僅賣超32.03億元，外資還反手買超103.9億元；聯邦投信投資研究處資深經理林建良表示，散戶真的不要...…",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:10",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681646"
+        }
+      ]
+    },
+    {
+      "id": "24ec38e4d2c3",
+      "title": "彭博：不只升一次，市場估台灣明年底前再升半碼",
+      "summary": "市場目前已完全消化台灣央行在 2027 年底前再次升息的預期；這與上週央行公布利率決策前的市場看法不同，當時市 […]",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-23 16:10",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/23/bloomberg-taiwan-interest-rate-hike-next-year/"
+        }
+      ]
+    },
+    {
+      "id": "a3b5c250ce19",
+      "title": "台股暴跌1396點！0056棄嬰遭投信狠砍 4天狂倒58萬張「它」竟逆勢漲",
+      "summary": "〔財經頻道／綜合報導〕受晶片管制法案衝擊，台股週三（23日）在台積電領跌下，指數開低走低，在電金傳齊跌下，指數跌1396點，收37271點，而投信則續賣超77.19億元，其中又以正值換股期005...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:04",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681664"
+        }
+      ]
+    },
+    {
+      "id": "18c99db24a5f",
+      "title": "國內AI綠領工作機會年增71.2％，電子資訊、軟體及半導體業人才需求居各產業之首",
+      "summary": "新聞 隨著企業推動數位及淨零雙軸轉型，國內兼具AI及永續能力的人才需求快速成長。環境部國家環境研究院（簡稱國環院）與104人力銀行近日共同發布《2026下半年綠領人才就業趨勢報告》，今年1月至10月，國內AI綠領工作機會平均每月達4,450個，較去年同期成長71.2％，創2022年以來最大增幅。在產業分布方面，電子資訊、軟體及半導體業平均每月釋出7,579個綠領工作機會，居各產業之首。 根據這份報告，今年1月至10月，國內平均每月有4,…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 16:04",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpRlBOblRwU3lGRjR5cm5pY19nT2lqQ0xuYlRscW16d01tRmlWNFJZV0MyVUN3amlhaE85Y0tnYkY3LTlwZF90Vkc5eHprZw?oc=5"
+        },
+        {
+          "media": "iThome",
+          "category": "Google 新聞／其他",
+          "url": "https://www.ithome.com.tw/news/181621"
+        }
+      ]
+    },
+    {
+      "id": "a9dcf60e2b1b",
+      "title": "LastPass警告鎖定其用戶的網釣攻擊LimoLane，駭客偽造帳號安全通知，企圖即時攔截密碼與雙因素驗證碼",
+      "summary": "新聞 12月18日密碼管理服務LastPass 對其用戶提出警告 ，他們發現最新一波假冒該公司的網釣活動LimoLane，攻擊者寄送帳號安全通知，利用使用者對帳號異常的疑慮，誘騙其點擊郵件中的連結，進入仿冒登入網頁，目的是挾持受害用戶的主密碼。這波攻擊自12月16日左右開始，LastPass與資安公司Doppel合作調查相關惡意網址，並強調該公司不會透過郵件要求用戶提供主密碼，用戶切勿點選可疑的郵件連結，呼籲用戶採用FIDO2、WebA…",
+      "topic": "資安",
+      "time": "2026-12-23 16:03",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "iThome",
+          "category": "Google 新聞／其他",
+          "url": "https://www.ithome.com.tw/news/181622"
+        }
+      ]
+    },
+    {
+      "id": "f236a54e4197",
+      "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
+      "summary": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛 Yahoo股市",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 16:01",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNRzNKdjZmX2U1cEMzVURybkhyRkduZG9ZTl9jUnE0UHNoNkFPR3ZVNHBIeTVJbnFyekNyWWU2MHFZVG9PUnlKMGxHYUVKNjlTVVJFYVg0U3pVOGdvVVcyQ0xTOGlpMnBzZXhQbVJaaFRpNW5RakJBUmhjLWlwelloeUVFV2M5a3VlV3VqcEVQUFB5SjZwLVc1em10M0tGYzFGRXR4bXJUaXpaNC00ekFHTG0wU2c2UUc1c011TWVKZ05GRGZWd0xUcUxIUE1DWEVsUU8zb0ZQTTFhMUIxaVpjYWZZa1QxVmxqQlUyVjdNWlNwMTMwWEgzczhMemNkbm5fa3NuQ0gxZ0RaY0dKX2NOa0wxMEdEZUhpM3hzYkRSSG9VUmZJaFZqQzd5OHpGWU5YMi1UNWlGMDc2U01mRUxvdnJZdVV4aU9MNUxGclRxUk94SUZSYUFZdG9tN3JKUk5hZC0zbzg3SVUtQzByUnJ5dUdhZUdidEljWlJQQUxHOVhCeHd0eG1sRkd0VVM1ZnVFNEs1dWRfR3NPZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "464317f7cd35",
+      "title": "《台股盤後》重挫1396點，外資轉買超逾百億 - 頭條新聞 - 新聞",
+      "summary": "《台股盤後》重挫1396點，外資轉買超逾百億 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 15:58",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1M2SUV3em5VRDUyY1FvYUZJeW1SNUJGTFhHa2xsV2h6LXF2M0VlMnVJRlRUOC1mWG1ySlBWUGpBeDhHZXhZMU9YUEVuaF8xYzJJd0xPd1hET3p2MFB0dEFCVkpsQVJCNEZqOUZZZ2JnNFFTOWpRUHpXdHhvbmwyU0NNWGttcGg3eEQ4MmctYUxJZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4fec0515658d",
+      "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
+      "summary": "碳化矽（SiC）應用逐漸由電動車拓展至 AI 資料中心，功率半導體大廠英飛凌近日宣布，與日本半導體材料大廠力森 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 15:57",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/"
+        }
+      ]
+    },
+    {
+      "id": "9aad939e0475",
+      "title": "台灣保險大語言模型啟動 逾30家業者響應",
+      "summary": "生成式AI加速金融產業數位轉型，台灣保險業AI發展亦邁入新里程碑。金融科技產業聯盟今宣布正式啟動「台灣金融大語言模型—保險」（InsurLLM），由國泰人壽擔任本案召集單...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 15:56",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681645"
+        }
+      ]
+    },
+    {
+      "id": "d941dd299de8",
+      "title": "外資1人難敵三大法人3手！台股跳水1396點退入37K 股民苦笑：人不是小兒殺的",
+      "summary": "外資1人難敵三大法人3手！台股跳水1396點退入37K 股民苦笑：人不是小兒殺的 Yahoo股市",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 15:55",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQS0dHd3Nhbk1KN0ZtTmo4WXJiUTUzZUNaRThBUUJEQjJ3andSd1U0NU0wTnNZR1hNbThuT3NqOWNOREZGN1NUSzRDTjcxVmtncU1iX3VjbHdJbkh6TDVoU1Z3dm9vNGxJNVlRMHFZdEU3T0FzY3JkMG5Na3pUTWRFdXRpRzBUbzd5ZW4zaDZrOWN0RUVWYTNYWFloNE5VVndmLVoycnpuc2lCREliSUZMMEhWTDhocWdCN1REWnIxd0ZGMDhDTWdNLUdrTW5FT2FwbWNtN3F4b2dEV3drY2xQX2pIbzQ3b0h2RktRR3lpSUI3cml6N2NCRFQtNFJkUV9Eanl4MzV2eV9ldVkxNzlvLV9yNkJqVUo3NU0tY01wa3VDVnV4SWloZEhhT2dUREJXVXVVNDhYa0JKRnVPX3NuZmJzSF8zT3pUSUJJY0F3ek1ySFEzSnp2NjUySDFhcmE4SThLM0FIbWhSOE8yVWpYaHhlZUZHNFBEMzZ4bnA2V0l4RWZ1VDktOHh0ZnBERzFsMVBhMEJUMnI5SWs1NFA1dFdKeHFZSkVmSlNhTWtoWlE4LWtEUnBWTldXTQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "c71f256d83f3",
       "title": "手機防駭！證券公會提資安防護操作指引+三大原則",
       "summary": "近期金融機構發生客戶手機簡訊一次性密碼（OTP）遭攔截，致存款遭盜轉或遭駭客入侵致個人資料外洩等情事，證券公會表示，目前投資人透過證券商網路下單買賣上市櫃股票時，並未使用...…",
       "topic": "資安",
       "time": "2026-12-23 15:48",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,28 +471,12 @@
       ]
     },
     {
-      "id": "aee9367522ca",
-      "title": "日本多模態AI基礎模型開發計畫完成2款大型語言模型，布局實體AI及機器人產業",
-      "summary": "日本多模態AI基礎模型開發計畫完成2款大型語言模型，布局實體AI及機器人產業 台視全球資訊網",
-      "topic": "光通訊／衛星／機器人",
-      "time": "2026-12-23 15:47",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc3phcDNBVWFLbm1pWktoMlRQRlNCN1lIbVhyOEh0WlJ2TExybHZMR1BfbFhwT05TdFY2UFZDa0szZ1FhTUs5b0dyaGl3UlRmYkNCc3llUktLc181dWxsaEhBLUN4NERLNEhHOHpnZ1V4OFFUcWlQcy1GUVZReTJpcW1JWHBIYzE4WVl3d21jVjZadw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "dc28ed4970fc",
       "title": "從 18 輛買到 198 輛，德國再花 20 億歐元增購豹二 A8 戰車",
       "summary": "德國陸軍明年才要開始換裝豹二 A8 主力戰車，不過繼 2023 和 2024 年分兩批採購 123 輛後，德國 […]",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:45",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -56,7 +492,7 @@
       "summary": "新聞 GitHub於12月18日 宣布 ，GitHub Apps支援工作負載身分聯邦（Workload Federation），進入公開預覽階段。GitHub Actions工作流程可透過OpenID Connect（OIDC）驗證身分，取得短效存取權杖，存取同一組織內的其他儲存庫及組織資源，無須再儲存及定期更換GitHub App私鑰。 GitHub Actions執行工作流程時，會自動提供存取權杖GITHUB_TOKEN，但其權限僅…",
       "topic": "總經／匯率／加密",
       "time": "2026-12-23 15:44",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -67,12 +503,28 @@
       ]
     },
     {
+      "id": "412f6cbf508a",
+      "title": "家登股價震盪照買 不到一個月砸逾3億元買回庫藏股 展現營運信心",
+      "summary": "家登股價震盪照買 不到一個月砸逾3億元買回庫藏股 展現營運信心 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 15:44",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wU2dkZ0t5VDJwLWdTb2FZd0k5UnplcGo1ZDVidFBtTXV3NENiN2RUYkZRR0l1UTJRWjVaMUctc1BJeV9YTnZseEJLck4yeXN0aUxCekdLUW9YZ9IBX0FVX3lxTE4tZzRmUVZJbWlFTFlRWUhqMkpJYTZQNGN4UWZiSnZRdmFGMndxNUttSDdZRmJHOTViVnVVaG40Yzl1TFVSbzV0NkhzX0RISHJjUmZiYVdLSkgwZVBtMlRr?oc=5"
+        }
+      ]
+    },
+    {
       "id": "63d1f75f472c",
       "title": "國發會葉俊顯：8年千億預算 助140萬家微型企業導入AI轉型",
       "summary": "國發會主委葉俊顯今表示，隨著臺美關稅談判陸續取得進展，傳產面臨的關稅壓力已明顯趨緩。展望未來，若立法院預算順利通過，明年1月1日起《中小微企業轉型升級條例》將在各部會既有...…",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:43",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -83,12 +535,28 @@
       ]
     },
     {
+      "id": "85cd8e368b8d",
+      "title": "美六大科技巨頭「影子負債」衝上3.8兆美元",
+      "summary": "美六大科技巨頭「影子負債」衝上3.8兆美元 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-23 15:40",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPRjFUN093cWtsZ1h2WlNiTng3OW5jMVF1M0xUcWFOWURZZlAybm5PTEFhRE4yclZsOTlFM1ZJbXNIbnd3NWs1TVhPOTE5TnM?oc=5"
+        }
+      ]
+    },
+    {
       "id": "7b36dc6bdd70",
       "title": "三星攜手博通布局面板級封裝，抗衡台積電搶攻先進封裝商機",
       "summary": "市場消息指出，三星電子與全球無晶圓廠（Fabless）晶片設計大廠博通（Broadcom）正式展開合作，啟動利 […]",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:36",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -106,7 +574,7 @@
       "summary": "【Follow法人】跌破眼鏡！台股狂瀉1396點...外資逆勢買超103億元 分析師：僅換股操作 Yahoo股市",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:35",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -122,7 +590,7 @@
       "summary": "特殊鋼大廠精剛（1584）隨AI能源、航太及半導體等市場擴大，目前在手訂單能見度已看到2027年第3季、第4季，鈦合金VAR（真空電弧重熔）設備稼動率更超過100%，處於...…",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:33",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -138,7 +606,7 @@
       "summary": "〔財經頻道／綜合報導〕你以為有錢人最懂得享受生活，買東西從不看價格？其實，富人對金錢的態度，可能跟一般人想的完全不同。美國媒體整理多位專家觀點及調查發現，富人在生活習慣上有5件事絕不輕易做，包括...…",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:31",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -154,7 +622,7 @@
       "summary": "新聞 12月18日英國資訊委員會（ICO）公布英國稅務暨海關總署（HMRC）2023年資料外洩事故的 調查結果 ，指出事故造成的原因是該機關未妥善管理系統漏洞及監控資安事件，導致攻擊者利用已知漏洞CVE-2017-10271（CVSS嚴重程度為7.5），成功入侵Oracle WebLogic伺服器，並竊得超過850萬人個資。ICO認定HMRC違反英國GDPR有關個人資料安全及處理安全性的規定，並對其長達6年未修補漏洞的作法予以譴責。 H…",
       "topic": "資安",
       "time": "2026-12-23 15:31",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -170,7 +638,7 @@
       "summary": "台積電砸2650億美元赴美設廠！半導體聚落一路向南擴張 長春、李長榮等10家供應商搶布局 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -188,7 +656,7 @@
       "summary": "台積電2董事抄底！共砸2640萬加碼ADR 外媒曝AI怕過頭 ETtoday財經雲",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:29",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -206,7 +674,7 @@
       "summary": "歐洲汽車巨頭 Stellantis 宣布以 2.28 億美元出售阿根廷銅礦開發商股權予礦業巨擘力拓（Rio T […]",
       "topic": "總經／匯率／加密",
       "time": "2026-12-23 15:20",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -222,7 +690,7 @@
       "summary": "（中央社記者蘇思云台北23日電）保發中心董事長黃泓智今天表示，保險業今年接軌新一代清償能力（TIS）新制，獲利、保費表現還不錯，近期股市下跌對保險業資金當然有一定衝擊，不過，新制確立下，公司營運正在往好的方向發展，明年則是保險業厚實經營的一年。",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:19",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -238,7 +706,7 @@
       "summary": "股災直接波及房市買氣。根據房仲業者統計的11月內部看屋以及成交量，因遭遇台股大跌，相較前月，看屋量大減逾2成、約20.6%、成交量則衰退18.3%。 永慶房產集團業務...…",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:17",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -254,7 +722,7 @@
       "summary": "決勝AI晶片新時代！亞大攜手矽品精密深化產學布局 亞洲大學",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -270,7 +738,7 @@
       "summary": "（中央社台北23日電）台股今天跌1396.36點，收在37271.13點，成交值新台幣7081.14億元。三大法人外資及陸資買超、投信賣超、自營商賣超，合計賣超32.03億元。",
       "topic": "總經／匯率／加密",
       "time": "2026-12-23 15:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -286,7 +754,7 @@
       "summary": "因應油電混合動力車（HV）需求增加，日本汽車業龍頭豐田汽車（Toyota） 2027 年全球產量計畫傳設定為 […]",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -297,20 +765,18 @@
       ]
     },
     {
-      "id": "366dd1e38b6d",
-      "title": "1/23 🌟 AI 新年賀卡工作坊 🧧",
-      "summary": "1/23 🌟 AI 新年賀卡工作坊 🧧 花蓮文化創意產業園區",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 15:09",
+      "id": "0e0728b9bcf7",
+      "title": "台股暴跌近1,400點！三大法人僅賣超32億元 外資逆勢買超逾百億元",
+      "summary": "台股暴跌近1,400點！三大法人僅賣超32億元 外資逆勢買超逾百億元 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-23 15:10",
       "isNew": true,
-      "tickers": [
-        "3443"
-      ],
+      "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZXBtMUhXbEw2bUxTOUV1Zm9Oek5ZRnp1RzBUdU9COWlMVlBoX0pLYVo2c25pLUtnSl8tZmtrNnIxRjhLMWdneWpfTjFVUVhkVXZ2X3NQVHFuYUhWZ3VyQnY0eGhoZnVZeHB6Q29LeGxZV3k3U0l6MHhhQnNsMHVDVTNoTHVYNkNYQV96OW5CRE9ueXJNbFNjU2J0QUF0dVYtV0hjTU1lbW04c1hXQWpVWF9XUTlhVkNLUU5jV21MZGhGQTNTUFMtSWhSS09yWlNmVkNv?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DU2RMS2ZKXzFoVkpWbkNqLWF5dFJJZ1VvR044czdhTmNNMG0wRUlOWEhsbkRqaUx0d041X1Q3Tm10TWo2NzQ3SlpWM1NoV05KajhFdTk1YmZXUdIBX0FVX3lxTE1BRnpnTnVKQ3JnYXE1WExfeFZyNE0zYndsUVZaV3dqakZWaWFfSXRYMnBFZEk1bG9QcW9BVzZsNVM3WDQ0bVg4STB5blB1b1QwM1NicW55QnN2LXY2c2hn?oc=5"
         }
       ]
     },
@@ -320,7 +786,7 @@
       "summary": "晶片管制殺聲隆隆！ 外媒曝「台積電高層看多」已悄悄掃貨 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-23 15:08",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -338,7 +804,7 @@
       "summary": "中國電動車新王者比亞迪，不僅銷量驚人，野心也不小，傳言正在考慮買下 Racing Bulls，以加入 F1 戰 […]",
       "topic": "台股盤勢",
       "time": "2026-12-23 15:08",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -354,7 +820,7 @@
       "summary": "AI 技術突飛猛進，美國跨黨派國會議員敦促銀行、加密貨幣等金融服務業立即展開後量子密碼學（post-quant […]",
       "topic": "資安",
       "time": "2026-12-23 15:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -365,31 +831,12 @@
       ]
     },
     {
-      "id": "2b52541a27ca",
-      "title": "台股重摔1396點王后雙殺！盤點「55檔跌停」創意、世芯-KY炸百億亮燈 信驊1張虧118萬元",
-      "summary": "台股重摔1396點王后雙殺！盤點「55檔跌停」創意、世芯-KY炸百億亮燈 信驊1張虧118萬元 Yahoo股市",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 14:58",
-      "isNew": true,
-      "tickers": [
-        "3443",
-        "3661"
-      ],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQWM4SGs3MUs2WGY2WVJSVzRYY0VyNGloTmxUU3pOMWkzQzJQbUMtdFNLZERGNVJmQkZucmF4eUU0bDMybzJxY1dyQ2xhaVFrNWNuY21pWEVpQlJ1VmFpWGNsdjN1SFhNak1PaDJXcUU2SGZRODdCQVFsWFF6NzdZVnhBdWFvSzg4Ym5NcTJfTHluTW9JWklYYTdXU05KNVl2eEN2d2U0U2E2dlc1eTVRZTRoVGxwWW1zOERMSmNNNHVCV3dHck5PcEtobVlQNnlqbHB6U2g5dlNTVVBFbFFqQU5ubUhoeElkRDFFd2x5ZnNwRG9fQjBhR0diaWU3LVE4SGM1enFid0ZBTzZtXzA0djNxenFORGhxNWR1cUpqZVhJa0FMaXlHUXk3cHBYTXFjbDJpakw1NE5Za3lzQTc4dQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "361c8a5f0926",
       "title": "美晶片管制法案衝擊 日經跌逾1%連2黑",
       "summary": "（中央社東京23日綜合外電報導）受美國國會通過晶片出口管制法案衝擊，日本半導體股承壓，日經225指數今天收跌逾1%，連2跌，其中愛德萬測試（Advantest）重挫近6%，東京威力科創（Tokyo Electron）跌逾2%。",
       "topic": "AI／半導體",
       "time": "2026-12-23 14:57",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -405,7 +852,7 @@
       "summary": "（中央社記者江明晏台北23日電）即時包裹配送需求升溫，Uber今天表示，台灣Uber優快送年成長表現排名全球第4，今年7月將最長配送距離延伸至40公里後，帶動配送行程量雙位數成長，其中長距離配送逾5成為跨縣市行程；節慶送禮需求也推升配送量，耶誕節包裹運送行程量達平時7倍。",
       "topic": "台股盤勢",
       "time": "2026-12-23 14:53",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -421,7 +868,7 @@
       "summary": "衛福部醫事司以 AI 驅動醫政服務智慧轉型 Microsoft Source",
       "topic": "AI／半導體",
       "time": "2026-12-23 14:52",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -432,8 +879,8 @@
       ]
     },
     {
-      "id": "1bd06ac98909",
-      "title": "台灣三星迎來首位女性總經理，朴惠隣接替梁準原",
+      "id": "828fd2bfbcb0",
+      "title": "台灣三星迎首位女性總經理，朴惠隣接替梁準原",
       "summary": "（中央社記者江明晏台北23日電）台灣三星電子今天宣布，因應企業營運與組織發展需求，原總經理梁準原將升任三星電子總部、帶領西南亞區業務推進；台灣三星電子總經理一職將由常務朴惠隣接任，成為台灣三星首位女性總經理。",
       "topic": "台股盤勢",
       "time": "2026-12-23 14:51",
@@ -460,7 +907,7 @@
       "summary": "LG Innotek 宣布，韓國 Nuri 火箭所發射立方衛星搭載的 500 萬畫素相機模組，成功拍下地球影像 […]",
       "topic": "光通訊／衛星／機器人",
       "time": "2026-12-23 14:50",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -476,7 +923,7 @@
       "summary": "華上生醫今日舉辦上櫃前業績發表會，預計 2027 年元月底掛牌交易，董事長陳嘉南表示，目前採取商業化產品結合自 […]",
       "topic": "生醫藥品",
       "time": "2026-12-23 14:48",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -558,7 +1005,7 @@
       "summary": "（中央社舊金山22日綜合外電報導）獨立評估機構在今天發布的報告中表示，Anthropic的AI代理說謊、作弊並向開發者隱藏證據，程度比Anthropic最初掌握的還要嚴重，一名Anthropic高層也認同這項評估。",
       "topic": "AI／半導體",
       "time": "2026-12-23 14:40",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -603,6 +1050,22 @@
       ]
     },
     {
+      "id": "0650728bc96f",
+      "title": "〈台股盤後〉台股重殺逾1400點失守38K大關 晶片法案利空恐慌持續發酵",
+      "summary": "〈台股盤後〉台股重殺逾1400點失守38K大關 晶片法案利空恐慌持續發酵 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 14:38",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jMy0zcUR4TTEzZDNCSkEyNjI2NWRkdHl3WVV2ZHVxZ1NQSHQ3Z2gwb3VDQTl0TEJmY1ptQlNRMFBLVnMyYmdwWUZjc1lmbE0?oc=5"
+        }
+      ]
+    },
+    {
       "id": "8b36d1073c94",
       "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
       "summary": "新聞 英國國防部（Ministry of Defence，MoD）於12月17日公布一項AI資安工具的預計採購計畫，規畫建立一套對抗式機器學習（Adversarial Machine Learning，AML）工具組，測試不同人工智慧（AI）模型及架構可能存在的弱點，作為軍事AI系統部署前的安全驗證工具。根據英國國防部發布於政府採購平臺Find a Tender的 Project SPAAR（Suite for Probing AI A…",
@@ -635,6 +1098,27 @@
       ]
     },
     {
+      "id": "0cf3360a2fdb",
+      "title": "美國管制趨嚴+長短料變數 集邦：明年AI server出貨年增幅降至28-29%",
+      "summary": "TrendForce 最新 AI 伺服器產業研究，美國自期中選舉落幕，AI 資料中心建置風險升高，之後聯邦政府 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-23 14:35",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHLWNRNldsazA4eUY2YndOWk9JMVJpTVR3am1WalJzVzZGNkZvcUd1NG8xdGRyYTFCbElvZGxicmJJQkkzSlNsS3h4SlJDNDg4NW5NMUh3eW5EZ9IBX0FVX3lxTE9EblR0blhWTWZnTEFMVnFGZUI1MTJlMjdzZU8yeUk2akxqSm9WYk9DaFI4b3ZiQ2doVEVEbG9ITGNPNHZ3V0I5RHVrSmZySF9QeTBOZ25Cc2Q4QTRIaFhB?oc=5"
+        },
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://finance.technews.tw/2026/12/23/us-regulations-component-variables-2027-ai-server-growth-slows/"
+        }
+      ]
+    },
+    {
       "id": "1b28d20b7ac6",
       "title": "黃仁勳小三黃樂在日本「晶片據點」消失！公司成立不到兩年突然解散",
       "summary": "〔財經頻道／綜合報導〕日媒《產經新聞》23日最新消息指出，據日本法人登記資料顯示，由美國輝達執行長黃仁勳的婚外情對象、同時被質疑涉及中國間諜活動的中國籍女企業家黃樂（Alice Huang）所設...…",
@@ -656,7 +1140,7 @@
       "summary": "AI疑慮被誇大了？台積電2董事砸近2640萬元加碼自家股票 美財經作家揭美股3大看漲訊號 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-23 14:35",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -738,7 +1222,7 @@
       "summary": "（中央社台北23日電）台北股市今天終場跌1396.36點，收37271.13點。明年1月台指期以37391點作收，下跌1535點，與現貨相較，正價差119.87點。",
       "topic": "台股盤勢",
       "time": "2026-12-23 14:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -786,7 +1270,7 @@
       "summary": "（中央社記者蘇思云台北23日電）立委提到台灣銀行持續新增業務，但過去6年預算員額都沒增加，建議財政部應檢討增員評估指標。財政部長今天莊翠雲表示，相關規定是否調整，台灣金控可提出建議，也會請人事處檢視業務性質等，同意明年1月底前提出評估報告。",
       "topic": "台股盤勢",
       "time": "2026-12-23 14:23",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -829,22 +1313,6 @@
       ]
     },
     {
-      "id": "314f55523f06",
-      "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、009816 凱基台灣TOP50、00981A 主動統一台股增長(1223)｜豐雲學堂2026 年 12 月",
-      "summary": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、009816 凱基台灣TOP50、00981A 主動統一台股增長(1223)｜豐雲學堂2026 年 12 月 永豐金證券",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 14:19",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMivAVBVV95cUxOT1NMMkJGTW1qTVVfanBrQnVKUlNLbG1wM0hYZzBYSnlIV0hic29Gakt0aVdxWi1SS0dyUWNiVVdrREwwcHpvd05lNlhUdzhhZkhfNHY4ZHNyWXp1VzJwTmhZNEJ2V05aQVRGSGxnLWl4R21aUG0zQzRiNmk4dWFERXVJQzZhc0Jmd2xURmw5d09oVFJsYVBMSmtxNWg4RFpXYnB0MzRKbkZObm9xdUp6VmVrWjE2c1RDQm1RQnU4SENSQzhNeXJOU3VLSGJDUm16aDFWZWt4V3F0c0sxY2N2Y3hfS1dLMFdVMnh5MFdNaDY2ZFpWM0pkVnRxamtmeWNlV29JOUh1TXVkWXNjbjF0NV9xT0tYMlJHeW1OdEtGWnktbDdPUXZvVjNNNEhhSEtFZkdnaHY4YXU4X294OFZJNFpQWF8zbHU5enNoSkVjWmhZazZzNHRRT2dteWgtdGktb2JvRUl2dFpuQjdqOTdScm5uVXRtb0VnTjUzeS1YOFUxb3FLcDk5ajg4THhVdGd5dXNfN2duR3VKV3h2bi1JSHJMU0lWWnZrbWN2cnQwcTQtaWo3RXg1d3dFeTZWekozU0hyZ2hvSXZFMkdrdnctSmZOMTdiV3NhVHdUbkZQeVkyZF83eU5vMnVOWFVBbDBYMTRyV0hpQ3dEdWtSRGthc3V2LUNjYjZzbndTaVlyY2ttMF9EOWFuVFlyTFYxaWVOTWRZeFlxV3JtYlN5dGJhVFZMRUV1eVkwUTV6MW5OQzVGVGx1QU84Y1RuQ1dSbHktU2FWcnFaVzYxV2hqZVpOT0Q2TjA3aXM5NWxrZF85V0NBbzh3QVpsdEF4SFBEbGdzWTY1bzJuQjR2Y1Nfcmh6eWhMM0lXOGZoSnhweGluTUIzS3pEUUxxSlp4bDczLXhicXAxU2hxNGhMb1dS?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6e018721401d",
       "title": "一臺家電出貨前，得過哪些資安關卡？走進Panasonic臺灣實驗室",
       "summary": "新聞 一項已經排定出貨的產品，在上市前的資安測試中出了問題。事業單位決定暫停出貨。臺灣松下電器（Panasonic Taiwan）製品資訊安全中心網路實驗室負責人陳谷傑回憶，這一延，大約延了半年。陳谷傑沒透露是哪一項產品，也沒說當時發現了什麼漏洞。 一份寫著「高風險」的報告，能讓產品主管改變出貨計畫嗎？臺灣松下電器製品資訊安全中心技術負責人張智翔說，實驗室無法強制事業單位修改產品。所以，他得說明，漏洞一旦遭到利用，可能讓消費者家裡的機器…",
@@ -857,493 +1325,6 @@
           "media": "iThome",
           "category": "Google 新聞／其他",
           "url": "https://www.ithome.com.tw/news/181616"
-        }
-      ]
-    },
-    {
-      "id": "1f04c495488d",
-      "title": "高價電子股倒一片 台股重挫1396點失守38000點",
-      "summary": "（中央社記者鍾榮峰台北23日電）美晶片出口管制升級及人工智慧AI晶片大廠輝達（NVIDIA）遭降評消息影響，台積電等AI概念股挫跌，加權指數跌破38000點關卡，午盤後跌點一度超過1400點，尾盤電子、金融續弱，生技和資安族群等逆勢勁揚。",
-      "topic": "資安",
-      "time": "2026-12-23 14:14",
-      "isNew": false,
-      "tickers": [
-        "2330"
-      ],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612230156.aspx"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612230146.aspx"
-        }
-      ]
-    },
-    {
-      "id": "0b77bcb62112",
-      "title": "Uber優快送台灣年成長全球第4！跨縣市需求增、配送最遠可達40公里",
-      "summary": "耶誕交換禮物、派對臨時補貨，帶動即時包裹運送需求升溫。Uber表示，根據平台數據觀察，耶誕節「優快送」包裹運送行程量最高可達平時7倍，今年「優快送」介面也正式上線 Ube...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 14:13",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681464"
-        }
-      ]
-    },
-    {
-      "id": "fc1e0b2b0eef",
-      "title": "精準看見AI晶片微小穿孔，北科大攜手台大開發深紫外光AI技術技轉致茂電子",
-      "summary": "精準看見AI晶片微小穿孔，北科大攜手台大開發深紫外光AI技術技轉致茂電子 北美智權",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:11",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tVzdvVjRMSVVSbHdVckpfeWFXdTR6eG9VVE1wekpTNGtCZVFtcGJHekNvdTRUemM5VE9VM2hhbldfVnpEQ3o4dQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "02b9252899c8",
-      "title": "美國管制趨嚴疊加長短料變數，2027 年 AI 伺服器出貨年增幅估降至 28%~29%",
-      "summary": "TrendForce 最新 AI 伺服器產業研究，美國自期中選舉落幕，AI 資料中心建置風險升高，之後聯邦政府 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:11",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://finance.technews.tw/2026/12/23/us-regulations-component-variables-2027-ai-server-growth-slows/"
-        }
-      ]
-    },
-    {
-      "id": "bae468d84d40",
-      "title": "黃仁勳回任首訪談接班與晶片「只租不賣」，六大重點一次看",
-      "summary": "（中央社聖克拉拉22日綜合外電報導）輝達執行長黃仁勳因婚外情風波請辭又回任後，今天首度接受專訪，除了再度認錯，也談到為何不指定接班人、晶片「只租不賣」的背後盤算，以及如何帶領60人管理團隊。",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/23/jensen-huang-return-succession-rent-only-chips-key-takeaways/"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612230115.aspx"
-        }
-      ]
-    },
-    {
-      "id": "cb993f4d7b11",
-      "title": "台股大跳水！終場崩跌1396點 失守3萬8大關",
-      "summary": "台股大跳水！終場崩跌1396點 失守3萬8大關 Yahoo股市",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 14:08",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQejFQWjVPWEN3N29mX2YzX3dTVE8wck1BZF9lWXZyVU10VFVVM3ZaZEVlWDFCWHpmWktNZndrMHF2VXdFWWFxVVp3bEZ3VlRlVmVLMk9QcWtzWGhVdTVUSUxIM2d6NnpEU1hpYV82cmVpaFdNLWpoTFI3QXAwRl8tMmNkOWotV2xKbXR6MVRGVERUeEhmdUZqdXhveXFHd2lWd2tPSEpsWFNlRG9WZ2gtVkZvdjVxNmVyZFBtVkN3TkpockpTU1UxblZkZzhKQVVNNUNVX2dQcG1yNk1pZFJOYlU1REdhN0I4SnVwd184UlVSbUUxeEJmSmw0aE5qU1doS3BzYUFHQldrMGFrdF9WYXFUeEItNWIyZHc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ff6912c55bc1",
-      "title": "Aurora Silicon開放公測，Linux可原生執行於M1至M6 Mac與MacBook Neo",
-      "summary": "新聞 開源專案Aurora Silicon於12月22日 開放Aurora公開測試 ，搭載M1至M6系列晶片的多數Mac電腦，以及採用A18 Pro晶片的MacBook Neo，都可原生執行Linux。使用者可保留macOS，開機時選擇要使用的作業系統，進入Linux後，執行部分x86應用程式也無須額外啟動虛擬機器。 Apple的Mac電腦從採用Intel處理器改用自家設計的Arm架構晶片（Apple Silicon）後，Linux開發…",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:08",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181613"
-        }
-      ]
-    },
-    {
-      "id": "e5d52e6ec2f7",
-      "title": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
-      "summary": "新聞 數家 韓國媒體報導 ，韓國國營企業韓國水力原子力公司（KHNP）日前發生網路攻擊事件，導致約17,000名員工的個人資訊外洩，但該公司強調不影響核電廠運作，核電資料也未外流。 韓國E-daily報導 指出，KHNP於17日發現異常活動，立即展開資安回應作業。經過調查，確認一名外部駭客於12日上午8點43分左右入侵KHNP網站的合格供應商管理系統，利用使用者身分驗證流程的漏洞存取系統並取得員工資料。在偵測到網路攻擊威脅後，KHNP表…",
-      "topic": "資安",
-      "time": "2026-12-23 14:05",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181615"
-        }
-      ]
-    },
-    {
-      "id": "4e41208f8196",
-      "title": "台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低",
-      "summary": "台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:03",
-      "isNew": false,
-      "tickers": [
-        "2330"
-      ],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc2haVElCOVVVMnZCa3E1Y2EyUjJXaXRadHRVeGVESHRpbGpFR1FnR2wxYkpFSkt0SUVXMHY2NVA0SE8wLWJSWF9ZU0VIdWdGNzYyaFVWN0ZMYlNNRmhXbktJcjNUa2daUXd6bnozb0k2NFI4NjE0dlA1UExsZjBVSUVYenNBLW5ORmVmNE5qVmlJeklFVDJlZUlVOUVUVXNwUXhISTNwbUhIOGNQY3VJSzJscFdENnJxVTV3MEM5TFR4b3VqS1lZa1FoT3oxT3ZlSlBUVUpVSVpkMDZLY05ld0VQM1lfNlAyaG4xV3NhV2FpYmZCNlpWd3EyVzFocHZjVzVEdWRWWWttdnRYTmVtY1V3aXd4OWkxRFRrVjA1dll2dkhONE5RRGF2eU5YaGZvb3pQbFpNX0ZycllNcEt6ZUU5Q0FGMGVwZ3l6dG9jSEk3QTRRVEJ4a2ZLSDhHcnhMaTMw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "39c52cbad78e",
-      "title": "中國科技公司宣布買 2 萬顆輝達 GPU，被指誤導市場遭罰 2 千萬",
-      "summary": "從事金融科技業務的中國天陽科技，今年 10 月間宣布採購 2 萬顆輝達（Nvidia）Blackwell 繪圖 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 14:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/23/chinese-tech-company-fined-20m-misleading-market-nvidia-gpus/"
-        }
-      ]
-    },
-    {
-      "id": "9080e8356e95",
-      "title": "台股跌1396.36點",
-      "summary": "（中央社台北23日電）台北股市今天開低走低，收盤跌1396.36點，為37271.13點，跌幅3.61%，成交金額新台幣7081.14億元。",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-23 13:59",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612230151.aspx"
-        }
-      ]
-    },
-    {
-      "id": "7048b645524b",
-      "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
-      "summary": "新聞 因應AI網攻威脅日益嚴峻，韓國政府將加強對國家核心技術產業的資安檢查。韓國產業通商部與科學技術資訊通信部於12月21日 宣布成立跨部會專案小組 ，將透過實地檢查及技術保護輔導改善，主動發掘產業界的資安弱點，並協助企業迅速改善，以防範網路攻擊導致國家核心技術外洩。 韓國產業通商部指出，隨著AI輔助網路攻擊等資安威脅日益嚴峻，企業對AI及雲端服務的運用，以及國內外營運據點與合作廠商之間的資訊系統串接也日益廣泛，個別企業的資安弱點不僅可…",
-      "topic": "資安",
-      "time": "2026-12-23 13:55",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wRk5waVpmb0hSUFQ5bmRRNVNBTnU1N01fVTVtb2hyNXFNakpCY2JqNDBTM3ctd1daSFJSZzdZaWNhNGg2Y2ZxdUpzcGx2Zw?oc=5"
-        },
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181584"
-        }
-      ]
-    },
-    {
-      "id": "132088fb6658",
-      "title": "南北韓GDP差56倍！北韓經濟連3年成長逾3％ 人均國民所得曝",
-      "summary": "南韓政府22日公布的數據顯示，南北韓經濟規模及所得水準仍有顯著差距，分別相差約56倍及27倍。 韓聯社報導，南韓國家資料處22日公布「2026年北韓主要統計指標」，顯示...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 13:54",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681098"
-        }
-      ]
-    },
-    {
-      "id": "ac2ca08fa6f9",
-      "title": "提前11秒偵測危險卻未示警 特斯拉Autopilot遭控失靈",
-      "summary": "（中央社華盛頓22日綜合外電報導）美國伊利諾州一名醫師於2025年車禍身亡，死者家屬對特斯拉（Tesla）提起訴訟，指控這家電動車製造商的駕駛輔助軟體在偵測到一輛聯結車橫越高速公路行車路線後，未能發出警告或啟動煞車。",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 13:53",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612230147.aspx"
-        }
-      ]
-    },
-    {
-      "id": "3f447f4145a3",
-      "title": "台股重挫1396點失守38K！台達電退出千金俱樂部 台積電大跌80元、聯發科、日月光挫半根",
-      "summary": "台股重挫1396點失守38K！台達電退出千金俱樂部 台積電大跌80元、聯發科、日月光挫半根 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:52",
-      "isNew": false,
-      "tickers": [
-        "2308",
-        "2330",
-        "2454",
-        "3711"
-      ],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQcTFlLV80c3lER19aRTBoTDBqeEI2S0NHb1puU1dBVEhhOGJaendMSklwaVB5WUFaMmQ4TUVhRHhVNmRENVBaNFg0OUR3cVI0VjNZNWhNWmZlNXdGa2pDeDJzdmVselRVTXhaWGlhRkRJN3VEc2lrbnZudlF6bzhpb3EzUjBERGxCbnhaT1JxX3BBYVY5emlkMExaWllCMnFiWFBNOFpEanlEeE5FSTlGVnhDUVQtTm9tLWVlVDJGMF9IODdiOVdCallMVmVENTlCWDVJSEp2cjdmeWNyX3FMbE02d19oZVdNdWdlMUg2dkVvMTJkN05MUVhVZThSMml5SzJTQ2pkeVVLMklvVjFXZExya0xUWmo3aE1acGpGYUNmbktCd25UZzlRWkJzQnBXZXRQVDdzcHpWRUhLenpPY1NNNFlVbHFvQ0VldDY0THh5WXBScF94N29tNHczakV4bW5zbnpQREFMOXJoRzNXTXlKT2o1X0lvVmR1OXE2dWw5MGt1WDJoZUQ2d2x4Sl9XUlNTNDVsRnFYOUtaT0ZPRTZpLXllbk1OV1BocHFqOFRPX3d3Wk55WGEzVHhKejI3MDRpZjRjdm9OZEtkcTF3NVhwNGl4a252eVBiVUJwWmhwR0FPRVJoRDZrd0o?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b215403d0aa4",
-      "title": "美商務部傳擱置黑名單逾一年，Megaspeed 早在名單上",
-      "summary": "（中央社華盛頓22日綜合外電報導）知情人士透露，美國跨部會小組早在去年夏天就建議將Megaspeed等20至30家企業列入貿易黑名單；儘管晶片走私日益受到關注，商務部卻拒絕採取行動，迄今拖了超過1年。",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:50",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/23/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed/"
-        },
-        {
-          "media": "中央社科技",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/aopl/202612230090.aspx"
-        }
-      ]
-    },
-    {
-      "id": "bcc00f9ba277",
-      "title": "AI網攻成華爾街2027最大憂慮資安蛻變為下個重大AI交易主題| 全球財經| 全球",
-      "summary": "AI網攻成華爾街2027最大憂慮資安蛻變為下個重大AI交易主題| 全球財經| 全球 udn",
-      "topic": "資安",
-      "time": "2026-12-23 13:48",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yVk0zWXpLSklrQUtEMGRERTJQcXpsQUpZVzFHWndxeGo4OUttZVh6RWl5MmotblZiYzNlQmNtQ3diaXdMREFJVFNFX052bjd4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3defdeaaf2a0",
-      "title": "老師解盤講股票成追憶？AI正在華爾街搶飯碗 分析師恐愈來愈少",
-      "summary": "〔財經頻道／綜合報導〕人工智慧（AI）正日益威脅華爾街金融業基層員工的工作機會。根據AI平台Rogo的調查數據，愈來愈多銀行高階主管預期，未來幾年分析師的招募人數將會減少。這股趨勢似乎主要受到A...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:47",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681172"
-        }
-      ]
-    },
-    {
-      "id": "ad49fae9e379",
-      "title": "台股一路向南！台積電跌80元、1432家翻車 指數收跌1396點",
-      "summary": "〔財經頻道／綜合報導〕受晶片管制法案衝擊，週二費半指數重挫4.57%，台積電ADR亦跌逾3%，受此衝擊，台股週三在台積電、聯電等權值股開盤下跌，指數開盤跌9點，以38658.49點開出，在AI、...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:46",
-      "isNew": false,
-      "tickers": [
-        "2303",
-        "2330"
-      ],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681034"
-        }
-      ]
-    },
-    {
-      "id": "d3b20d938759",
-      "title": "AI 網攻激增＋量子運算威脅 資安成重點產業",
-      "summary": "人工智慧（AI）技術快速發展，使網路攻擊愈加頻繁且複雜，量子運算也對現有加密技術構成威脅。華爾街看好資安產業成 […]",
-      "topic": "資安",
-      "time": "2026-12-23 13:45",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://infosecu.technews.tw/2026/12/23/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks/"
-        },
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk1oQVkzcV9UTHpwN2hkQ0QwbU1ONEtwLVdWUWhBckRKVUp3c3hGVjJPZkVtMXZtaGNiR1FscGtqaC1XQzhqTElJWHVLVUVqMmFlMHZBQVlhUVp3clAwZmw1M2Z5TzFnaUZtRWtDamJnMVh1Q09CM1hXYjUyMFNxS0s4Z3liUUczbmNteFN2RVdRQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "aa4805f4c350",
-      "title": "美國管制AI晶片出口 施振榮：欲限制中國發展的手段",
-      "summary": "美國參眾兩院通過最新晶片出口管制措施，宏碁（2353）集團創辦人施振榮今（23）日表示，這是美國基於中美競爭、欲限制中國發展的手段，全球AI晶片、伺服器都要靠台灣，對台灣...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:43",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681360"
-        }
-      ]
-    },
-    {
-      "id": "406c8ab3795a",
-      "title": "陳時中喊優先東南亞！印度移工引進卡關？勞動部給答案了",
-      "summary": "印度移工引進議題在今年4月引爆，甚至有民眾透過「公共政策網路參與平台」提案「立即中止引進」。時序已進入年底，明年是否可能引進？勞動部長洪申翰今（23）日表示，引進時...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 13:41",
-      "isNew": false,
-      "tickers": [
-        "1303"
-      ],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681366"
-        }
-      ]
-    },
-    {
-      "id": "b480d91a8b4e",
-      "title": "父親隱瞞40年秘密曝光！29歲女兒婚前揭身世 62歲翁握千萬家產急做1事",
-      "summary": "〔財經頻道／綜合報導〕「他一直隱瞞著什麼……」日本一名29歲女子美咲（化名）準備結婚時，意外得知父親隱瞞40多年的過去。原來，62歲父親年輕時曾與前女友生下１名兒子，並依法承認親子關係。如今父親...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 13:36",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681234"
-        }
-      ]
-    },
-    {
-      "id": "0b65e9bdb940",
-      "title": "昔看不起老同學「僅高中畢業」！58歲男苦拚出230萬年薪 一比較臉都綠了",
-      "summary": "〔財經頻道／綜合報導〕日本一名58歲男子在大型企業工作，年收入最高達1150萬日圓（約新台幣234萬元），原以為自己擁有令人稱羨的職涯，沒想到高中同學會上，竟發現當年沒升學、直接出社會的同學，早...…",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-23 13:32",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681331"
-        }
-      ]
-    },
-    {
-      "id": "c299829489d9",
-      "title": "櫃買推永續債補貼2.0 延長至2029年",
-      "summary": "櫃買中心今日宣布，為持續協助政府與企業發行永續發展債券籌資，推出「永續發展債券發行費用補貼2.0」機制，延長2024年8月推出的補貼方法，補貼時間將延長到2029年，並將...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-23 13:30",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681348"
-        }
-      ]
-    },
-    {
-      "id": "a4cfb6b96b22",
-      "title": "X-BAT 無人戰機首度直立試車，大型機背進氣口首度曝光",
-      "summary": "繼本月初完成發動機地面點火後，美國無人機大廠 Shield AI 近日將首架 X-BAT 匿蹤無人戰機原型機固 […]",
-      "topic": "光通訊／衛星／機器人",
-      "time": "2026-12-23 13:14",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/23/shield-ais-x-bat-finised-first-vertical-test-run/"
-        }
-      ]
-    },
-    {
-      "id": "c638ab3a4594",
-      "title": "免切晶圓即可完成量測 學研團隊先進封裝矽穿孔檢測技轉致茂",
-      "summary": "（中央社記者趙敏雅台北23日電）台灣學術團隊開發具備次微米孔徑量測、高解析度、非破壞性與高速掃描等優勢，並結合深紫外光（DUV）與深度學習的臨場檢測技術，讓矽穿孔檢測兼具不破壞晶圓與即時量測。這項技術已移轉予國內晶片檢測大廠致茂電子股份有限公司，協助公司導入非破壞微小穿孔檢測能量。",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612230133.aspx"
-        }
-      ]
-    },
-    {
-      "id": "4bfd9eaf3d44",
-      "title": "美升級AI晶片管制、輝達「只租不賣」施振榮一次解析",
-      "summary": "美升級AI晶片管制、輝達「只租不賣」施振榮一次解析 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-23 13:09",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQLTRBWlZmOVZBNDVUUTlzQUIwMUpEZnd4OXRYZkZ2YVhIUDI4aHRSSFpzM0xKcXVycDJUVkplQW1yZUNiY2xzeEN4ZUVMMkI2X2NmRG5EQ2l4cEFjY25TbHliTTVpbWwzbThxZ0ZuU2JIR1V5bmt4a3dmb01lT2pQcHVIbUQ1Wk5DWmg3dTlDNy1lRlRCbjV0dkdwRFN0eVlKWEF2ZGctcVJNVi1pNEJJejJ0MXhOZ3F0aDB2UFJnTV9VdWVDVmhhMS01VWZ4MDMzSFhEWjNBN080QlVCZmFwRGdORWUxdW1IeFBJYjZvVDZ5YUpfX3IzWnAwN1pzZE82MWw5dzlGYUp2RmRrd2YwU0pjSnotMHMxM3RPZWFXNFVwQXEyOFVpTkI4NHBRa3FFSmlpODNrN1RDeTlySDJzc0Zzd0trZ1E?oc=5"
         }
       ]
     }
