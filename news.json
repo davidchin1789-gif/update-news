@@ -1,14 +1,30 @@
 {
-  "updatedAt": "2026/12/26 03:59:58",
+  "updatedAt": "2026/12/26 04:36:52",
   "count": 80,
   "news": [
+    {
+      "id": "a1d07b7dde50",
+      "title": "AI 憑證外洩暴增逾八成 資安報告推八階段審查指南 - 商傳媒",
+      "summary": "AI 憑證外洩暴增逾八成 資安報告推八階段審查指南 商傳媒 - SUN MEDIA",
+      "topic": "資安",
+      "time": "2026-12-26 03:40",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOWGhhT3I2eFF4ekJfTVhhTThZcDBhMFJQaFlCVEMxd00zME5fa2hRQXhnN1ZKM0NpM0NhMmxUR0c3YnlqeWFJcUpDZTRfbG51TVB0dVBLd05Hc1pyTjNqTnFnY1B2MTJJNFJHT2VPQnZ2T0dueFpmQzRrNzVGWnBqc0xLejZuRjlsRjRXbmlKVndtdTlrdUY3SDJSbmZaV2JvMGdETFpWblhOQmNRdTVQVGhOYnlCUXNMaFRLb3JhNGlIUG9TZkZISFRNT1N2WmZZd3BqUVZUbGNoLTgtNzNTZTZSWnZtalFHTDF1Y01lX0FENGFfOS1sTllheXE5c0F2NHI4NGVJaHFQenJxb0FQd0xwWkd1NmdFQjNyNlBmbWxGaEpqNERYcWNqTFpjMzM2dWFLRDRQMTFjc0t2TDBIbUREeGhLRDFTZ2l5S216YlFielNyc3NPaEV0a21rMkRuYlV5R1U5Wkktdw?oc=5"
+        }
+      ]
+    },
     {
       "id": "416fcf85de58",
       "title": "AI發展掀憂英王耶誕談話：勿讓新科技掩蓋人性| 國際焦點| 全球",
       "summary": "AI發展掀憂英王耶誕談話：勿讓新科技掩蓋人性| 國際焦點| 全球 UDN",
       "topic": "AI／半導體",
       "time": "2026-12-26 03:26",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,12 +35,30 @@
       ]
     },
     {
+      "id": "2151dd81678e",
+      "title": "迎接2027！外媒點名10大首選股 台積電上榜",
+      "summary": "迎接2027！外媒點名10大首選股 台積電上榜 Yahoo新聞",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 03:15",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWlk0cFY4WUJka3BjYU1tTWs5eWRRZGpfeTBET1dyZlBDM0xPc0JHY0UxUFhaaGtBcUhZNG03X0F3TXhCb25KTlVVaXlpRlJ1QXAyV2tndElIZVNlOGRreVJGazNIbExQRlN2R3hxNnBHeGFSSkUyUnZsUUZUMHRkRExSOTBIa2g1UXJOSndBakdnUXNOZFQ5aHFxQ0NvUkxyLV9hSm01M3JkNEROd25qV21FNDlDN0JtZHpRQ0cxNGpRald2QVBCRGd1ZDdTMDAtR2FKX2ZOMEttdGMxUlRESm9fLWdSbmYtY08yNnlST0x5MW4wWU9VaVNSVGo4MGJfX3pLSkNFbTdldlUwcXFtUEd3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b78b3dcb527e",
       "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
       "summary": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球 UDN",
       "topic": "AI／半導體",
       "time": "2026-12-26 03:09",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -83,22 +117,6 @@
       ]
     },
     {
-      "id": "a6e81e25f4fc",
-      "title": "經長：今年GDP看增13.54% AI革命不可逆轉",
-      "summary": "經長：今年GDP看增13.54% AI革命不可逆轉 UDN",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 02:51",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iYVVkVjNncW0zS21RdFFhZE54dlhsV1JuelN2MTYzMWJhWEFoeHBnLTJIRm8yMEFQMzZaNF9vRFVJb2RkWGVRWU5ITE1IemVV0gFWQVVfeXFMT0pleDZIUnVCUnJXZDJZaUo2TTZnTnR6cUVGZmxzRnlXQW9pcFlaWVZyaW9aZzk2ZUtVaGN3czd4eUVJRk01azFla3NmRWpSTGJDUG83alE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "cc05a2c14ad2",
       "title": "AI未帶來新型態駭客 日媒警告舊VPN與未修補漏洞反成致命缺口",
       "summary": "AI未帶來新型態駭客 日媒警告舊VPN與未修補漏洞反成致命缺口 Yahoo股市",
@@ -131,18 +149,34 @@
       ]
     },
     {
-      "id": "f5178af97e97",
-      "title": "台股年漲三成！拚擴大戰果六利多助威| 股市要聞| 股市",
-      "summary": "台股年漲三成！拚擴大戰果六利多助威| 股市要聞| 股市 UDN",
+      "id": "1c0ae8532679",
+      "title": "台股年漲三成 拚擴大戰果 六利多助威",
+      "summary": "台股年漲三成 拚擴大戰果 六利多助威 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-26 02:37",
-      "isNew": false,
+      "isNew": true,
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aZTh6b05VQVVYSGNISGkteFM1OXJuN0p4U1d5TldXUWVWZ29BWFk0WGwtYnVpMHlIaFFRbmlqdm14RDVLTHkyWU1xZW95QkNv?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VYjJlUWxpSnE1UkhyVmhKS21VbkJZbGFKV2VRbjZQUGdtclM3VERsRlRjb1hwTHE5YmJMOEh1MnpRNkZIbzVJLUl1U092ai1KYlJxS1B5WGxrZ9IBX0FVX3lxTFBpeEt5TXBLZlJnbElqVFhQZXZKZzZ0LWp6d254ZjMtcGpCam1waU1TRUxaS200eFR0YTZCZHllbW1aWGJ5NVRRU2xpVXRuTUR3bkRDN1BEWk1WYjJUZTVZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "061473645d65",
+      "title": "大盤築底 觀察三訊號",
+      "summary": "大盤築底 觀察三訊號 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-26 02:17",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jOUZuNFAwTnczOE1XT05DMG5faWo0U2J5RnVGSDZtM2dUQjRReWliMk5SZWpjN0ZsOENMT05jZFlPRWs1Vkp2UzZuOWxoTFRyX3pvbDBub2d0QdIBX0FVX3lxTE55eHJjdVdWRmp3NEM2MjU0dWdaOEhSRjFYYUNIdHZXcjVTd2hYdUdSQTFBUUNiVTFLcEU1QzhldG5qMVhDQVJ3NXc0NzQwcmZHNUgzeXNzN2hWRFA5RU9r?oc=5"
         }
       ]
     },
@@ -156,8 +190,8 @@
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
+          "media": "經濟日報",
+          "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5cGFYOHpzQnlvSTFxNWo5WUx3RUF4M0NkODM1Zk9xWThPZjRsX2tLRk05cTBVSzJfd1hEd2lHeS1lN1JURElaVzd0OThUWEJ1T0ltRERnaVJWd9IBX0FVX3lxTE9oQ0J4T0ZDVjU1dy1BU2Z3T2J0V0xmUnNqMXozRk4teEU1Mktka29UQlppN0NSMWwxVWtNUWF5WTE2WC11a3Nsc3d5R0ZZOV9Vc2FoY0QyR2h2YkluaktN?oc=5"
         }
       ]
@@ -200,7 +234,7 @@
       "summary": "高盛發布年度關鍵報告 點名油價與AI成牽動全球經濟核心 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-26 01:12",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -449,8 +483,8 @@
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
+          "media": "經濟日報",
+          "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqaU9HSDREci1tTzVjcHB3UFZadWhfdENVcHNJRmhrOUJ2aUVROFl6LXlhREJHQ2x2N3hSSGtwMDF5VVFVdUpOUElHMk5NZU5RZnZYN2k2TFdnUdIBX0FVX3lxTE5MZHZWdjRhbmh2VWpHNXVtenlIZnB2YU9SMGRlZEhHT2MwaG5sQ2NWYW13Wjlja0NyQ3dxY284bi1sdkhZay1mMkVjQl9fLThiT3E2NERjTjl6TXhDYmVR?oc=5"
         }
       ]
@@ -461,7 +495,7 @@
       "summary": "導線架廠海內外擴產 加快腳步 | 市場焦點 | 證券 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-25 23:14",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -545,8 +579,8 @@
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
+          "media": "經濟日報",
+          "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XWmY5NEwxNTdJN0I2ak9nSUtSUF9oYlBjVElyaGVrejFLOUJPSDl0ck43dVNEdDVmeENCRzZJZUFzQmVEMVRnWWlSNVU0R3FtMzRKRUVlZ1ZQQdIBX0FVX3lxTE14WnNCb2E3c1Mtb2lNYnNqUmJWYzV3enJJN1VZR05iRXFpX1ZrYXRMb2RGX3oyWS1lanFkTFlVOTNGS0lKdmpCUG5aWnZ3a29SQUJtc2JQTmkzRWpZbUJ3?oc=5"
         }
       ]
@@ -900,21 +934,16 @@
       ]
     },
     {
-      "id": "07a00a49669d",
-      "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
-      "summary": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場 Yahoo股市",
+      "id": "49a3d192da47",
+      "title": "關稅底定台積電帶供應鏈赴美工具機與機械大廠全看好北美市場- 產業",
+      "summary": "關稅底定台積電帶供應鏈赴美工具機與機械大廠全看好北美市場- 產業 工商時報",
       "topic": "AI／半導體",
-      "time": "2026-12-25 19:23",
-      "isNew": false,
+      "time": "2026-12-25 19:18",
+      "isNew": true,
       "tickers": [
         "2330"
       ],
       "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5"
-        },
         {
           "media": "工商時報",
           "category": "工商時報",
@@ -1010,7 +1039,7 @@
       "summary": "Fuel網路DEX o2遭攻擊，14個市場受影響，損失估計49.7萬美元 鉅亨網",
       "topic": "總經／匯率／加密",
       "time": "2026-12-25 18:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1285,38 +1314,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612250165.aspx"
-        }
-      ]
-    },
-    {
-      "id": "9fd81aaecb05",
-      "title": "國泰網路資安 - 持股 - ETF",
-      "summary": "國泰網路資安 - 持股 - ETF MoneyDJ理財網",
-      "topic": "資安",
-      "time": "2026-12-25 16:35",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EaUJKZXVLWlQxcmk2QXcybWxBSGsycGRvMm1KeklxZC10N0NHTkxqTGxDRlpGdHl3bW1VQ0s5empsOC1ETVFXZHdjM2l6aUlid1NuSkNFZkI4NWUtOWZzYXBBWngzMHRFT1lEemRnLTZGaHFmSlE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "82d1ed543503",
-      "title": "Eclipse基金會與Eclipse Labs將於2027年2月1日解除所有剩餘ES代幣鎖定",
-      "summary": "Eclipse基金會與Eclipse Labs將於2027年2月1日解除所有剩餘ES代幣鎖定 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-25 16:30",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RQTJ4c21weWdtSFRhdkNhdXh0Zzh2cWhEaFV3c2xOcC1MMmNDSnFfNVlBdWRHMXprU3UxSU9zeGU3UkRpMFZmWWN1a3RfRkE?oc=5"
         }
       ]
     }
