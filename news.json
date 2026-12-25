@@ -1,14 +1,30 @@
 {
-  "updatedAt": "2026/12/26 06:58:32",
+  "updatedAt": "2026/12/26 07:30:21",
   "count": 80,
   "news": [
+    {
+      "id": "7b112031755c",
+      "title": "Anthropic證明更強模型也能更省錢？新模型Opus 5.6單項任務成本大降88%",
+      "summary": "Anthropic證明更強模型也能更省錢？新模型Opus 5.6單項任務成本大降88% 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 07:11",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GX3ZlckpBUjhxYThWOHVYaUZ0aUhXQ0ZESzRNSkR0TVUtcEpzNF9Ga3JCX1hOSVFLb1VyUUhKbzJjLThhelY0MEdmSWluRzQ?oc=5"
+        }
+      ]
+    },
     {
       "id": "99096e1a333f",
       "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗",
       "summary": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-26 06:50",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -26,7 +42,7 @@
       "summary": "開源授權點名封殺Anthropic 中國AI新創禁止Claude使用新推論引擎 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-26 06:42",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -37,28 +53,12 @@
       ]
     },
     {
-      "id": "149feb10ea94",
-      "title": "ETH突破1600 USDT，24H漲幅3.46%",
-      "summary": "ETH突破1600 USDT，24H漲幅3.46% 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-26 06:32",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zMWFDRjdWZ0ZEWTlYREpJN2c1eWdVWXRKd0FZeVh0bmtOdDFWeHFUd1Q3dF9aaWFNNDQ3Q3pxcWpKYmtUTlJMVi1rTG1pOVk?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5d0d3e7764c0",
       "title": "CrowdStrike VS Palo Alto，2027年哪檔資安股更值得買？",
       "summary": "CrowdStrike VS Palo Alto，2027年哪檔資安股更值得買？ TradingKey",
       "topic": "資安",
       "time": "2026-12-26 06:16",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "PANW"
       ],
@@ -76,7 +76,7 @@
       "summary": "美AI政策生變！ 台股恐慌性殺盤近尾聲、鎖定國安基金護盤3族群 ETtoday財經雲",
       "topic": "AI／半導體",
       "time": "2026-12-26 06:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -92,7 +92,7 @@
       "summary": "原廠擴大供應、加速產品迭代 三星有望重返HBM營收第一 ETtoday財經雲",
       "topic": "AI／半導體",
       "time": "2026-12-26 06:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -108,7 +108,7 @@
       "summary": "明年投資成敗都在AI！慎防K型化 布局盯緊5趨勢 聯合報數位版",
       "topic": "AI／半導體",
       "time": "2026-12-26 06:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -124,7 +124,7 @@
       "summary": "曾為科技巨頭獻藝 矽谷魔術師揭 AI 為何反削弱表演魅力 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-26 05:58",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -263,22 +263,6 @@
       ]
     },
     {
-      "id": "46bf2fcabf3f",
-      "title": "OpenAI 前員工與主管示警 矽谷正默許人類向 AI 交出主導權",
-      "summary": "OpenAI 前員工與主管示警 矽谷正默許人類向 AI 交出主導權 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 03:59",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQUWJYT0NXUUNQeFZ1cXJVeUVLeDVLejRoQUdySk9RMERVMTdyVFJSQUNMQmQ1VTRXR0NUNnlhYXF2Z205Y0VsVFpuN2poUDNZZTZYUWZ5c1BNYlc1OXlGamR4T1dVNFlST0VKWmJaa1AwbVlrWWxZZVNrU3RaeW01N3BZaWRnSks0Z2liUjVGaGd4UGV1YUlESERxWEdaVjcySVhXQ1JqTzBsNmFLVmJKMk5KTVZ3c09FYVRaQmNla0hMbHh4UzJpcHhQek5neFlLLTJEMWt0U0FYcWowSE9nS3FLNS1HMDdiYmJXQ29oUUctZnhpOElxam5zQ0Q0aXhCY005b3RvYXY2OVJLRWd2V3RNbWZSRkhQNjRzRUh0WkdtSVhIUExTWDBYemw5MThGTlRuZEpyNUdqeDhvaFVHdDRoMW1ualZ4RWJ2cU1HVzdteVp6b2gwbEs2WlNLdFN5clJuWExwQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a1d07b7dde50",
       "title": "AI 憑證外洩暴增逾八成 資安報告推八階段審查指南",
       "summary": "AI 憑證外洩暴增逾八成 資安報告推八階段審查指南 Yahoo股市",
@@ -371,6 +355,22 @@
           "media": "工商時報",
           "category": "工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lWWNGZXJlM2x5UWhFMTN0WkQ4c1ZtZHRQamRCODAyUDhaUWtXSW92aW0xSFNFX2Y5aUlpdzB2elN1VHBMZHJVUWxDM1hPX3hxUTl3MTVlN1VGbW95dXpz?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a6e81e25f4fc",
+      "title": "經長：今年GDP看增13.54% AI革命不可逆轉",
+      "summary": "經長：今年GDP看增13.54% AI革命不可逆轉 UDN",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 02:51",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iYVVkVjNncW0zS21RdFFhZE54dlhsV1JuelN2MTYzMWJhWEFoeHBnLTJIRm8yMEFQMzZaNF9vRFVJb2RkWGVRWU5ITE1IemVV0gFWQVVfeXFMT0pleDZIUnVCUnJXZDJZaUo2TTZnTnR6cUVGZmxzRnlXQW9pcFlaWVZyaW9aZzk2ZUtVaGN3czd4eUVJRk01azFla3NmRWpSTGJDUG83alE?oc=5"
         }
       ]
     },
@@ -490,6 +490,22 @@
       ]
     },
     {
+      "id": "246dcd2fe071",
+      "title": "諾貝爾獎團隊用AI設計蛋白質 引導礦物生長助骨骼修復與晶片製造",
+      "summary": "諾貝爾獎團隊用AI設計蛋白質 引導礦物生長助骨骼修復與晶片製造 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 02:04",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxONkdxTmxOQ0V0QVpJWmFnYVFpRjl5SVp3NE9uQjZhZzFCMFR6SGpaSHpwUFNDNW9sWFh4c1ZOZnNNZ0l6VTBxMWtLdGZlaDVHZjFsMjh6ZWRFdGN2RUVYRlhMVHBtNEc3UnZmdG9qbUdtTGJGOTRkV3dBbTNBdjdVdnQ3Tmhhb1A2Qm5ocno5b0ktUEhWRjh2cUYzX0l6RjlSWDE4QzlrczBMNFl1cnU1QnJvRFYxZWxJMU1vcHk2VVcxaE85dnEtR21FNzhZeWVscGpfNlNNQ2VPWDBqcWlTcF9xVWU1YzRNTFFMZ3RUcno1S1h2U0YzNDJsYTFpQzlJTDdZQ0ZXeGczTGx5cDVrNUJ6ZXZQd19qdUsxS2Vxb01qUlRhSzdBNk1kSDVPdDNXMVA2MmJCVm9PXzlTZjJQUk94UDFBb05NMWxtakYzX2pKTTBQMlVsSllqNEp0RTI0QkJ5R3UwR3gxRWNKRHllTDVsejAyS2QwQ2tGUG9INGhkRGVxTnlCR1ZiZkwzS3J0aEVXSHJXSE5fb214MkgxNVVrMjRkY196bVVQczgtRQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "aadd0340791b",
       "title": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機",
       "summary": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機 經濟日報",
@@ -502,38 +518,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oVC0xMWY0RUl0VVR0UUIxM3ZoWDRQdGV2Q0xUQ1pwNUhIc0l2Ul9xZWQ2NWtjWkh2SzlpdmVtdWt6dHdNTzh1LTRGWGQ0ZVNOWE9tcjVacVdEUdIBX0FVX3lxTE1KUGhqWTAzSVlfUEYzZzJwNm9HajNKdjRyZVJvZHprNS05RksxMEdUY01RMEduS3pqZWxhRW1YckpsR3M1S19QOWhyODQ3MUcyRlZfMzlDME5aSVJyMGQ4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9a8907d489c2",
-      "title": "高盛發布年度關鍵報告 點名油價與AI成牽動全球經濟核心",
-      "summary": "高盛發布年度關鍵報告 點名油價與AI成牽動全球經濟核心 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 01:12",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNb0JoSVJhTmpwaXJULXdjMFNXZDZ4bEhOUE1kN2Y2SXFoX2toWEFLcTFtRjdGRjFfNUoxMjZsVEI5VmN3Njhnc3d4d1JIWlNGZmNWY1BSMmdKT016OU81LUUzRHhwS2ZaYjdZMUxhX0tHenVyZjdoY3VoVHJQVlQtQVdSQkhnUFF5UXdSVTFUM1RjcVoycTluNXBwRHgzWWE3ZzVuY004VTJldGJhRUdyVmxhRzh6XzZ5UDRTbTd5SVZmOTVYLWxqaVZWTDZ1TmVkVHBqNzZWNlNLN2YtN19Na3REek5sTXVpbU80UnR4bUhrSThPQ0VlWm9FU3pvcGFvV3NPcGVleDJRdVMzbmxpV0RVc3FyUUczT21vdkJ1V2tNYUxTUzBPOVRYMW1CeEZZZVV0QjdFeGw3NkFnOERKUXduN0dhNHhJaVdta25OWEFwMWtpQ29yTzVDZG9oVWpveDllOEVRaE9PcUUxT181N3kwc1IxYVlRVDBvdmVTYw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c534daaa3297",
-      "title": "近八成美勞工願擴大委派AI工作 前提是能全程監控運作",
-      "summary": "近八成美勞工願擴大委派AI工作 前提是能全程監控運作 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 00:54",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZGtUU3FLRUZSaG1xcnhHcVgwU2ktbk1WTENpWFk3LV9EaVhxbjNJSFdUbjZ0NzVPb2lSWGZERldXTFZhQ2R1cURLSmE2SXV4b2stNHIzeW1yYmJtbmFDZjd4SFYtUHFBVWFzdE40cUNMNDNiSm41eG1WSzJ4dlUtZ2pwMDFVeTVzTUFUWURDLUFuT1o5RzRORXpTQTJZZzJTTG5qRXhjYXJlNnR2SlM2TEdET0JXZFlTdVBCN1BWZnZSR0pBR3J0ZDN4UjVhYklzVjh1TkM0cFVmRWcwRlJWeXhjMC1KRGhyQnJnSkRRN0VzMktrV1FDTF9WYlc5cUcyUVdIUE5sT1B5TERvZ250c2U5VE5ZTzViYXVtVU5MS0pmdVBMclFzUk40OVFBem9OREFDa3VVMm05di1MRmNkZ3JldEZ2b3loYVB6d0gwcGt5SWJrUnlPQTN6dkpaekQyaFRpMFBtemxrczcwNEhOUUhfMA?oc=5"
         }
       ]
     },
@@ -581,11 +565,6 @@
         {
           "media": "ETtoday",
           "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45cHpxcjdYdHNtOHNJa3RtZXBOWmx1YTRjQy02SVdFVTlLdFF1ajN2WGlEQ2dEYmt6WjYwdm9CZGRXRXoxUzRxaDVmQjBxNzR40gFQQVVfeXFMTjlwenFyN1h0c204c0lrdG1lcE5abHVhNGNDLTZJV0VVOUt0UXVqM3ZYaURDZ0Ria3paNjB2b0JkZFdFejFTNHFoNWZCMHE3NHg?oc=5"
-        },
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5udTFqdUVmU3VyRXBURFgzSjNMS1pVOHhyLXFqRkFPc2c1Wlc4VWZ2c2RrWmo2cUk1WjVEazA2aEtDSEgyUUN5V3BDMjhzNEFKR2fSAVBBVV95cUxOOXB6cXI3WHRzbThzSWt0bWVwTlpsdWE0Y0MtNklXRVU5S3RRdWozdlhpRENnRGJrelo2MHZvQmRkV0V6MVM0cWg1ZkIwcTc0eA?oc=5"
         }
       ]
@@ -1152,7 +1131,7 @@
       "summary": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰 鉅亨網",
       "topic": "AI／半導體",
       "time": "2026-12-25 20:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1275,6 +1254,22 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01MUg2NjVnLXBhYnlFdHZ6YUswT0xGUzJpbExRb1A3cERPWVpqT3MyVHdDSXpqMlRwc01abHNhdWM5djhHWThvM2JMSW9KTVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8828e79ff5a",
+      "title": "Fuel網路DEX o2遭攻擊，14個市場受影響，損失估計49.7萬美元",
+      "summary": "Fuel網路DEX o2遭攻擊，14個市場受影響，損失估計49.7萬美元 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-25 18:30",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05cWdNR0ZQY21nU2d4dmJ4cGJIWDRRcjhxUzN0eWtpUUhWZWVSTktLTnE0R21yNGpIcnI0aDUtWUVGMkl5cGIxY3I5R0hDdzQ?oc=5"
         }
       ]
     },
