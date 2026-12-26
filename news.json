@@ -1,14 +1,46 @@
 {
-  "updatedAt": "2026/12/27 05:58:04",
+  "updatedAt": "2026/12/27 06:28:16",
   "count": 80,
   "news": [
+    {
+      "id": "52ab0c754518",
+      "title": "中信金併安泰銀！ 信評：存款市占率衝國銀第1",
+      "summary": "中信金併安泰銀！ 信評：存款市占率衝國銀第1 ETtoday財經雲",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 06:05",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14OWZFNy1uN01FTjNlTmZibkZUOTFJUm9VMG5tWXIzVzZBdzIzT09qMjljaXJBODJPVUhnNFlDejZuMHQ2WlNkNFNicGlRSmFzamfSAVBBVV95cUxNN3ZaMDVmUHJaRjd5V09ybzBsQXpnMlJzdW15VWVRQ1RlU0w1MUg3SS1XTjZEV3U5amVfOXVxTWo3Uk11Q2hJWnMxRzUwcndJZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "275be9bbb363",
+      "title": "美國管制趨嚴疊加變數 今年AI伺服器出貨年增幅估降至29%",
+      "summary": "美國管制趨嚴疊加變數 今年AI伺服器出貨年增幅估降至29% ETtoday財經雲",
+      "topic": "AI／半導體",
+      "time": "2026-12-27 06:04",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kbUUybEFwQmh3U0FKSXo4VkdpVjRvbnVSRy00NUxVbVpYNURXNVVNZUxYMW5vX2c1QmpFdk5wamRXSE9jYWk2ZjdMenBjUUlBNkHSAVBBVV95cUxPSFVqTTFfS2JwVy1JenVMY2FSNmtlYTd4TzN4SEZMcWZHNWFfSVR6VlBzNHk1UUNmMmV0MTdSNE9DU2NUVGszTmEyOXo1TEtrTw?oc=5"
+        }
+      ]
+    },
     {
       "id": "cb75e65dfd4e",
       "title": "另一支朝鮮駭客團隊在63億美元失竊事件前利用AI入侵至少5名幣安員工",
       "summary": "另一支朝鮮駭客團隊在63億美元失竊事件前利用AI入侵至少5名幣安員工 鉅亨網",
       "topic": "資安",
       "time": "2026-12-27 05:32",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,7 +56,7 @@
       "summary": "〔記者高嘉和／台北報導〕台股AI伺服器組裝與通路廠因備料周轉等壓力，營業與自由現金流轉負，AI供應鏈領頭羊台積電與關鍵零組件族群，展現截然不同的強大印鈔實力；根據二〇二六年第三季上市公司現金流量表（不含金融保險業），台積電帳上現金及約當現金水位高達三．六兆元，一家公司就囊括了逾三成的現金部位。 Q…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -47,7 +79,7 @@
       "summary": "〔編譯魏國金／綜合報導〕紐約時報報導，美國設計的最尖端晶片在人工智慧（AI）競賽上領先中國，但這些晶片依賴台灣生產，不僅凸顯台灣在美中角力中的重要性，台灣半導體產業也成為中國鎖定首要目標，中國透過間諜、設立人頭公司挖角與走私等手段竭力竊取台灣晶片機密。 報導指出，中國滲透台灣軍事與政治體系不遺…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -63,7 +95,7 @@
       "summary": "〔記者陳梅英／台北報導〕面對美、日、歐等各國積極扶植本土半導體產業，台灣電子製造設備工業同業公會（TEEIA）理事長、漢民科技副總經理林士青強調，台灣在供應鏈彈性、工作文化與成本結構上具備難以取代的競爭優勢，「台灣模式」不容易被複製；他也提醒景氣最盛時更應居高思危，資料中心的鉅額投資能否順利回收將是…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -84,7 +116,7 @@
       "summary": "〔記者陳梅英／台北報導〕全球AI（人工智慧）浪潮推升半導體與伺服器需求。中央銀行最新報告指出，台灣憑藉先進製程、封裝、客製化晶片（ASIC）設計及完整伺服器供應鏈，短期核心地位穩固，預測明年台灣輸出實質成長率可達十三．〇六％，連三年雙位數成長；但中長期仍面臨三大挑戰，短期AI股價修正亦承受三大壓力。…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -105,7 +137,7 @@
       "summary": "〔記者高嘉和／台北報導〕根據二〇二六年前三季台股上市財報，排除併購或金融資產進出造成的統計誤差後，上市電子股中營業現金流轉負或資本支出大於本業現金流入、自由現金流轉負的AI相關供應鏈廠商逾三十檔。但這波現金流缺口並非營運惡化，而是AI訂單爆發下「越敢借越會賺」的擴張縮影，下游組裝與通路廠因新一代GP…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -126,7 +158,7 @@
       "summary": "點名12家台廠兆元資金缺口 〔記者高嘉和／台北報導〕中央銀行最新研究報告示警，台灣十二家主要AI（人工智慧）伺服器組裝與客製化晶片（ASIC）設計服務廠，二〇二六年前三季營收與本業營業利益雖分別大增五十一％與五十四．七％，但自由現金流卻由去年同期的負一六〇七億元，快速擴大至負九八六九億元，凸顯…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -147,13 +179,29 @@
       "summary": "〔編譯魏國金／綜合報導〕美國總統川普二十四日表示，將簽署國會無異議通過的「現代化出口管制法案」。紐約時報報導，分析師認為，若該最嚴格晶片出口管制法案切實執行，加上有效遏阻晶片走私以及遠端使用人工智慧（AI）晶片與伺服器，將使美國在AI競賽上領先中國的優勢從六個月再延長至少兩個月。 報導說，西方評估…",
       "topic": "AI／半導體",
       "time": "2026-12-27 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/paper/1783775"
+        }
+      ]
+    },
+    {
+      "id": "6d3b2495ee85",
+      "title": "AI網攻加速 專家示警破壞力更大",
+      "summary": "AI網攻加速 專家示警破壞力更大 自由時報",
+      "topic": "AI／半導體",
+      "time": "2026-12-27 05:30",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PMU0xSWF5YU5xdVFHTHBxN3hiek94bmZuOEVtMHZjVFNOb1o5WXRpa3loMjVDZjJpTV9YUWdnUXdyRjJGWTVxbl9XVkJNVndGVUV1WEkyN3RHN1U30gFiQVVfeXFMUGluOXotVGN6eHN4RGJud1lPSGhZUDBFQnVjMlJ6Mmc0dTNjTWx0Q0hqZ1BvSW11aDc2TG1JeHNCSElENUtRV1ppTEJDVUdPbHhrZkFiQUt0VmNGeTM1Qjl6cGc?oc=5"
         }
       ]
     },
@@ -181,13 +229,45 @@
       "summary": "（中央社渥太華26日綜合外電報導）加拿大電信業巨頭羅傑斯通訊公司（Rogers Communications Inc.）今天表示，公司發現一起資安事件，部分網路與電視用戶的個資可能遭到存取。",
       "topic": "資安",
       "time": "2026-12-27 04:18",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx"
+        }
+      ]
+    },
+    {
+      "id": "dd8afce195ed",
+      "title": "萬事達卡完成對BVNK最高18億美元收購",
+      "summary": "萬事達卡完成對BVNK最高18億美元收購 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-27 03:35",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02VUlkSHV0dUVYT1dtcHd6MTBfblFvT0hEY3c1QmxhajhUSzF3RmRmQ0pubkliN2F1RWpPZEtTN09zY0tSU081LUJaWjlMSFU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ea556928c247",
+      "title": "未註冊挖礦收益或造成損失超350萬盧布將負刑責，俄聯邦委員會批准刑法修正案，待普丁簽署生效",
+      "summary": "未註冊挖礦收益或造成損失超350萬盧布將負刑責，俄聯邦委員會批准刑法修正案，待普丁簽署生效 鉅亨網",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 03:35",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sR3hoYzl1czI1STNvalhKekxNcnZyZjFXSkVCSTJxd2xTazJJQ2ZWd2c0NzEzanBOb0NlU1NJZkN2eXpsYWlYN3FhdWo2ZkU?oc=5"
         }
       ]
     },
@@ -416,6 +496,24 @@
       ]
     },
     {
+      "id": "c300746b8a0a",
+      "title": "分析：BTC突破兩周收窄震盪區間上沿，持續站上5.1萬美元或重回看漲格局",
+      "summary": "分析：BTC突破兩周收窄震盪區間上沿，持續站上5.1萬美元或重回看漲格局 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-27 02:20",
+      "isNew": false,
+      "tickers": [
+        "BTC"
+      ],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43WXVuSXMzTDEyNkU4STlFWVVQRDluYmNpaE9Nd01IVE56b0JCS2NBVVJmcmVlRmhTdXpZcGcwTjVha2dWU2tyTlNvZjZvbU9kNEdF?oc=5"
+        }
+      ]
+    },
+    {
       "id": "5e2c5f8f0c1f",
       "title": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄",
       "summary": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄 經濟日報",
@@ -608,6 +706,22 @@
       ]
     },
     {
+      "id": "c5f25771c2d2",
+      "title": "本月累計賣出191萬枚SOL，Kyle Samani再次向FalconX存入18.05萬枚",
+      "summary": "本月累計賣出191萬枚SOL，Kyle Samani再次向FalconX存入18.05萬枚 鉅亨網",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 00:37",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNVhHQ19SODVNSUZEdUhuRHUyZTBKMkZtQ0V0VHRGc2dfZUpFX04yaEpCcHdMNS1ubVZUYWZuT0tPS1lNX2JGYzlxNmJmaXRjRmtZ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "361bd3bc1ee2",
       "title": "AI直接修改帳目成真 財務人員每週花26%工時抓漏防錯",
       "summary": "AI直接修改帳目成真 財務人員每週花26%工時抓漏防錯 Yahoo股市",
@@ -645,29 +759,13 @@
       "summary": "1227 未來一周大代誌 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-27 00:21",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6YnFwYlpKTnphZ2YzUTlDVllrRC12UVJHRVZrMnVRZXB4d0xDTEswd2hNLXVIQW5HNXpjVnFCS2RaQkdTSkdHeEt3QndJckhTQkNaanF5ejVVUdIBX0FVX3lxTFBLczd0UjVyMTJBSGpGOTctb3F6SFhSOGt4cjZjR1c1YWkyenlYUEFOYi1BbTc0amljSDE3OTd3YnR2ZlBjUk9nTU1uTG9CeHVobVlmN2FJOTI2M0xkd0NJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "de54203eab2f",
-      "title": "GCSA獨家洞察: 微軟官方確認GCSA發現的Windows高危漏洞, 並公開致謝",
-      "summary": "GCSA獨家洞察: 微軟官方確認GCSA發現的Windows高危漏洞, 並公開致謝 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-27 00:01",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52T2FueWRfMVQ1c21DNHlxdDUyYVdfZVlpaHJGbUt4bmxrSGh2Nmw3QlhEUDg5dEdTRWw2VzFfcTBfOHJKZ2hzcjMzSkg0S1k?oc=5"
         }
       ]
     },
@@ -896,6 +994,22 @@
       ]
     },
     {
+      "id": "09137f7f241e",
+      "title": "財新：50餘家第三方支付機構銀企直連接口遭攻擊，企業帳戶出現數百萬元資金損失",
+      "summary": "財新：50餘家第三方支付機構銀企直連接口遭攻擊，企業帳戶出現數百萬元資金損失 鉅亨網",
+      "topic": "台股盤勢",
+      "time": "2026-12-26 23:28",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1b25fTlM3cFdlbzJQTW1sMVA3dmc1UFNPNUliWEtTam1YS1lKdThHWjg3U3BzMjdTaUF3UmRyVmcwYXlUNjBFVFcxZ0xnSDN0QldJ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b2149a59e0b8",
       "title": "日圓後市多空分歧",
       "summary": "日圓後市多空分歧 經濟日報",
@@ -924,11 +1038,22 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5684710"
-        },
+        }
+      ]
+    },
+    {
+      "id": "59a368fc6e40",
+      "title": "【熱門時事】 美國眾院331比0通過AI晶片管制法案",
+      "summary": "【熱門時事】 美國眾院331比0通過AI晶片管制法案 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 22:57",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMWEVQRTJFSTJQbjJPT3p3Unc3Yzhxci1Ha19sYXpyS1cydzYwcjVvV2tXeExCdFdMdko1ay1BYWZ0X1NOelBUSFc0N29lLWNvaHlack1KVG9ITVFwTUNB0gFkQVVfeXFMT3IwUnZaazBOMmR6T1NRTmRfcVY4V0ZLcGMwVjRiaEhERnpqNTFLQnVkYTEtVVVFV3M3VVMyVXpEWkFucnV4cVhzcEs4VXZWTFJWVXptRm5DbGRPUVczZGhzWkFFcw?oc=5"
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JYmlSODVGTHBPNTYyVTF5OEFweEZ1TkNRejUwbWRVdHlKYWk4aEd0TGJRbFp1RGNWT0NqQkRXTWhmX0xCc2w2N25hNA?oc=5"
         }
       ]
     },
@@ -1190,22 +1315,6 @@
       ]
     },
     {
-      "id": "6fe76140b854",
-      "title": "馬斯克：我創辦OpenAI只是當作副業",
-      "summary": "馬斯克：我創辦OpenAI只是當作副業 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 20:05",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fNVd4aW85STBmdFdaM0Q3dXVCMXhnb2kyeWEtT1VuQnQ2c2Nva1RLQnVYU0JYbGtsVUxfeWN2b2xjWVhZODZYYUpTdTN0Yzg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d1f013cbb69b",
       "title": "AI股從創高到回吐，2027年誰能先交出獲利-美股財經週報 - 阿筠",
       "summary": "AI股從創高到回吐，2027年誰能先交出獲利-美股財經週報 - 阿筠 CMoney投資網誌",
@@ -1234,125 +1343,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5684622"
-        }
-      ]
-    },
-    {
-      "id": "e23874632ea2",
-      "title": "馬斯克為何要送美國兒童股票？羅比尼：AI 印證馬克斯二大論點 | 國際專欄 | 專欄",
-      "summary": "馬斯克為何要送美國兒童股票？羅比尼：AI 印證馬克斯二大論點 | 國際專欄 | 專欄 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 19:33",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OVVJ0Y0dzSEVzLVdNelh0ZkdYZzF4Vi04dDdERE1QSlV1NFRxWXlxb2ROX3M3RjhIWmhIT0F3aHAxbWZLUnpiUENxT0J1aTl2MVhUNUphQWhodw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1405eb4f26af",
-      "title": "Palo Alto Networks(PANW.US) 5.5 億購 Terra，兩週連並五家以色列網絡安全新創",
-      "summary": "Palo Alto Networks(PANW.US) 5.5 億購 Terra，兩週連並五家以色列網絡安全新創 富途牛牛",
-      "topic": "資安",
-      "time": "2026-12-26 19:26",
-      "isNew": false,
-      "tickers": [
-        "2455",
-        "PANW"
-      ],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGtXRGx3Rm9uWGhzYmN1MldVNk9vaC1KMGRLYUZKb0RDdENBTVUwRXlBN0I0VHkxeWlGZ1FaeEwxYmVOdXRHTmIxeG5fS3NhMkNfeXhwOVhyVVRISWhtVEtzVE5Qa0JxTnNHWFR6bFo0bmRfRkN2TXFsMzhuUVhKYmUxdlJvOXhUVDRBZGtGanItbDBsUjREUkRrOG1UalFaZVFtZkNyUE5RNUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "80fbd53babdd",
-      "title": "雄獅旅遊系統遭異常存取啟動資安應變機制：營運及出團正常",
-      "summary": "雄獅旅遊系統遭異常存取啟動資安應變機制：營運及出團正常 經濟日報",
-      "topic": "資安",
-      "time": "2026-12-26 19:16",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZFI2SzdiRXExdnRXc0FlU0hqQzdyWjEtODZGaHM1TmpUbm1Pb0JlVTJqQzE2YUZrUU5YVEJTdGE1N3FxLXpJMk1mc1JCZkh5QURQVEM5NHBKUdIBX0FVX3lxTE5FOFVKdFoxaGpxQUZxNU5NV1ZYT3hSUEw0M3M4S0hkYlRwQ1dETVdzQW52UG1aemo4b3huYWxWLUNENHB3Y2NPejh5VU15dnc1Y0IwYVlkNS1jYTVNc0g4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "431d2a49370a",
-      "title": "Palo Alto Networks(PANW)卡位2027資安支出，平台策略能否帶動多年成長？-CY Research",
-      "summary": "Palo Alto Networks(PANW)卡位2027資安支出，平台策略能否帶動多年成長？-CY Research CMoney投資網誌",
-      "topic": "資安",
-      "time": "2026-12-26 19:15",
-      "isNew": false,
-      "tickers": [
-        "PANW"
-      ],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekI4OVJUS2p1TzlVTFlxSlVJSl9QWE8yZkVHR3FuakxabkdNQ2YyUm10YVA5bHdWanRsMlJHMHFVSm9VVTBDVUNTMWFhSkl1ZHhGb1hCSldLQ3kzVE5WRXhlWk95N0NnZFgyNUl2N3Q2RTFyc2Z2aU5rRFVWaVVUV0ZCcw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6d80eb0bc6d8",
-      "title": "倉頡輸入法發明人朱邦復辭世 享壽89歲",
-      "summary": "（中央社記者林克倫台北26日電）有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。朱邦復於1976年發明「形意檢字法」，後定名「倉頡輸入法」，並於1982年登報放棄專利權，讓業界免費採用，惠及使用繁體中文字的數代港澳台人。",
-      "topic": "台股盤勢",
-      "time": "2026-12-26 19:11",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ait/202612260140.aspx"
-        }
-      ]
-    },
-    {
-      "id": "c5aa5c46e054",
-      "title": "南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料",
-      "summary": "南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 19:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZFdyeWN1SnAycHpWZkNoNUpOVVZJNjBHR0dZcUVfLUtxNVItdDVmWTBHaWpySjdhc0ZjZXlTRnNQNWhXUzEtMHh6dl95a2M?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e35b7be95782",
-      "title": "印度晶片夢遇大麻煩！業者看重台積電 疾呼在台設「半導體大使館」",
-      "summary": "〔財經頻道／綜合報導〕印度積極發展本土半導體產業，晶片新創卻遭遇供應鏈瓶頸，部分晶片製造計畫延宕半年，封裝載板交期更長達10個月。印度晶片新創BigEndian執行長庫馬爾（Sunil Kuma...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 19:00",
-      "isNew": false,
-      "tickers": [
-        "2330"
-      ],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5684588"
         }
       ]
     }
