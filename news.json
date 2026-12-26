@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/27 03:59:45",
+  "updatedAt": "2026/12/27 04:30:52",
   "count": 80,
   "news": [
     {
@@ -8,7 +8,7 @@
       "summary": "萬事達卡完成對BVNK最高18億美元收購 鉅亨網",
       "topic": "總經／匯率／加密",
       "time": "2026-12-27 03:35",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,28 +19,12 @@
       ]
     },
     {
-      "id": "ea556928c247",
-      "title": "未註冊挖礦收益或造成損失超350萬盧布將負刑責，俄聯邦委員會批准刑法修正案，待普丁簽署生效",
-      "summary": "未註冊挖礦收益或造成損失超350萬盧布將負刑責，俄聯邦委員會批准刑法修正案，待普丁簽署生效 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-27 03:35",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sR3hoYzl1czI1STNvalhKekxNcnZyZjFXSkVCSTJxd2xTazJJQ2ZWd2c0NzEzanBOb0NlU1NJZkN2eXpsYWlYN3FhdWo2ZkU?oc=5"
-        }
-      ]
-    },
-    {
       "id": "21ee0f9755f8",
       "title": "幾內亞晉身全球第五大乾散貨出口國且持續成長 海岬型船最受益",
       "summary": "幾內亞晉身全球第五大乾散貨出口國且持續成長 海岬型船最受益 ETtoday財經雲",
       "topic": "台股盤勢",
       "time": "2026-12-27 03:29",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -227,44 +211,12 @@
       ]
     },
     {
-      "id": "9236d5064da4",
-      "title": "半導體ETF 包辦最賺前五強扮演撐起全年台股的頂樑柱- 日報",
-      "summary": "半導體ETF 包辦最賺前五強扮演撐起全年台股的頂樑柱- 日報 工商時報",
-      "topic": "AI／半導體",
-      "time": "2026-12-27 03:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93aV9maThHVUgtZGVOdUlCTFNuX3poZkExSzQ0ZGZqMTFvdnlyS1JqV0F3bVVYOVQzLURNQzM4Q29rTFRfQ3dzZmlvVm9zbFFGbkVNRlFfWWxGTi1qWUZB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1cd7ebc82ca6",
-      "title": "籌碼沉澱台股首季贏面大- 日報",
-      "summary": "籌碼沉澱台股首季贏面大- 日報 工商時報",
-      "topic": "台股盤勢",
-      "time": "2026-12-27 03:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBROUhUd3VKU2hIUnZ5MUU3aGJMZnVkbjRVcjlhTTdMYUw5amRoNEVCRmcteHo0S242SF9tVVFYOWgtcTZNOHZ4cTl2ZU1wdWVKb1lIUkJmYU96MktRLVBn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "50628f5246d4",
       "title": "央行被駭、瑞銀出走？2027金融十大意外情境- 日報",
       "summary": "央行被駭、瑞銀出走？2027金融十大意外情境- 日報 工商時報",
       "topic": "總經／匯率／加密",
       "time": "2026-12-27 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -275,18 +227,39 @@
       ]
     },
     {
-      "id": "4416a9b97d03",
-      "title": "受惠AI熱潮中研院估上修經濟成長！明年AI投資動能市場焦點| 財經焦點| 產經",
-      "summary": "受惠AI熱潮中研院估上修經濟成長！明年AI投資動能市場焦點| 財經焦點| 產經 UDN",
+      "id": "748e5b2f2c15",
+      "title": "AI算力上太空台鏈新商機- 日報",
+      "summary": "AI算力上太空台鏈新商機- 日報 工商時報",
       "topic": "AI／半導體",
-      "time": "2026-12-27 02:13",
+      "time": "2026-12-27 03:00",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbVVfYkZHZ2lFMnpORE9NdEpRbDZiaXVKS1JtMDRWRkxiQ3A2bzZ4VHItSkxHdTlESjd2TDdoc0ZCMVRGY3QzWkZORXpoX2hQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBydHE4Tk5LX3FoOGwybktIREpjZ1pObjFybGNuMGV6TU5iV2Y3N2UzZUkwbExiWTFCTVVQOTZhWTE1WGZMNlkyU1RCX0NMeDZwdEJiR0xmalhBRVp5WGZV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d6ae9a07e806",
+      "title": "12月27日 五件財經大事搶先看",
+      "summary": "12月27日 五件財經大事搶先看 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 02:55",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRWpPMGR1Sy1IeDdxbC1mcHFGa1dfMG1ZSmFoODUxOF9rNnZUaTJRaGtjbUtEd0x2WWlBazVaNXhfT2JuLWszLW9rM2JDa1N1cWRybUoxaHFUd9IBX0FVX3lxTE55RkJFUEJIaHFZWmFIQWdONTkzd2F0cDFnTlZ1c0trTmU0bDF1WWdFNC0tNGRuT0R1ZW5jdGFzQUdzNHhGUGRlUDdNbHU0OTJTSWpseTRSSWtiWE01cnlV?oc=5"
+        },
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUXdqNEgxdldpRnhmNmM4dTBQaEwwaTZESExDWnlUOTgtaE50Ykk0WFJjUjV3SFNxckJYTHlwQ3dXQlk0MVROdU1rV3JBaUs0b2RhNEFVSmJPZ9IBX0FVX3lxTE9PenVQYWVGd1BoVkoxYmllcFRNZzJZbVRzQjV4Mk1sRmtmZ1hIZTM3SlhqaTFXT0RrOFh4TXQ4N1BhZk9BUjBrWVdHMkRweVBxamFtbmwzWWJxSU9Jamx3?oc=5"
         }
       ]
     },
@@ -335,22 +308,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvcElCeFpxdC1mOHFsbV92clBNOUQ4cXZKMVd1N0FMaWJvUzA5QkVrcDNRVFo2ckZfNklFbXN2WWFnTVhBMGlpNzY5RnNQMXg2VDhHVlJ0eExOR3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "61acd530da99",
-      "title": "股海自由行／績優權值股 弱中透強不悲觀 | 證券達人 | 證券",
-      "summary": "股海自由行／績優權值股 弱中透強不悲觀 | 證券達人 | 證券 經濟日報",
-      "topic": "台股盤勢",
-      "time": "2026-12-27 01:50",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rREVRcmd5dmdlZDAyZWpHRHJYWFZQRjkwaWY0LTNNTUt2YnlXRWJ6ZGJ1ckxOeHc0TWhHeklteEtMLUE1Q25UYnV6SmdGZ2c2T21Oemh2LWJMdw?oc=5"
         }
       ]
     },
@@ -1018,6 +975,24 @@
       ]
     },
     {
+      "id": "59525f849824",
+      "title": "AI題材點火！南亞高階CCL布局獲法人喊250元目標價「這檔金融」遭0056剔除仍難擋外資179億進場奪買超王",
+      "summary": "AI題材點火！南亞高階CCL布局獲法人喊250元目標價「這檔金融」遭0056剔除仍難擋外資179億進場奪買超王 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 21:30",
+      "isNew": false,
+      "tickers": [
+        "1303"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxORVN5aXY2eHNhRFh1LS1PelVKaEJJMnlFaTA1dTlmVm5rdXdVMUh4TTN4SEMzcFRZbWRZN28wZU0wd0U4MnpNTVZDRjFqcGFPNVVVU2c0V2lyTWNYZk4tU0Y5d29pYlRHbU5JcFJOeWtzRHpmc2UzbjM2RVN5MW5hN2tpeGMtSFZodDRsTzF1Z09LbzNsX2Z5eVRzWUdTZGg0UDgxVWYtSlpnQjFxekUtVGlsR2JZbGtfcFM1eXRGUGNWYUdfYmxuQ1VqeFFYMUNMQ2d5Z25GX2RnZlhQOFlYRmFNUHk4RnZVbWgwZUlpY1lVU3ZaWVR1S29KTFBULV9zdFE2blJ0NC1HRWJJMkVjQl9MakRBZmdBcWVLT1cybWNOQ0lNbldNMGFjMklPR1ZFZkNkQzFlaXZKNU5PZWNfek5KaWdGTkRiNEExeTRaSzd5dkRmSndvb1VqakpQaGVCSkFZdXJidnZCR3dHa0FpT01kQllrNVdQZUdXYzB2RDU0ZGMtQWZ0aVNoVENPaTFweENqZ0hlcjFFUEZKT0pFWXJ1d2dMYTRIbHhWQTlnemZPSlhTdVhhaWNKaG1KcVdpZzI3V2Vubll0aU54ekhIaW1kSXJWd0dadEdyVG1nWFd4bmJ3elNqQjhObEx3d1hseGtVNkhwc2NrRzZlY0ZsTmdvb1dHcEI5aVNIblNJUktTVlo4bTE5MVF5dzRjVTNDQ3NwTE5GN1lGS3RCYnRJ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d7c7e4a9674e",
       "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
       "summary": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢 鉅亨網",
@@ -1146,6 +1121,22 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fNVd4aW85STBmdFdaM0Q3dXVCMXhnb2kyeWEtT1VuQnQ2c2Nva1RLQnVYU0JYbGtsVUxfeWN2b2xjWVhZODZYYUpTdTN0Yzg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f81f87f6c6ff",
+      "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
+      "summary": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 19:50",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZTFaZ2JxTHNuaDVFZE9kYW9COTVXNDhZZVdZMHRvNWRJZ252ZGpuN0lmWlZZd3hEaDRYUzdPZEJLS2lpUjk2Z3hSMU9MMm1udVBPSzhHOTdHekduRjNtV1Bjc1NuSGFuUWZ0bTRCWWU5SFhjWUtVN1lsLUd1Mzl3MlQxQmJTOGxPSXQ1X0FueFNvZXBya2JIYWlZOWlhTUJJTGw1V2lqUlR3TEpqVEV4MXpTdEhBV1F6aWxJRnBjVDdtVGUxbTBNSzBlZWsxdGNsQXlucjZXQWVNNnl1eDZyWHNRZkJ0eklaVHQ2aXc0T2Z2QVJvZUQxYkVQLXVXOHhyaEJYdTFiQU8yMTMtN3dpQVZxalV0eVR1NE9F?oc=5"
         }
       ]
     },
@@ -1329,6 +1320,22 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50UlBtdDdMLUQyR1VQLWRwSjRRN3ZzT0Fqc1hZVGVLXzZGdlQ2eXJLcHEyVXNhQWpBTUFfc1Jsck43OWpIVUprQlFBR292NkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b132848443d8",
+      "title": "晶豪科資訊系統遭駭 已採取必要防護及風險控管措施",
+      "summary": "（中央社記者曾仁凱台北26日電）晶豪科今天公告，公司部分資訊系統遭受攻擊，駭客組織於暗網宣稱取得部分資料。公司已採取必要防護及風險控管措施，並持續強化網路安全防護。",
+      "topic": "資安",
+      "time": "2026-12-26 18:03",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260127.aspx"
         }
       ]
     }
