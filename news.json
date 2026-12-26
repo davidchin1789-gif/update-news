@@ -1,20 +1,89 @@
 {
-  "updatedAt": "2026/12/26 23:29:10",
+  "updatedAt": "2026/12/27 00:00:33",
   "count": 80,
   "news": [
     {
-      "id": "0a7b4ba1fd84",
-      "title": "確保記憶體供應穩定 AI公司尋求簽署7至10年長約",
-      "summary": "科技網路媒體《Tomshardware》報導，一些人工智慧（AI）科技公司尋求與記憶體供應商簽署7年長約，或者將現有5年合約延長兩年。報導引述《Digitimes》指出，多家企...…",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 23:16",
+      "id": "84700b4f5f8d",
+      "title": "NASA 羅曼太空望遠鏡日冕儀遮蔽船底座 β 星逾 99.9999% 星光，直接拍攝系外行星取得大成功",
+      "summary": "NASA 南希‧格雷斯‧羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）的 […]",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 00:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/27/nasas-roman-space-telescope-turns-off-a-star-in-stunning-technological-breakthrough/"
+        }
+      ]
+    },
+    {
+      "id": "22d0bedcfdc8",
+      "title": "罕見雙中子星系統，呈現極端橢圓軌道",
+      "summary": "天文學家發現一個具有極端橢圓軌道的雙中子星系統，其中包含一顆毫秒脈衝星 PSR J0653+0443。這項研究 […]",
+      "topic": "台股盤勢",
+      "time": "2026-12-27 00:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/27/rare-binary-neutron-star-system-reveals-extreme-elliptical-orbit/"
+        }
+      ]
+    },
+    {
+      "id": "c825806ba6c0",
+      "title": "AI助攻駭客！專家警告：2027年網攻速度更快 企業損失更大",
+      "summary": "美國財經媒體CNBC在24日報導，人工智慧（AI）輔助網路犯罪在2026年日益頻繁猖獗，打亂供應鏈、關鍵基礎建設與企業運作；但多名網路安全專家警告，隨著AI進步，2027年的網...…",
+      "topic": "資安",
+      "time": "2026-12-26 23:41",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "自由財經",
           "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5684713"
+        }
+      ]
+    },
+    {
+      "id": "0a7b4ba1fd84",
+      "title": "確保記憶體供應穩定 AI公司尋求簽署7至10年長約",
+      "summary": "科技網路媒體《Tomshardware》報導，一些人工智慧（AI）科技公司尋求與記憶體供應商簽署7年長約，或者將現有5年合約延長兩年。報導引述《Digitimes》指出，多家企...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 23:16",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5684710"
+        },
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMWEVQRTJFSTJQbjJPT3p3Unc3Yzhxci1Ha19sYXpyS1cydzYwcjVvV2tXeExCdFdMdko1ay1BYWZ0X1NOelBUSFc0N29lLWNvaHlack1KVG9ITVFwTUNB0gFkQVVfeXFMT3IwUnZaazBOMmR6T1NRTmRfcVY4V0ZLcGMwVjRiaEhERnpqNTFLQnVkYTEtVVVFV3M3VVMyVXpEWkFucnV4cVhzcEs4VXZWTFJWVXptRm5DbGRPUVczZGhzWkFFcw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ee42f60d8a16",
+      "title": "從破解數學難題到淪為犯罪工具 AI技術2026年迎關鍵轉折",
+      "summary": "從破解數學難題到淪為犯罪工具 AI技術2026年迎關鍵轉折 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 23:14",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOQnpfbktIYlJpaktxa0JGZVZJUl9sUGpqMTZBUDFiY1VxTVAyVml4NlBSSktwZEVCb0ZYVXBwRzJSaHdGb2tBVjZDSVN2WHdMS3B0eHZUMTNVM255RmZRclFZemVQd1JkQzdrVGRjNC1CSWhvTUtQZHo2aXdMcTFfSkZDTlIydW0yZ21wTGgtamtvYW1HSHRvLTZnUHJiZ0t5T19vRHlSWG9aWHZyenB1ZHVhNGdnMlJTUERMbTl6VHpsanVJaDlwSmpWZjF0aFA3OUcwcTZ1cEdobU1RSTlNd0hmNUdkaF9CbWgtWlE1d0lVWDZ5MUU1MFVSN0lROEtnZlRqeXRfVkM0S21SVlRuYkNXYnJrV29ZU3prbENpbi1ZdXVOSlFDT1RVOW44azBUel9CNS1rTHcxMWRRemtKbHdPYkQzU3dxOWxVN2J0bVJOTG5Fc2dEU2szSGdfcW9oTUprMm1EWTVheWNS?oc=5"
         }
       ]
     },
@@ -24,7 +93,7 @@
       "summary": "矽谷憂AI研發失控 學者預警2027年恐現自主迭代系統 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-26 23:04",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -35,18 +104,34 @@
       ]
     },
     {
-      "id": "09137f7f241e",
-      "title": "財新：50餘家第三方支付機構銀企直連接口遭攻擊，企業帳戶出現數百萬元資金損失",
-      "summary": "財新：50餘家第三方支付機構銀企直連接口遭攻擊，企業帳戶出現數百萬元資金損失 鉅亨網",
+      "id": "acb53f371dea",
+      "title": "台股2027上看5萬7000點？8大投顧預測出爐 股海老牛示警一事：別只看點位",
+      "summary": "台股2027上看5萬7000點？8大投顧預測出爐 股海老牛示警一事：別只看點位 Yahoo新聞",
       "topic": "台股盤勢",
-      "time": "2026-12-26 23:00",
+      "time": "2026-12-26 22:58",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQS1FtV2FRcWdQZVpsVERDNENwNnVCSkctXzQ2ZkJyTk5Cdm5PMlNZSll6aUFjTE5OM3FHSjZOcEp0anpJVDlON05nZnF4d1lUM2prV0JtU0R4aDRqLTJMWU0yQXoxZXVpZU1MTzNHbm5zMGxtU1oteFV6XzItNnRsOElSbkh0QzByMTdMTzRuMi12VW5GY2VuY1VCbWd5MV9vUXRoSXpXdllrNUlkTmxFdHF2cm81M1RPb1dnRkRPMU9ZUmh6ZDh2SkdXTV9ObVQ4ekwtaG5WVzlGOV9RTm1zSFZtSVVFcHBRbTY3QVcxa21ua1JQdG9oVHlYeDFoeTNhUFNmRm5kalhuYUc3VC1sQkhnTWdOMnRWWHdGOWNVM2tGZVg0elFVZ1J5dHZxc3lYRFFkeVZud09vZm5YTFNwUWZtMW1BZ1dBT1NZa3NzVXh0NGRMOUN5QW1zd2Y2d3ZPWEZhcWdwdGZiUFZKanVWS3ZMRl9HaWF3MFNaUzJRS0dRWi1GQnFWY0lsUDA1cjEzX1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "59a368fc6e40",
+      "title": "【熱門時事】 美國眾院331比0通過AI晶片管制法案",
+      "summary": "【熱門時事】 美國眾院331比0通過AI晶片管制法案 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-26 22:57",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "鉅亨網",
           "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zaTJQOURCZlgtcWV1QjNtN2MtQXNPU1JDMUJIcl9uYXdWMmFXYm9qdWs4MHNkbEw2UFQydFVMRERwNlBkMXNZOTFlR1FIa00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JYmlSODVGTHBPNTYyVTF5OEFweEZ1TkNRejUwbWRVdHlKYWk4aEd0TGJRbFp1RGNWT0NqQkRXTWhmX0xCc2w2N25hNA?oc=5"
         }
       ]
     },
@@ -56,7 +141,7 @@
       "summary": "中國證監會央行聯手穩市研究：成效取決於資金規模及基本面- 兩岸 工商時報",
       "topic": "總經／匯率／加密",
       "time": "2026-12-26 22:54",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -429,22 +514,6 @@
       ]
     },
     {
-      "id": "e23874632ea2",
-      "title": "馬斯克為何要送美國兒童股票？羅比尼：AI 印證馬克斯二大論點 | 國際專欄 | 專欄",
-      "summary": "馬斯克為何要送美國兒童股票？羅比尼：AI 印證馬克斯二大論點 | 國際專欄 | 專欄 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 19:33",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OVVJ0Y0dzSEVzLVdNelh0ZkdYZzF4Vi04dDdERE1QSlV1NFRxWXlxb2ROX3M3RjhIWmhIT0F3aHAxbWZLUnpiUENxT0J1aTl2MVhUNUphQWhodw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1405eb4f26af",
       "title": "Palo Alto Networks(PANW.US) 5.5 億購 Terra，兩週連並五家以色列網絡安全新創",
       "summary": "Palo Alto Networks(PANW.US) 5.5 億購 Terra，兩週連並五家以色列網絡安全新創 富途牛牛",
@@ -510,22 +579,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/ait/202612260140.aspx"
-        }
-      ]
-    },
-    {
-      "id": "4edeefebc94e",
-      "title": "企業導入AI面臨成本考驗 智慧模型路由成控管開銷關鍵",
-      "summary": "企業導入AI面臨成本考驗 智慧模型路由成控管開銷關鍵 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 19:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWVpUUS1PVmJJRTUxR1FMcHdhU0xROUo1Y0diZ2x5VU5RNUF1Yi1zbXp4ZGNlYURqTmxTYlEyWWZUMjM2TWNWU0R0MmJjQVhhQnVBdUx2VTVvdm12Wk9xQ1NKSG94RVphcHV1WWV2WkxLamNEYVRGdzRKd3ZXcG9iTzBiaTh1d3JENnRPUFF2R2hlbGM5SmcxTnd2OWRpcE1TbVMxV3lkVXZoRmdQWDJQQnJva2huQ3RfUGl5ZmNHNERqQ1lCVjktN2FMdUJCWlBPc21DZDlYWTM5ZFl6ZmdSam1mZWZWSkJlMC03cDNHTDlUeVlfb2w2bHVyNFhXbGtpcGh3U2RQQ0RvM3lFN1FHMWV3bDh1dXpfenhJRFhJb2xZQVRHMWN3TF9lLXE2WTFSVEEzMnRHcTA0Yk1iZjA1T0JsX2lQWXlGR0kycGV6YmlEVEdfY3VJVTRWRXgtcWJPVXcybjdEZ0pHQlBYT0VrMW5nYw?oc=5"
         }
       ]
     },
@@ -679,22 +732,6 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOaEltUHZUcjZBbHZ3YkxUZF9XMVhuOWU2UXNObk5ySUxFVV9ZeEpNZEJZRGRpVktoeFZ0Q1c2ZVhxY3N6WUlVV0MxN3dxTEhNQ1IwTU56b1BRLWZkNmpPNWpBemZlY2lvLTh3clhYQ0hDMkFob252VDRaMnRxUzZVeXNibWdQOUR0UE5OSENYaDZsZHM2Wm5uMEVTVHA5SW1ianRqajVOenlvRnJjdWdVVk9xVTQ5djVNczNWZ3kzdmlVX2pReXNNTFJCS2lqdS0wbnhNLU5xakVxVDNodGZaYUlQTjAwMWczQTlkZ3NQamE1Tmw3ZXVwTVl0SUx4c29FRDdsNTlRMDZTWmdZUlo1bzVZWEZ1ZVM2WGdOMmg1UWtJaDhnVlRVYzhQMFpRblFmQ0FwNzVwY1dXYW9JaTE3N005c0NUa0lwSEh4U0FTSjNILWFEaURlRFd2SlpfRmtlbmpCMDBMR1dwM3hiSFVsazZyNjFGRXdhXzFwMkRZMFJPbGphLXIteg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2a65e97bc471",
-      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
-      "summary": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？ TechNews 科技新報",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 17:28",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hQjQ5WXBPeUtEYkFWOXZkaE5NcHZ1T1NXeUlGNW42c3RtRnVWdVlEUWhYd2NiQUNDWW55MHZ3VUJENXpEbkxycVJOMnZROTlRY3V3Q2NyYnM5bWdWeGlVRjdDTXB1NHFEQUY1Vw?oc=5"
         }
       ]
     },
@@ -907,22 +944,6 @@
       ]
     },
     {
-      "id": "218247209fda",
-      "title": "AI錢荒恐波及台廠訂單！央行揭供應鏈3大挑戰 高利率、海外擴產壓力浮現",
-      "summary": "AI錢荒恐波及台廠訂單！央行揭供應鏈3大挑戰 高利率、海外擴產壓力浮現 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 16:28",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxORGc3WUthb1VpQUxELU8yNTF3elB3c0VxV0hHUDNTbHRuWWdKc2FhMm9na0hhck44UnFJRWJVQ2VLTjVKS2hwTjN4OTc4S2FERGdfcXhlZkJ6anVMZjduQUY4TkRyNDN6T2VDRE5qR19XbVEyaVNVbE9VQTZ0d0lvNDFwOFNTQ1JQMHZpd0tiMXZERXMxYW05NXFCTjExVDhydVlLNWFwQnFRcW1XRXdJMHVxd1VkSGVzT0pqRE9fTVZiSmE1WGUwTHpWRE9JU3g2aXRCQkNac0R0OXlDVEJKTTYxcDhkMFNCWHNFTE43VUtFVkpDbHdBa2FfODh2dHNTMzJ3djdMMEluNVA1aE0tSGNnUy1mRk9MSDc1QTFoWW1tOEpoNmZsS0Fxa0pkNlY2RGtSeUNoOTZ4LV8xSFdBZkQwT1FmeHRSYmM2bmE3dXJNTzd0bVJkZ0dISE9GTWxBVUJfVVpTTnNiMjFDbkxwb2o3VzVheXg4ajRUbWdBb09BdWRWR3RfbUszTGFLVDhhVzhHLU9mZ09lSlVJVjdNb0ttX19oNEhHR0lPbjAyUXNkUEUxSGlTa0ZiUlNoMEk?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a1f249057cce",
       "title": "AI駭客攻擊暴增十倍 全球金融業憂系統癱瘓引發擠兌",
       "summary": "AI駭客攻擊暴增十倍 全球金融業憂系統癱瘓引發擠兌 Yahoo股市",
@@ -1121,6 +1142,22 @@
       ]
     },
     {
+      "id": "26744620aa66",
+      "title": "智伸科11月營收雙增 法人估明年 EPS 進一步成長至13.7元",
+      "summary": "智伸科11月營收雙增 法人估明年 EPS 進一步成長至13.7元 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-26 15:11",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WNk5venpsZ3BGRUxEdGxjT1cyZEdCeW82UHk2Q19wWUkzRFdLLXBVU1N2VnpXdUhsODJnSUc5WnhSaUFVOHppUVFPVmJUZDZOeWlteTZUandwZ9IBX0FVX3lxTE91TWZpS0hNa2Z2NnM2aGlmVmJNbVNMYUtPQkZJNlFwZGZhelJkQWxoRnhZOXJLVUhRNnhreURTWEUzbWVURE1UTlZaWXNRNG9qMjhwV1QxQ2pmV0RGel8w?oc=5"
+        }
+      ]
+    },
+    {
       "id": "9c0d04960bc3",
       "title": "陸太陽光電陷產能過剩 料延續至2027年",
       "summary": "陸太陽光電陷產能過剩 料延續至2027年 工商時報",
@@ -1249,6 +1286,22 @@
       ]
     },
     {
+      "id": "f3450b4aed20",
+      "title": "文大校長涉性平案卻當性平會主委！董事長認：家門不幸- 生活",
+      "summary": "文大校長涉性平案卻當性平會主委！董事長認：家門不幸- 生活 工商時報",
+      "topic": "台股盤勢",
+      "time": "2026-12-26 14:17",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "工商時報",
+          "category": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ockg2R1A3aFdYUUJ1QURJeElTQmVpRDJFakZ5SDIxQk43YUZzT08wcEtTck1rb1Z2MDNFemFmZVowTFAxYWFsaUJ5ZS1YeXJaSVZBeW5xRk5FanFMQ1lB?oc=5"
+        }
+      ]
+    },
+    {
       "id": "f4d87ef4af7f",
       "title": "軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機",
       "summary": "軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機 鉅亨網",
@@ -1295,54 +1348,6 @@
           "media": "Google 資安",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXVZM192M2dBeFB2Z0ZzekJQYVVNMlZpaHlnYmdCeVN5OWZEY3FEV0R5WDZ2ZVN4eHRWQmtSQWJTWE5yZU9VTHE5RVdubUQ0T3NkR1lUX3htMTc5VjJGMWdSQXZUREI5Tlo3bzVwdGpoVHhOc0RsdDZhelhCby1TaVBEeDNJTVVoNnRxdmNEeGtRa1ZjS1FvZjZYaThNVFQt?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c3d58c29c760",
-      "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
-      "summary": "製造業導入 AI Agent 的關鍵瓶頸往往不在模型能力，而在底層資料治理。企業 AI 營運夥伴 PGi 樺鼎 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-26 14:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/26/pgi-denodo-tableau-manufacturing-ai-agent-data-governance/"
-        }
-      ]
-    },
-    {
-      "id": "6c0109dc18e6",
-      "title": "〈薩爾達傳說〉真人電影首支預告震撼公開，大師之劍、呀哈哈、空島全數神還原",
-      "summary": "無論是在遼闊的海拉魯大地上策馬奔馳、攀越一座座高山、探索充滿謎團的神廟，或是聽著那再熟悉不過的經典旋律，相信對 […]",
-      "topic": "台股盤勢",
-      "time": "2026-12-26 14:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://ccc.technews.tw/2026/12/26/zelda-live-action-movie-first-trailer/"
-        }
-      ]
-    },
-    {
-      "id": "c2e60b048e89",
-      "title": "AI駭客門檻降低威脅金融業 銀行被迫擴大資安支出 - 商傳媒",
-      "summary": "AI駭客門檻降低威脅金融業 銀行被迫擴大資安支出 商傳媒 - SUN MEDIA",
-      "topic": "資安",
-      "time": "2026-12-26 13:51",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 資安",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPMmJHNFUzb1ZQaFdFUTVZUktFOG5maUYxOGxjQ055NW41Nmw0eWZGYVNtOVJ3akRPbGdGYzJ4VnNhZmJMMW5LREQ0OXNSWDV5T09SMC1qRFR5TUoxdnFnZTduZm8wTk5aVWQyQlZ1NGg1eUVzaEV2d25YeXJURFIyMG9Zb0puV0o0VElQY1J6eGJWMl8xckwwbGUzbk1DcGFTN1FDMXQ5alFWcTF0eXRmN0dsc0d6Z3h1QkZBZFU2OGZpdU4wbERLWjBldjdxNUFhMTdqMnFmQkxyY2FUODk2MTRnRFBINmNaQjBIMGU3M2hqOTBYOGZTc3g5ZTdsak1WNG1ZTjhWbGNabTB3NGxtNUFGeDRZSUpnWnAzMGpjdXNVTGxBRzcxdF9VTm9Kb3dwWlNNR05rWVNQeWhtMjZLdVcxbHNvN2NuMWZaRVlkWS1FLU4xNEtuNUUzWkYtbUJhM2c?oc=5"
         }
       ]
     }
