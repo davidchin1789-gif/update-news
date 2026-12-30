@@ -1,14 +1,78 @@
 {
-  "updatedAt": "2026/12/31 06:31:06",
+  "updatedAt": "2026/12/31 07:28:18",
   "count": 80,
   "news": [
+    {
+      "id": "47bad4f1899f",
+      "title": "傳 Grok 利用 Claude 進行訓練，馬斯克稱相關資料微乎其微",
+      "summary": "AI 業者之間的競合關係日益複雜。據外電報導，SpaceX 過去一年多曾利用 Anthropic 旗下 AI […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 07:26",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/31/grok-trained-claude-musk-says-data-minimal/"
+        }
+      ]
+    },
+    {
+      "id": "e3b7295841f8",
+      "title": "免費字型 Slop Sans 即時畫紅線抓「AI 味」，實測準確度卻褒貶不一",
+      "summary": "一款名為 Slop Sans 的免費字型近日引發關注，它能在使用者打字時，為帶有 AI 色彩的措辭加上紅色波浪 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 07:20",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2026/12/31/ai-slop-detection-font/"
+        }
+      ]
+    },
+    {
+      "id": "302ca1237797",
+      "title": "光驗證身分還不夠，a16z 點出企業開放外部 AI 代理的三大授權關卡",
+      "summary": "美國創投公司 Andreessen Horowitz（a16z）據報在科技展望中預期，2027 年可望出現能與 […]",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 07:10",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://infosecu.technews.tw/2026/12/31/cybersecurity-considerations-for-ai-agent-authorization-products/"
+        }
+      ]
+    },
+    {
+      "id": "c7f22c0a64cd",
+      "title": "LTN經濟通》華爾街神秘工具 可預測投資風險？",
+      "summary": "阿拉丁成貝萊德核心武器 〔財經頻道／綜合報導〕全球最大資產管理公司貝萊德（BlackRock），旗下除了擁有全球知名的ETF品牌iShares，還有一套鮮少受到一般投資人關注、卻深深影響華爾...…",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 07:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663054"
+        }
+      ]
+    },
     {
       "id": "e7d12687cc2c",
       "title": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫",
       "summary": "受主要科技股拖累，且市場關注聯準會升息動向，週三美國股市連3黑，道瓊工業指數下跌493.43點、0.98%，跌破50000點大關，標普500指數下跌0.84%，那斯達克指數下跌0...…",
       "topic": "AI／半導體",
       "time": "2026-12-31 06:02",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -26,7 +90,7 @@
       "summary": "（中央社紐約30日綜合外電報導）太空探索科技公司（SpaceX）工程師據報暗中使用Anthropic的AI模型，市場對AI投資熱潮能否延續的疑慮升高，同時投資人也在消化聯準會最新會議紀要，美股今天收黑。",
       "topic": "AI／半導體",
       "time": "2026-12-31 05:53",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -37,12 +101,28 @@
       ]
     },
     {
+      "id": "3253371aa777",
+      "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+      "summary": "（中央社舊金山30日綜合外電報導）微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將迎來一波重大突破。他呼籲AI實驗室與各國政府將安全置於一切之上。",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 05:32",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社科技",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612310013.aspx"
+        }
+      ]
+    },
+    {
       "id": "39d1726bdeca",
       "title": "財經青紅燈》房市陷低量風暴",
       "summary": "即便日前央行大幅度鬆綁信用管制，但房市買氣仍可能陷入低量風暴。根據房仲業者推估，2026年全國買賣移轉棟數有很大機率會落在26萬棟上下，甚至預測2027年房市買氣難有起色，全年恐與2026年相當，若加上2025年全國買賣移轉棟數僅26.13萬棟，全國買賣移轉棟數恐很大機率出現連三年不到30萬棟的低迷…",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -58,7 +138,7 @@
       "summary": "SpaceX馬斯克、OpenAI奧特曼、Anthropic阿莫戴、Alphabet皮查伊、Meta扎克伯格將出席 〔編譯魏國金／綜合報導〕SpaceX的馬斯克、OpenAI的奧特曼、Anthropic的阿莫戴，以及Alphabet的皮查伊與Meta的扎克伯格等美國五大人工智慧（AI）公司執行長將於…",
       "topic": "AI／半導體",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -74,7 +154,7 @@
       "summary": "Google Gemini AI模型程式碼遭竊引發資安及監管疑慮，加上美國10年期公債殖利率升至5.06%，壓抑美國科技股表現，費半指數前天收盤重挫1.94%，昨日台股再度承壓，早盤一度下跌逾400點，隨後低接買盤進場，靠著台積電（2330）、聯發科（2454）與金融股撐盤，加權指數V轉翻紅，資安概…",
       "topic": "資安",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330",
         "2454"
@@ -93,7 +173,7 @@
       "summary": "〔記者廖家寧／台北報導〕中經院昨舉辦二〇二六年下半年台灣採購經理人營運展望調查研討會，以「從成本失序到資金考驗：AI泡沫疑慮下的供應鏈風險與投資布局新局」為題。中經院調查指出，二十八．一％製造業認為資料中心與算力投資過熱，儘管對AI（人工智慧）基礎建設投資是否過熱的看法分歧，仍有逾八成AI供應鏈參與…",
       "topic": "AI／半導體",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -109,7 +189,7 @@
       "summary": "網通股合勤控（3704）受到後量子密碼學（PQC）相關產品量產出貨激勵，昨日股價開高走高，盤中一度攻上漲停61.6元，創2023年7月下旬以來新高價，終場以上漲2.8元的58.8元作收，漲幅5%，成交量逾7.24萬張。 合勤控旗下勤晁科技已成功將PQC防護技術導入單向閘道器，並完成量產出貨。合勤控…",
       "topic": "資安",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -125,7 +205,7 @@
       "summary": "AI提高資安網攻頻率，近日主管軟體與資安的數發部也傳遭駭，使MyData平台個資外洩，帶動昨日資安族群股價集體勁揚，終場有近10檔亮燈漲停，其中資通（2471）股價開高走高，直奔漲停100.5元鎖死、上漲8.7元，成交量逾2萬張，蓄勢挑戰前高108元。 近日駭客網攻事件頻傳，越來越多企業、政府平台…",
       "topic": "資安",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -141,7 +221,7 @@
       "summary": "推「台灣大資安」品牌 瞄準205億美元商機 〔記者王憶紅／台北報導〕台灣大（3045）昨日宣布推出全新服務品牌「台灣大資安」，整合自家專業團隊及精誠（6214）集團旗下智慧資安科技、達友科技與凱信資訊三家資安公司能量，結合電信級網路防護、自研AI技術與智能防禦監控實力，未來將布局後量子密碼學（PQ…",
       "topic": "資安",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2455"
       ],
@@ -159,7 +239,7 @@
       "summary": "〔記者張慧雯／台北報導〕2026年台股即將封關，上半年台股主動式ETF風生水起、規模大增，各投信公司搶發主動式ETF，孰料，下半年台股震盪加劇，統計今年以來至12月30日為止，發行時間滿一年的8檔台股主動式ETF績效介於7.9%至39.3%，今年以來報酬率全部落後元大台灣50ETF（0050）的42…",
       "topic": "台股盤勢",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -175,7 +255,7 @@
       "summary": "海力士也創19年單季最大跌幅 〔編譯魏國金／綜合報導〕韓國記憶體巨頭三星電子股價昨在今年最後一個交易日下跌二．八％，本季跌幅達三十四％，創二十六年來單季最差表現，對手海力士昨下跌二．九％，也創二〇〇八年單季最大跌幅紀錄，如此跌勢反映市場對人工智慧（AI）領域信心惡化，記憶體獲利前景蒙上陰影。 彭…",
       "topic": "AI／半導體",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -191,7 +271,7 @@
       "summary": "〔記者方韋傑／台北報導〕連接線束大廠貿聯-KY（3665）持續深化機器人業務布局，攜手葡萄牙工業設備業者Mundiwelt建立合作夥伴關係，透過在地經銷通路導入旗下全系列機器人產品，涵蓋機器人線纜管理系統、專用線纜及線束、管路、工具校準及感測器解決方案，進一步拓展歐洲工業自動化市場版圖。 Mund…",
       "topic": "光通訊／衛星／機器人",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -207,7 +287,7 @@
       "summary": "◎歐陽書劍 在德國作家湯瑪斯．曼的長篇鉅著「魔山」裡，年輕的卡斯托普原只打算到阿爾卑斯山的療養院探望表哥三週，卻因病一待就是七年。在那座與世隔絕的療養院裡，病人們每天最鄭重的儀式便是含著水銀溫度計量測體溫；低燒的亢奮，常讓病人誤以為精力充沛，但體溫計總是無情地揭穿了假象。美國經濟分析局（BEA）上…",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -223,7 +303,7 @@
       "summary": "〔編譯盧永山／綜合報導〕週三美元指數逼近二十二個月最高，二〇二六年漲幅預計將創下逾十年來最高，主要因為市場預期美國聯準會（Fed）將繼續抱持鷹派立場，地緣政治緊張的避險需求，加上美國經濟成長強勁。 美元指數今年來漲約9％ 衡量美元對一籃子主要貨幣的美元指數，週三上漲〇．一％來到一〇六．九二，預計…",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -239,7 +319,7 @@
       "summary": "〔記者歐宇祥／台北報導〕Yahoo股市昨日公告2026年「十大熱門台股榜」，根據個股瀏覽量進行統計排行，今年的榜首再次由台積電（2330）拿下，這也是台積電連續第5年奪得Yahoo奇摩的熱門台股榜冠軍，護國神山熱度始終不墜。 Yahoo分析，今年受惠AI伺服器與記憶體商機，電子股極為火熱，熱門股榜…",
       "topic": "AI／半導體",
       "time": "2026-12-31 05:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -257,7 +337,7 @@
       "summary": "（中央社紐約30日綜合外電報導）美國原油庫存大增，蓋過中東供應擔憂，國際油價今天下跌，延續近期跌勢。",
       "topic": "台股盤勢",
       "time": "2026-12-31 05:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -548,22 +628,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5688398"
-        }
-      ]
-    },
-    {
-      "id": "a4606dc4e1a9",
-      "title": "台灣1城市成為日本人最愛 直航載客率飆97.2％、住宿人次勇奪外國旅客第一",
-      "summary": "〔財經頻道／綜合報導〕台灣歷史古都台南擁有超過400年的歷史，融合豐富的文化遺產與現代都市發展，獨具特色的美食、與日本深厚的歷史淵源，以及熱情友善的人情味，使台南成為吸引日本旅客造訪的熱門目的地...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-30 20:12",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5688393"
         }
       ]
     },
@@ -1185,7 +1249,7 @@
       "summary": "新聞 本日新聞焦點 ● MyData近46萬戶戶籍資料疑外洩，數發部將強化API安全 ● 駭客竊走Google Gemini 4 Hydrogen、Carbon部分版本程式碼 ● Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令 ● 攻擊者藉NemesIIS漏洞部署NukeRAT控制框架，已有61種建置版本 ● Apache Axis漏洞未修補，Citrix端點管理雲端服務遭駭導致資料外洩 資安新聞總覽 MyData近46…",
       "topic": "資安",
       "time": "2026-12-30 14:51",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1196,51 +1260,14 @@
       ]
     },
     {
-      "id": "41a1b7b0c4e1",
-      "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
-      "summary": "Anthropic 的裝置檢測爭議從電腦延伸到手機。該公司證實，除了 Claude Desktop 桌面程式外 […]",
-      "topic": "AI／半導體",
-      "time": "2026-12-30 14:50",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/"
-        }
-      ]
-    },
-    {
-      "id": "736c70a8427f",
-      "title": "古巴軍方經濟命脈受重創 共產政權面臨考驗",
-      "summary": "美國加強對古巴施壓，重創掌控該國約四成經濟活動的軍方企業集團 Gaesa。軍方的財政支柱面臨瓦解危機，可能動搖 […]",
-      "topic": "台股盤勢",
-      "time": "2026-12-30 14:40",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/30/cuba-military-economy-takes-a-major-hit-as-communist-regime-faces-challenges/"
-        }
-      ]
-    },
-    {
       "id": "a683f2b0aed7",
-      "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
+      "title": "資訊報：甲骨文向博通借款157億美元 買OpenAI自研晶片",
       "summary": "（中央社德州奧斯汀29日綜合外電報導）資訊報（The Information）今天報導，甲骨文（Oracle）已安排向博通（Broadcom）借款將近160億美元，用以採購OpenAI自行設計的客製化Jalapeño晶片，此為OpenAI首度採用這類融資安排。",
       "topic": "資安",
-      "time": "2026-12-30 14:30",
+      "time": "2026-12-30 13:00",
       "isNew": false,
       "tickers": [],
       "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/"
-        },
         {
           "media": "中央社科技",
           "category": "中央社",
@@ -1277,38 +1304,6 @@
           "media": "iThome",
           "category": "Google 新聞／其他",
           "url": "https://www.ithome.com.tw/news/181797"
-        }
-      ]
-    },
-    {
-      "id": "84d025d1416b",
-      "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
-      "summary": "新聞 Citrix本週一（12月28日） 公告，聖誕假期內Citrix Endpoint Management（CEM）雲端服務營運環境遭駭客利用Apache Axis漏洞入侵，部分客戶資料遭複製。業者已經移除攻擊者的存取管道、在新伺服器上重建CEM雲端環境、輪替金鑰，並通知受影響的客戶。 這起事件發生在12月24日，攻擊者利用第三方元件Apache Axis 1.4的已知漏洞CVE-2026-90436取得CEM雲端伺服器的控制權，然…",
-      "topic": "資安",
-      "time": "2026-12-30 12:08",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181799"
-        }
-      ]
-    },
-    {
-      "id": "00298fd41cd2",
-      "title": "黃仁勳風波未平 路透：輝達對AI市場掌控力鬆動",
-      "summary": "（中央社舊金山29日綜合外電報導）輝達執行長黃仁勳請辭又回任1個月後，在華府面臨的政治麻煩日增，公司也遭逢部分大客戶與日俱增的競爭。業界人士透露，輝達客戶已願意考慮採用對手晶片，Google可望受惠。",
-      "topic": "AI／半導體",
-      "time": "2026-12-30 09:14",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社科技",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ait/202612300028.aspx"
         }
       ]
     }
