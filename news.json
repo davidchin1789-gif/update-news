@@ -1,14 +1,83 @@
 {
-  "updatedAt": "2027/01/01 01:14:24",
+  "updatedAt": "2027/01/01 02:04:00",
   "count": 80,
   "news": [
+    {
+      "id": "4eae550969c9",
+      "title": "別只押台積電！它納入台灣50大企業 前5大成分股出爐",
+      "summary": "別只押台積電！它納入台灣50大企業 前5大成分股出爐 三立新聞",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 01:57",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83VlZqU2lTZ1JkOXVJZVkteGlMRjh4MWZwWTRnT1g2NlVNMldsM3cxT01PUDJpbWkwMjdMM2k1a1lZdWZCaDhVc2g4aw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "81d3e3d3ae09",
+      "title": "台股2026飆漲近萬點 2027挑戰連五紅",
+      "summary": "台股2026飆漲近萬點 2027挑戰連五紅 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 01:53",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOGxKd3RCRmFlMF90R1dkbUItZENHc2dKR28xbXo5LXZ3dktZNTlZVEV0S191dXZvUXd5OVF4MUdEQ3hXMl9Td1pMbnQ0LXZOTzVzN0lSZDIyN2l3U2dJM21mQjdiZTdMMG96TU8xNlZTV1R2NEl1SHQ4Z1ZFeThIUzBR0gFfQVVfeXFMTzBXZWRlUHJ0T2V6WXVENExWMm1oRy05eDJZazUyNGFFTUJ4cWtNRUFTencxZkY5MzA2aHBzc085LVJvS3JJOFI0bGJQOEpWQVFwb2RGVDl5WklmV3BsNlU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ee11316b525a",
+      "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元",
+      "summary": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元 UDN",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 01:38",
+      "isNew": false,
+      "tickers": [
+        "2454",
+        "3711"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wb20tOU9TWnQzOFpGRDROMVBUNXNvMW5vdllSVFB2SjZ5c0ZsU2RwcXdjSmxzcnJrVnYwRnZVWk9ZUEM5TVItMl9Jek5WS3Ey0gFWQVVfeXFMTUtGVi1TU2g4VlUwWFhzMDNzOWM0RGxad3ZYcnFheVlTWEV3RTI5NklkUkJFYmIxNUpPbkh6MXJGRnZxTFdEakVIN2IzUm1JSmJROHFBRnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b6cfd30003a9",
+      "title": "美國 30 州通過 115 項 AI 法案 聊天機器人安全與玩具禁令成焦點",
+      "summary": "美國 30 州通過 115 項 AI 法案 聊天機器人安全與玩具禁令成焦點 Yahoo股市",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2027-01-01 01:18",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWRYRm5SZ0dtejJUOTM0UHVFRWdJWGxTYU5hQzk2WXFmWlhaZGZvbVZfTXdBRUhjM0cwZ0hpMUMyNnhDR2Z1aVZaZUNqVm5VelVOR01mcXhZbnVFVngxTHB2OVk0YW5iSlFEYjR1T2diOHZZYkdGOUlnbkpDZGlsdWJROV96Tjc2dHlQX0ttWHVkb2tGc0sxOG45OHRDSEhqVTRQRmptQ1pyWl9BeHZV?oc=5"
+        }
+      ]
+    },
     {
       "id": "539260219d89",
       "title": "半導體主題ETF 囊括五強",
       "summary": "半導體主題ETF 囊括五強 經濟日報",
       "topic": "AI／半導體",
       "time": "2027-01-01 01:03",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,21 +88,88 @@
       ]
     },
     {
-      "id": "ee11316b525a",
-      "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元",
-      "summary": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 00:21",
+      "id": "2bd848d2383b",
+      "title": "展望今年台股「瘋牛變慢牛」 法人估倒吃甘蔗",
+      "summary": "展望今年台股「瘋牛變慢牛」 法人估倒吃甘蔗 UDN",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 00:48",
       "isNew": true,
-      "tickers": [
-        "2454",
-        "3711"
-      ],
+      "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiNXQ5Qy1OVGhjV2lSUDY1V0YyZWU4TEZYQlJuRjYxMzFaZUxTTzZfbFFORDNSeVo4N2FvYUE0cEhjLU5zZk9vTHYyYjlWRmZmdkpyb1VzV3NKd9IBX0FVX3lxTE9Wck9wTFlQbG0zMmlJSGIydmkxcWUzS1NXTUVBNjU1UEFBcTNobWxzb0R3cmJFaGhGejZrNUpROVRGY1FmNFhnQWdqX3E3dXRHTkJuQWpoSEFkeUVLcXNR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IUEZxLXRSRllndzJYUy1aWngxdDhRX1o3czVYWXJHeXlKbkR4S0FfS3hlR3AwRDIwenptdHdDVkNueTk5MEF6MDQyVUpPNXJJ0gFWQVVfeXFMUFRGdmNrbDhjbXpDTXBfdFI3eGE0U3c3SFlfY2ZTaUs5R20ydGZEVzlBa0pOSWFNX1dqN2JLSGZHVnhkeXdocGF0RGhCSkJ3X2IzalZOYWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb7e203b8753",
+      "title": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級",
+      "summary": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 UDN",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 00:43",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEUlJqVjN4am1oMUZmRUpLZmhzOGFidXNNa0QyV0FoN3FEU2JQdFI0TnM5NU03T0ZkZ2pCNnJfSnNSYlpNbDJMQ3dzMC0xNDdi0gFWQVVfeXFMTzJyMzBVUC1OLUdBNUNvTlp0NkxZMmxDMHhqa0NJT2RUVUlhS2xyVDcwd2o4NXllcmtoSEo1eVhCT0IzdzRqSGlPbUZTcmEySnlzako3MVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "136fae47b34f",
+      "title": "朱成志：台股2027年迎產業輪動！資安、IPC異軍突起 矽光子再掀漲價題材",
+      "summary": "朱成志：台股2027年迎產業輪動！資安、IPC異軍突起 矽光子再掀漲價題材 經濟日報",
+      "topic": "資安",
+      "time": "2027-01-01 00:42",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00S1hPWndsbTF4SUlxaW04YkU0UndGVXhFYlRaMnRvM2xVWFgxZmo3cFJSTkUzTUc0eWFJODN2TFJwQnFYWjh6YUdWT0g2SU52UjJ2alY4MnNGUdIBX0FVX3lxTFB2T0VxVDAtYTdQUjM3Y21kdWhWQ0ZnSlpVMkw1WUtvQkw3bXlKb2xWZ1luQmhWRkhPQ0RhMU55cE9zSU5ZT2dxSDRKLTVjRE0tNWdxQ2txS1BDM25LZ2RF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cd132ce08a90",
+      "title": "欣興、景碩、南電 2026年市值增近兆元 | 集中市場 | 證券",
+      "summary": "欣興、景碩、南電 2026年市值增近兆元 | 集中市場 | 證券 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 00:19",
+      "isNew": true,
+      "tickers": [
+        "3037",
+        "3189",
+        "8046"
+      ],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZ0I0eVJmY1dEWThuQUFrNUtJZkFEY0VBVDRhbVVzd1Y1RDYzUlRiWFBLVGdmU0FLUlhGUGxYU25heEtYbFBiLW0xVDFHenBBaG9GQ0hzQUZWQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bb753058a4fa",
+      "title": "創意超狂 股價飆升2.2倍",
+      "summary": "創意超狂 股價飆升2.2倍 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 00:18",
+      "isNew": true,
+      "tickers": [
+        "3443"
+      ],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yaUp4bmdJU2NTUGFaVS10VWhJc05sSFJSeEpjSWdnQ01QdUJ6R0tNRVl4bjZtSzhCUS11b0tQWnhlZlVpSHlKeklwc3d3SmJIbkk2YXBMUmhEd9IBX0FVX3lxTE43XzlLNnVFZ01KSW1pRzdwNHhDMmpmVlpNNklnQ3ZXYVV6RC00Y1dUdU1mdTBsbFhJMnhZTlROV1lMdjlSSlVTMGRoVkxOTkFjd1Nlc3c2V2poSjVNcHVF?oc=5"
         }
       ]
     },
@@ -43,7 +179,7 @@
       "summary": "【PRIME盤前判讀 1216】核心PPI高於預期，AI需求未退、升息預期升溫｜豐雲學堂 2026 年 12 月 永豐金證券",
       "topic": "AI／半導體",
       "time": "2027-01-01 00:16",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -59,7 +195,7 @@
       "summary": "Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 永豐金證券",
       "topic": "光通訊／衛星／機器人",
       "time": "2027-01-01 00:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -75,7 +211,7 @@
       "summary": "【PRIME本週焦點1130-1204】台股重返4萬能站穩嗎？三場科技活動登場｜豐雲學堂2026 年 12 月 永豐金證券",
       "topic": "台股盤勢",
       "time": "2027-01-01 00:14",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -86,18 +222,18 @@
       ]
     },
     {
-      "id": "b15bb109237c",
-      "title": "【PRIME本週焦點 1228-0101】聖誕行情缺席，AI 出口法案簽署倒數｜豐雲學堂 2026 年 12 月",
-      "summary": "【PRIME本週焦點 1228-0101】聖誕行情缺席，AI 出口法案簽署倒數｜豐雲學堂 2026 年 12 月 永豐金證券",
+      "id": "c16a28b82549",
+      "title": "AI伺服器需求旺！大綜訂單看到2027年底 已洽談2028年需求",
+      "summary": "AI伺服器需求旺！大綜訂單看到2027年底 已洽談2028年需求 經濟日報",
       "topic": "AI／半導體",
-      "time": "2027-01-01 00:14",
+      "time": "2027-01-01 00:12",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQZGxoU0RYNnpEMzZtbkVaOWNaQXo4N2loS3UwVXVQUy0zT09mM3U0VkJGc2laSWRUb3BBbk13Yy1aZEJWZng0M1hRemdOTjBENDRSb3dhd2VUX1dwaGotQTVQZkkxMGtiNVYzS0p4UWtqalRCb0RialEtbEJnSFhFcEF3M3dwOWZvY0FBVGhzeDgzblN4MnJ2TWtFd3YyZi0xTzVZOTkyOVdfa0dMUjkyamdRVmNSMmE2b0NSVTFQV0QwbmVjbHBROWVJa0VrdGdCaUN5bzBxOFBwWUFxbjJ2MnRvQjhiWk5pUW45TjdGNmR2Z1Z2MFQ2SkFoV3VicWZuaHotTnVIa3ZOU05INGF6bFQ1b0t2dy1odWJ2V19FMzRBM0U3MFVrM1BLV1ExcGY3eUNwaUJSNlpocVJEcV8zcExrbHJUS2w1RG1tSzBjS3M4OTctOTFjQXVleUV6OTQ0UGphaWx1R0JKRWZSVjF4aU1VVjU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ybEtkbmNTMmZhMXQ5S2xtNlR2MExwWTE5TV9UbzFrdGxTdVdTNnNRNzZ1bkpMNi1PbUgwWC1teHVTLWZZRnNJYXM2R0lZaHRGYlltZFMwYTJvNVRUQ2pR0gFfQVVfeXFMTTJsS2RuY1MyZmExdDlLbG02VHYwTHBZMTlNX1RvMWt0bFN1V1M2c1E3NnVuSkw2LU9tSDBYLW14dVMtZllGc0lhczZHSVlodEZiWW1kUzBhMm81VFRDalE?oc=5"
         }
       ]
     },
@@ -120,28 +256,12 @@
       ]
     },
     {
-      "id": "7f90b1a1c962",
-      "title": "【PRIME產業拆解 1211】AI散熱兩條主線：地面液冷與太空｜豐雲學堂 2026 年 12 月",
-      "summary": "【PRIME產業拆解 1211】AI散熱兩條主線：地面液冷與太空｜豐雲學堂 2026 年 12 月 永豐金證券",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 00:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPR2t6M1VqZFlwYnNEbEhYUlQyaVpRWWpDT1M3M1ljdHJnNGlzYmFnSWtKampQTjZZV0ZuTDBmM3ZIMEo4OXBoVlgtS2ItUEJxOGM4djVrcW00QWJuUmhRT2ZRQ2cxaTVEcEFxaFFOWGxoLWR1TkFCVWtUQThiQVBBRXRCMThfV1FPbDB2cHlBaHZmTWVhMGExNU9jczNDemRMV2oxbTlMczdrVkNQUFEwX2J5ZTM1YTV6R3lrRVdUNGRwN3ZMX0lUbG1YY0wxcFhBWm1sa1R5ZG1qZWtFZ0tQdEEwcE9QS05MWlczSVM0UU53QWFNRGFiXzBiUE5WcWFWUjNWMTdOVmtpZmpDd1BvRExJUFc4NG9qYlItZGhNNDh3andRRGlvNzM5VXc4SW9iVEFBTUQ4LXJjbTlsUURpTkItdHR3dmRWT0RfQktSWkZUT0U1ZmJSNHNyZmhEZ1ByRTNjNjFtMU9wOFE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "9557d97603fa",
       "title": "台北101跨年煙火迎2027 五大章節點亮夜空",
       "summary": "（中央社記者何秀玲台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。",
       "topic": "總經／匯率／加密",
       "time": "2027-01-01 00:09",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -170,12 +290,28 @@
       ]
     },
     {
+      "id": "c7b8dd689b24",
+      "title": "今年5月報稅更省錢！贈與免稅額大增29萬 財部揭9大利多",
+      "summary": "今年5月報稅更省錢！贈與免稅額大增29萬 財部揭9大利多 ETtoday財經雲",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 00:03",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "ETtoday",
+          "category": "ETtoday",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BWUcwUE1WLVAyZ3J6TTNXc1F6QzhveVQzcTEyUFpaYW93NlZzbVJFS0VOMU9oZ3FvMEI2YVRIcUVLQllvUGEzTWtYV0lsUHFU0gFQQVVfeXFMTkFZRzBQTVYtUDJncnpNM1dzUXpDOG95VDNxMTJQWlphb3c2VnNtUkVLRU4xT2hncW8wQjZhVEhxRUtCWW9QYTNNa1hXSWxQcVQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "315d7317551c",
       "title": "領不到錢免驚！ 4銀行整併系統變動一次看",
       "summary": "領不到錢免驚！ 4銀行整併系統變動一次看 ETtoday財經雲",
       "topic": "台股盤勢",
       "time": "2027-01-01 00:02",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -218,28 +354,12 @@
       ]
     },
     {
-      "id": "7a3384af9a53",
-      "title": "【北美智權報419期】AI改寫專利申請版圖，智慧局和企業如何駕馭AI智財浪潮？ | 2027 年 1 月 1 日",
-      "summary": "【北美智權報419期】AI改寫專利申請版圖，智慧局和企業如何駕馭AI智財浪潮？ | 2027 年 1 月 1 日 北美智權",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 00:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Sa2w4T0JWSXFNejk3Z0RnMmp6alVzN2JfSkdvMHJlWDhrS2tZMWxXZHJPeFlOVmV2cU9SR0ZKNEpMZkhMMTN5bw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "31719cdb3770",
       "title": "安葆搶市 將設合資公司",
       "summary": "安葆搶市 將設合資公司 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 23:55",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -271,7 +391,7 @@
       "summary": "面板雙虎2026年股價先盛後衰 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 23:27",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -287,7 +407,7 @@
       "summary": "智邦誤植危機解除 股價登漲停 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 23:26",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2345"
       ],
@@ -312,6 +432,11 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNFM1T2xCT1NBbDFIbkNYOTBTenNVaGdLbUZGX20xYVNuc0ItOE0yWkZ1OEFxQXNKbFRmdl92ck5qTzEwalpnM1NqeWpac1phTDFXR1ZYREN6d9IBX0FVX3lxTE80TWpjVDhSVmxMbWFKa09OOG1mdllfbHZhTThndkkxVVpkR3lUcEVwS1A1clptTHFpOVBicTV4RnNKVEtxMDFkTEVwRnI5XzJYdzFENV9Fa3hlQ1VNSnM0?oc=5"
+        },
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80TWpjVDhSVmxMbWFKa09OOG1mdllfbHZhTThndkkxVVpkR3lUcEVwS1A1clptTHFpOVBicTV4RnNKVEtxMDFkTEVwRnI5XzJYdzFENV9Fa3hlQ1VNSnM00gFfQVVfeXFMTzRNamNUOFJWbExtYUprT044bWZ2WV9sdmFNOGd2STFVWmRHeVRwRXBLUDVyWm1McWk5UGJxNXhGc0pUS3EwMWRMRXBGcjlfMlh3MUQ1X0VreGVDVU1KczQ?oc=5"
         }
       ]
     },
@@ -321,7 +446,7 @@
       "summary": "南亞科砸10億 屏東獵地 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 23:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "1303"
       ],
@@ -339,7 +464,7 @@
       "summary": "新聞 歲末年終，面對AI自主化攻擊及AI輔助攻擊帶來日益嚴峻的資安威脅，多國金融業採取預防性停機措施，不只 日本多家銀行 宣布暫停網路銀行服務，馬來西亞在全國資安威脅等級調升之際，至少已有馬來亞銀行（Maybank）等6家銀行曾暫停個人網頁版網路銀行服務，包括聯昌銀行（CIMB）在內的多家銀行也採取縮短數位金融服務時間、限制境外存取或調降交易限額等措施，當地金融及支付業者更共同針對特定支付服務實施交易限額，以降低資金遭盜轉的風險。 面對…",
       "topic": "資安",
       "time": "2026-12-31 23:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -355,7 +480,7 @@
       "summary": "盤中速報 - Worldcoin大跌8.39%，報0.23美元 鉅亨網",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 23:20",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -424,7 +549,7 @@
       "summary": "直得發威 躍 SpaceX 鏈 光通訊對位系統供貨歐洲大廠 經濟日報",
       "topic": "光通訊／衛星／機器人",
       "time": "2026-12-31 23:09",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -522,22 +647,6 @@
       ]
     },
     {
-      "id": "5918300c7cbd",
-      "title": "八成企業因資安疑慮卡關 AI 代理權限過大成防護漏洞",
-      "summary": "八成企業因資安疑慮卡關 AI 代理權限過大成防護漏洞 Yahoo股市",
-      "topic": "資安",
-      "time": "2026-12-31 22:04",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPbHhzdlp6SnRYX2JaZkVBTjQwS284NndiRndMTEJRLU1qMjhpWEdvNUwxUWJvdUFYWjNxX3VXZ21saU5HMktGRlkyVEQ0V2tINGZGQWFJNjdwSzZ0ZEZNakZHdzBpMkZFT1FhZ3hQWEgtS3BlQ3BFTnU1OE15dXcxamdzSjFwanVxY09acTd4d01HMXd4N05Gc3RhWTNoanNWNVdXdGxBS3hGemh6N1pEU09rQmQtU1Z4UElPZWtVTDJXSDVtZUZua0tvWWxIWFZrUGdSMl9yQjVUU0NuQzF0SFptMVBaTW1QaFZnT1NCNTJ6eFF4RUx4QkFzOEJrVjJXLVQzcGczdWNQZGxRTTQwVVdLR2ZlUjhVUFdUckdVbXN6NTRDc2M4YThwYzlGSVpvY0tHZEc0SlJ3eGp0Q1lKZWdXYzktTGlqMnNnZ3ZuOTZ3dHdMaTBrZ0gzWnZ1ZlVwUk5uaW9jai0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d522eacfdd8a",
       "title": "威力彩第115105期 頭獎槓龜",
       "summary": "（中央社台北31日電）威力彩第115105期今晚開獎，第一區中獎號碼為30、32、02、34、21、33，第二區中獎號碼08。派彩結果，頭獎槓龜。",
@@ -564,7 +673,7 @@
       "summary": "防堵AI代理越權犯錯 資安大廠傳2.5億美元收購PlainID Yahoo股市",
       "topic": "資安",
       "time": "2026-12-31 21:59",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -633,22 +742,6 @@
       ]
     },
     {
-      "id": "a8a05fb9ca72",
-      "title": "2027年市場三大風險高懸：戰爭、黑客、AI泡沫！",
-      "summary": "2027年市場三大風險高懸：戰爭、黑客、AI泡沫！ 群益期貨",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 21:43",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXFqNHd6eWprQlhhTnc0Ym02UGRpMUp3MHNVVExabi1rX3NZRFBvQ3FZS1Y3UUc3bWxRV1pZWnd3MW1iZHc1TlZYOEtCa0NjT3Q0OWhNWG5SUFQ1SUs3QXBKS0tEWG1sdXNDbEJ4LVJHNXJHYVlDN0J2djRBcFlvWjhqSTRfU2hDR253NndYZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6ccc9f919d39",
       "title": "科技巨頭看好 2027 年 AI 全面爆發 巨額支出與現實落差浮現",
       "summary": "科技巨頭看好 2027 年 AI 全面爆發 巨額支出與現實落差浮現 Yahoo股市",
@@ -681,6 +774,22 @@
       ]
     },
     {
+      "id": "48e8a7704b4d",
+      "title": "AI搶走科技業工作？2026年職缺不減反增19% 硬體工程師需求翻倍",
+      "summary": "AI搶走科技業工作？2026年職缺不減反增19% 硬體工程師需求翻倍 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 21:35",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VeFNQRllCRW00SldQeU14RmtrVVM5ZHRhNU9ZR0JuXzc4NXVRbE1ZakM2MjFGelk2ODB3NFZ5M3RwMEZmYzNkT2p4MVBxdkU?oc=5"
+        }
+      ]
+    },
+    {
       "id": "30f17a1018e1",
       "title": "台指期夜盤封關前力拚39K？上半場竟由紅翻黑",
       "summary": "台指期夜盤封關前力拚39K？上半場竟由紅翻黑 經濟日報",
@@ -697,38 +806,6 @@
       ]
     },
     {
-      "id": "8a5e3ec366e0",
-      "title": "印度半導體與AI轉型加速 美光等五座工廠投入商轉",
-      "summary": "印度半導體與AI轉型加速 美光等五座工廠投入商轉 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 21:27",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPV0pqVlpueFJscG53VjRjdWM1RVE4eUZuNGRqN1FDa0NHdE5pYXVvNEJjLVF3RGxyazBMUHByUXM5dmN2bDM3eXZSWTlrUWw3X1NhQklGTVVxdlNTRDBzRWdkaC0wRTNEM0l6Q1NqQy1DZHA2ZlJxUGtUanAxTUFUT2xKN2hLQnZSZFRYNmtjdHR4NWdLQ2x4MW5aSGlES19rRlpKQ3BGN3htc19sSjVsMVFOYXZ2NFZvY09MamE5WWFkRW92ZGdCY0M4eVBYWkI5eEJfN2JTNzdROGZoQ2VTNVo4Vms1dmtxVW1FNm10Qk1CMG04TFBUQnpxalItT0FjQTltNkw1UGNFVVZyLU5uQmR3UWhtN0g1eHF6NkZUNE03OXhILWVTZHhOcU9uS25vZFphZV9lQVduSUx6WE1NZ1pSS0pmQXkwWl80QVJGM29BSnhIR1pyVm9idw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7b9ad6eb2f77",
-      "title": "南韓年出口衝破1兆美元 半導體領軍企業創獲利新高",
-      "summary": "南韓年出口衝破1兆美元 半導體領軍企業創獲利新高 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 21:25",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPYk42MW1lNmtmdGxRVHgxS1FmdGx4SFBERmFWRW1XRGM1UFZUWU1xQWpQUWkwN0U0dk54R244U2wwU2xiSVJoWE5rVklTX2lEbDY0bHBzUzBSRzJoRVVDSWJINk5URVl1WjBpc0phdlk0WXlNeWZLdVJmY2VQbDg5ZzlUaGxqakQyNTVRMFVLdVlkTEFudk05ZHVEazVPZ29qVVBUS3hhZlJ0OGQ0VS1ZajBYMkw4RHllOS1zZ2JKOUFMX0xGLUdzMVJFTGZFNG5LLTFiSzM2UkN4TEZQSzBSMnpSd3ZpaHhTMVNfNEgySUZKNUI2clNHdTRCWXFGMG9DRHRLYU1LNWo5cUs3U05sT3dlSTJxZGFrU2htblA3bGd6aHNwQk5pSjlKVTZPdGFhUFo1cUxhN3B3NWp3ZWllb3Bhbld4S0psRUtjbFVJY3NOd000bXZvU3k2UmduTV8ydWpJNVF3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e59fd0189894",
       "title": "台股11月大跌壽險業連2月虧損 前11月獲利同期次高",
       "summary": "（中央社記者蘇思云台北31日電）台股11月大跌9.05%，拖累壽險業11月稅前虧損新台幣117億元，連2個月虧損，加上股票評價損失影響，連帶影響壽險業11月底淨值降至4兆356億元，單月大減4195億元。不過，受惠今年資本市場表現，壽險業2026年前11月稅前盈餘仍達3294億元，寫史上同期次高。",
@@ -741,27 +818,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612310306.aspx"
-        }
-      ]
-    },
-    {
-      "id": "c85e7d0eca16",
-      "title": "上下震盪！2026年台股38檔違約交割 總額「年增5.4倍」",
-      "summary": "今年台股大熱但又波動劇烈，導致違約交割頻傳，根據統計，2026全年上市櫃共計有38檔證券標的爆出違約交割、金額合計共27.41億元，總計違約交割筆數為57筆，檔數、筆數、...…",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 21:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOQ2FNUVV5MnJveS1hbExNaGhYSlZWb29HUkxDaGhhY0hoQ1VqejVvSGkwUmpsalFvTFZkRlhiOEtZNnIxT3ZoNVlrWTlLMWxnMkp4LUstTGpsem1YWHRPMUFpWDljVExRQVc5c3NmT1psb043c0Z4SzFuREVHbGh5VkR2djNvSHgxeDg4WTc1UXprU3pCekhiRU9KcjI4cm9uWmNJU3VGNzVGbjJYcUdGQXVZV1BTTnl6OUpRNm1qZnZIV0Z0T2ZmaTBIazhXb1d0b1Fsb2xLanJObVpIY1BLNjRtX1BCVWktZF9jZDFXYjZmMlNiYVliMUFjN056cGdrNkJPUG03TlBqV3BJUEJYMGNPR0VBTFVSME5qTDN0Vlp6ZnVmaXJFQzBFSFBxOWdNVEVGWExaZw?oc=5"
-        },
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689304"
         }
       ]
     },
@@ -784,6 +840,22 @@
       ]
     },
     {
+      "id": "9496507a7db6",
+      "title": "台股全年大漲34.08％ 力壓費半、日韓股市僅次波蘭- 證券",
+      "summary": "台股全年大漲34.08％ 力壓費半、日韓股市僅次波蘭- 證券 工商時報",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 20:53",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "工商時報",
+          "category": "工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFeWJSZm9XSV9nYlZGbV83bmZ1WHJFTjlQRnRLYmVkdHdoOW1wRDVneTdiTXhzV1Q4bV9Tb2lWNzFxcTFLUVpoV09IVnZvSkpua0pOUUVjQ1lUTmlmTEhR?oc=5"
+        }
+      ]
+    },
+    {
       "id": "f1a6b2bfedbd",
       "title": "工程師被炒轉行賣茶！她熬過2年零獲利 如今年營收直逼3300萬",
       "summary": "〔財經頻道／綜合報導〕澳洲女工程師韋伯（Mona Webb）遭公司裁員後，轉行創業賣茶，未料頭2年僅能維持損益兩平，一度因經濟上必須依賴丈夫而情緒低落。不過，她靠著走遍澳洲各地參展，逐步打開市場...…",
@@ -796,22 +868,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689320"
-        }
-      ]
-    },
-    {
-      "id": "062d3bcde7ff",
-      "title": "亞太迎七大科技變革 鴻海結盟川崎搶攻 AI 機器人",
-      "summary": "亞太迎七大科技變革 鴻海結盟川崎搶攻 AI 機器人 Yahoo股市",
-      "topic": "光通訊／衛星／機器人",
-      "time": "2026-12-31 20:31",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPU09Tc2syV0hrMEFqRlJsQjh1VmxBeEg4YTB1NXJyQmFqTWp4Sk9teVMzMFRjaHppZXhsT2hLMzRiNEtmaXN0MXpQb0FUQ2RkMG9sYVY1NDFnX2RlbWVEMjBXRlBLNjFpcnVoRzBZRVhnT1MwVFo1Q0FBWGN5RENpSnRLR18tVjVmSTA5OGFDQ3hFcS1Xc3IxNld6SUlTYzFBMmZCdm9va1VRM1Aya0ViS3ZKTTZBbHNGMXZzWjRXY2h6S0hqS1hZdkx1RXI0cm5kUVFQOGtyRGJmSGxrcndqdzc2enkybVNOcFFGX1ZUZGhQdG1Tb1V5d3dKeFZzUE1XaTNBWVl3dzBlc2s1VGlCRXJwMkNYSVhXd0JtYWZyQ1I2dzRmOTNoY2lnMVpPOUNCRjZVV2FYVGhFbTd1aDdDaGdhMTFpUHRLM2tRSmFvM1RNUQ?oc=5"
         }
       ]
     },
@@ -881,6 +937,22 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689301"
+        }
+      ]
+    },
+    {
+      "id": "19bb025acb2b",
+      "title": "2026年台股爆38檔違約交割 總金額年增5倍",
+      "summary": "今年台股大熱但又波動劇烈，導致違約交割頻傳，根據統計，2026全年上市櫃共計有38檔證券標的爆出違約交割、金額合計共27.41億元，總計違約交割筆數為57筆，檔數、筆數、...…",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 19:45",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689304"
         }
       ]
     },
@@ -1033,24 +1105,6 @@
       ]
     },
     {
-      "id": "3b1e5f9556f5",
-      "title": "買0050、台積電太無聊！ 他想找「拚翻倍ETF」網推這檔：外資瘋狂來回掃",
-      "summary": "買0050、台積電太無聊！ 他想找「拚翻倍ETF」網推這檔：外資瘋狂來回掃 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 19:05",
-      "isNew": false,
-      "tickers": [
-        "2330"
-      ],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPejZjaU5QdkxmbVB3R0UtMjh5dmp0MDhjNHFWTHB5ZjluN3B5Mi1kOHpLdlFKa1ZiN2xEM1I2QWxHM2g2Q3Rta3ZlZEhVUmpfWXNnVHBMcHh1czZCRnhFLUZQdkJDaEU5TlpvWG5YZW4wX29PNDNtclNicERwRXZmYk1vMHdfOUpUSGVLd1B0TmtvOWVsVW1TLWtvclQxblkwUmVYVVVoelkzRG8yUmJFN1kzdUoyY1ZYMU1LdkhFU1FfOVIxVTlpZVlIaDZFRlR6M1pUQnl4YlRfcEZvUlQzUk1USHdseUhRTDZQLXZYY1lId21FdWFGbU9sRFdpZXFMNTlDTUhHOFpxWklNUGxVVi1wSlJ2RW1FUlRMX3J0Vzc5b2luRXlJQTJsOGZZWC1zUE9XMTBn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "092ffcf23264",
       "title": "退休炒股老是賠錢？華爾街達人揭「最糟習慣」 很多人天天做",
       "summary": "〔財經頻道／綜合報導〕不少人退休後希望透過股票投資增加財富，卻因有了更多空閒時間，反而整天緊盯股市行情，容易受到短期漲跌影響，陷入追高殺低的惡性循環，可能賠掉老本。2025年9月辭世的《華爾街日...…",
@@ -1161,25 +1215,6 @@
           "media": "中央社科技",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/ait/202612310272.aspx"
-        }
-      ]
-    },
-    {
-      "id": "f1e31eaf6be0",
-      "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
-      "summary": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 18:50",
-      "isNew": false,
-      "tickers": [
-        "2454",
-        "3443"
-      ],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IWHpkS0hVMmY4SF90eGZUa0tmRFZ6RnRDXzhFZGhBRmVEX1psM1V0cU1fbnN3TVp5ZXZWT3NrbG9VZlh1TV9uTm84ZFBTc1k?oc=5"
         }
       ]
     },
@@ -1313,38 +1348,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/aopl/202612310264.aspx"
-        }
-      ]
-    },
-    {
-      "id": "2190b7c94f4b",
-      "title": "台股一度狂飆近5萬又重摔！2027「高手盤」怎麼買？ 專家曝「 核心+衛星」穩健布局",
-      "summary": "台股一度狂飆近5萬又重摔！2027「高手盤」怎麼買？ 專家曝「 核心+衛星」穩健布局 ETtoday財經雲",
-      "topic": "光通訊／衛星／機器人",
-      "time": "2026-12-31 18:24",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lOWV1YnRsUUpvbm9pTEdvOTlnLW5Jak1YdW9la0wwSnAyNUlvS1hmTjlPU1hDZWFRMUFpcWp5RjdSUG1CY1U2cXlGMHJFdnBZTHfSAVBBVV95cUxOMk5sSVNqQjRQNGgwRXp0dnl2U2VJNkpVekVHT3JsVkJnQjdOdUhCU29mVWJNLTh3eHNqMzRjQ0lKUG9nVW5nZU5PTnhCOWZJOA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f424eb324d57",
-      "title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
-      "summary": "新聞 網通設備業者Ubiquiti於12月30日發布 安全公告 ，修補UniFi OS共10項漏洞，其中3項為重大漏洞，CVSS風險評分最高達9.6分。攻擊者在特定條件下可繞過身分驗證存取設備，也可能利用其他漏洞取得敏感資訊，進而竄改外部目錄服務中的使用者帳號。 UniFi OS是Ubiquiti旗下多款網通、儲存及監控設備採用的作業系統，企業可在各據點部署管理設備，也可 自行架設UniFi OS Server ，集中管理多個據點的網路…",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 18:20",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181848"
         }
       ]
     }
