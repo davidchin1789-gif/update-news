@@ -1,14 +1,119 @@
 {
-  "updatedAt": "2026/12/31 22:23:59",
+  "updatedAt": "2026/12/31 23:14:12",
   "count": 80,
   "news": [
+    {
+      "id": "6a1df6e913aa",
+      "title": "美國股市2026年最後交易日 三大指數開盤走低",
+      "summary": "（中央社紐約31日綜合外電報導）由於人工智慧（AI）交易亂流和貨幣政策緊縮的影響，美國股市在2026年最後一個交易日受到拖累，三大指數今天開盤挫跌。",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 22:52",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612310316.aspx"
+        }
+      ]
+    },
+    {
+      "id": "96ec64879dbe",
+      "title": "選系必看？這10個職業人力需求會暴跌 降幅最大竟是「它」",
+      "summary": "〔財經頻道／綜合報導〕AI浪潮正在改寫全球就業版圖，過去被視為就業前景看好的職業，如今也面臨人力需求萎縮的風險。財經資訊網站Visual Capitalist 12月31日引述世界經濟論壇（WE...…",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 22:44",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689400"
+        }
+      ]
+    },
+    {
+      "id": "22d79420d72f",
+      "title": "【即時新聞】日月光投控受惠AI先進封裝需求，2026股價大漲104%市值暴增1.18兆",
+      "summary": "【即時新聞】日月光投控受惠AI先進封裝需求，2026股價大漲104%市值暴增1.18兆 CMoney投資網誌",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 22:42",
+      "isNew": true,
+      "tickers": [
+        "3711"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUsxOHBSUmE3dkh5aXE1cmF0RmExWFhCQnBoVE5FS3U1M3lYdXZnQ2tzcktuTXI2YUFTRDdhTHRRNjRHS2FkTU9QRDJIWGNoQUZoSkl2a1ZhOUppVk03TzdBdUJ6WFpHSDVET2hnMkptR25PTTc3ZzNZUGtTb002bzJzQ1puXzRZOTI4OFF3Uk8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "505e5dbe9a4e",
+      "title": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮",
+      "summary": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 22:22",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPYUxTdUE0Zm1BM0Z3UE9XcXBBN2FoMFJTOThHdkhxcnhVX1hQZ2pnT3NCc2VMUWlrTVJ1QVZZUWYtdHk4aXVsY2FUbnQydmxUTzRrMkFMTnNoRlFqVVNKTmU5QUt0dm5NTWZHUFJPOFNhdHh1WnY3dkNHMnV4RXhuVm80OVRwemRsSFRERlVqSDB0NFdpZHZMdmhIN1ZNUmdISFc4aGpFRERFQmN6Tk9TMG1ZTXZyNUtOZ0tKc2s3enRuUGZPM05nb29sRjJpNVZxcGIxdlpicURGMkdOMmtjM1ZKS0ZjWDZuMHNhSjQwTUFoZ1paYm83UlExMUQwd1hLVDdNZWYzX012ZXdObkRCOE5vY1BCSVhFeDZyaDFudVBwaEhFVFF6UUhGRnRwdUNEbjlRLTVaYmpNYlpVelB1MmhiTU92SlNZT3VxU3RYNi1vczh5N1ZyeTFFX1h0akdmZHVIblMyLWNoWDdNZVp6RWhZQTdZQlM2Z3pxZUlVbnRCUkFzcHI1djFZakFlUFpoUHVIZWd6bkx3bnM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b1053cbb9c8a",
+      "title": "台股封關日焦點出爐！華邦電遭賣壓摜跌仍獲自營商敲進79萬張奪冠「這檔」跨足氫能巴士領域添想像",
+      "summary": "台股封關日焦點出爐！華邦電遭賣壓摜跌仍獲自營商敲進79萬張奪冠「這檔」跨足氫能巴士領域添想像 Yahoo股市",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 22:20",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOVzZmNm90R1IyeTBibG1oSmxiQjVzS1kxY0NyZmVWUVV1SnhRWkRPNHE2bUtNa29hblhJRjBZdGNCRFNUTTc4dElIQ095XzEtSFI4alMxOWRPYU9FX2lKUnlhZ2tvampoOFdQWEFRWldrNURON0JGUkVxYms0WXNEWTh2THA0SzBPZThFZ244OHI5ZnZSUDhLV3JTdEtkX3VDdmRzcHU5N1o3RjE3dDU2M0tmQ01CaFdjYzBOSHV5UnhaUk1QREZubHVoQlBMaGtac1dFclhYMjl5R05uVEVXYzF3X1BwdlRZM2x1WnlVMm9iOWI3YnRod3RUejdYZDEzN1BUQ0hGNHlyRmNHcnNCa0RMcmU5X0c1azV4alZ5NmFmWWdtdVBneVM2Ulk5RVJldlU4cEtybHJqTmY4VUVPa09vX2ZZWlhIZlFJd1BpMHJJREJTT1pLQlBkdFZ4NkRnbkRPV3YzT3VkYzdiMWNyMVY2WGw5eEx3WEZULS1BWDNpNUJhVjVhc0lsZkFqNWEtazQ1MlA0bnVhcDRZSGdJWlJ3Vk9IM2lxZV9FNEtuWFhJVUx2dHdfbWhNMVRlOFJuUkxCbFlaY2Z2b1laMTZ3QkpVdGRaX3NpYjdOaWlTTl8wekpFMWxqNEdNNmc1Zy16NkMyRHFKWl9mWEhrcmliY05PQU5PVGlKTFZ2ZVdqX3hhZWxPRWVlYXlJNGpkdTQ1S3Z1ZGV3bFJwOGUwc2VSZV9hVkw4OHZjdXBxV1lnS1BLMjhrSnBwREtTNXZ4QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "30397003a444",
+      "title": "今彩539第115316期 頭獎1注中獎",
+      "summary": "（中央社台北31日電）今彩539第115316期開獎，中獎號碼20、36、30、14、13；派彩結果，頭獎1注中獎，獎金新台幣800萬元。",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-31 22:08",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612310310.aspx"
+        },
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612310302.aspx"
+        }
+      ]
+    },
     {
       "id": "5918300c7cbd",
       "title": "八成企業因資安疑慮卡關 AI 代理權限過大成防護漏洞",
       "summary": "八成企業因資安疑慮卡關 AI 代理權限過大成防護漏洞 Yahoo股市",
       "topic": "資安",
       "time": "2026-12-31 22:04",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,12 +124,33 @@
       ]
     },
     {
+      "id": "d522eacfdd8a",
+      "title": "威力彩第115105期 頭獎槓龜",
+      "summary": "（中央社台北31日電）威力彩第115105期今晚開獎，第一區中獎號碼為30、32、02、34、21、33，第二區中獎號碼08。派彩結果，頭獎槓龜。",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 22:04",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612310309.aspx"
+        },
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612310303.aspx"
+        }
+      ]
+    },
+    {
       "id": "72b5f1a5fb25",
       "title": "半導體ETF稱霸2026年績效榜 「00891」與「00947」奪冠亞軍",
       "summary": "台北股市今天封關，2026全年寫下驚人漲勢，今年累積漲幅達34.08%；台股ETF表現更猛，攤開2026年度含息績效前10強，半導體ETF全數六檔直接霸榜，其中，中信關鍵...…",
       "topic": "AI／半導體",
       "time": "2026-12-31 21:46",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -45,7 +171,7 @@
       "summary": "俄招募行動濫用 Claude 寫腳本 Anthropic 示警 AI 代理安全風險 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-31 21:44",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -56,12 +182,33 @@
       ]
     },
     {
+      "id": "355d26c5dbcb",
+      "title": "台股封關全年仍大漲34% 2027年推兩項新制",
+      "summary": "（中央社記者蘇思云台北31日電）今天是2026年台股封關日，台股全年大漲9871.67點、漲幅達34.1%。金管會表示，2027年持續推動證券市場精進措施，2027年4月1日違約交割新制上路，盤中零股撮合間隔時間由5秒縮至1秒，整股、零股千元以上股票升降單位由5元調整為1元，則預計2027年7月5日上線。",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 21:43",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tU2x4dnUzVWxGajR0RktpY3ljXzdMdHQwbzBNclZGOEZHWmxpYXFxRmZ1VjRhVXFjZFBIaGpUQnlIVWNPZzBPRlhTc0c4dXJwRGJBbXFkaWJfd9IBX0FVX3lxTE9lOUhWRGdoanRWQjVuR3hrNE1EZkNMeW9KUFZZNy1ySlU1cVVmUUFvTkYxTXRid0RCM2R2V1hvbHNwQnBYTDNqbURWVV9oY0wtNEV1dlgtZl9SR3VBY0pF?oc=5"
+        },
+        {
+          "media": "中央社",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612310286.aspx"
+        }
+      ]
+    },
+    {
       "id": "a44c47576101",
       "title": "美超微晶片走私傳案外案！輝達員工疑遭收買 放水晶片流向中國",
       "summary": "美國《CBS 新聞網》報導，一項由投資人提出，針對美超微（SuperMicro）高層涉嫌走私價值25億美元（新台幣827億元）科技產品的訴訟指出，輝達（Nvidia）1名...…",
       "topic": "AI／半導體",
       "time": "2026-12-31 21:43",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -77,7 +224,7 @@
       "summary": "科技巨頭看好 2027 年 AI 全面爆發 巨額支出與現實落差浮現 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2026-12-31 21:39",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -93,7 +240,7 @@
       "summary": "2026年台股今天封關，根據統計，指數終場以38835.27點作收，全年大漲9871.67點，創下史上最大年度漲點；尤其，加權指數全年漲幅34.08%，已經連續4年漲幅超...…",
       "topic": "台股盤勢",
       "time": "2026-12-31 21:36",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -109,34 +256,18 @@
       ]
     },
     {
-      "id": "2f4f4070980a",
-      "title": "美稀土開發商US Critical Materials擬砸7.5億美元透過SPAC交易上市- 國際",
-      "summary": "美稀土開發商US Critical Materials擬砸7.5億美元透過SPAC交易上市- 國際 工商時報",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-31 21:31",
+      "id": "30f17a1018e1",
+      "title": "台指期夜盤封關前力拚39K？上半場竟由紅翻黑",
+      "summary": "台指期夜盤封關前力拚39K？上半場竟由紅翻黑 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 21:35",
       "isNew": true,
       "tickers": [],
       "sources": [
         {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FMUhoU25uZWtveUJra2JhRG5tbk82SkZrRElveXdzRzhkejlSNkgxWVF1Z1JpXzZXcTlWendhZkZJNU5Ncjc1cnlaYzFoWWxWZ1RSaEZvTWFGYUVpR1ZZ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8a5e3ec366e0",
-      "title": "印度半導體與AI轉型加速 美光等五座工廠投入商轉 - 商傳媒",
-      "summary": "印度半導體與AI轉型加速 美光等五座工廠投入商轉 商傳媒 - SUN MEDIA",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 21:27",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQldJUW5VRFp5TmJPYks3dFg0TDdLR3IyVHNOak5leEJEdDBsYnVvYjlYd0NMd3hnUGI0ZnhqUTRPUlI2czdUa1FVNmNfTEMyS0xiYzdhY3RpTDJselJWdW1oNjVNbEJ3RGNIUnB2dFQ2bHZ0Sk5ldDFHNzE2b1pIa1dsR0VVVndwVm9ral9mR0ZXMV9VNEo3clloT21zOGt6TElGSHZTbVlkOHNIeFlJdklYQ3RrUHpjeFhhYmkzMWVULTlZX1ZDSFNpVk5UOENxUjBzNXF5ZFFHb3I5NE1JUWtYalNPa1ZxVVNoYnlVX0JubEtBWG04WUQ3SGh1S3B6am5xcEg0YThnR2ZtN1R2UG1sa09HejJIaFJaN1FaUHhrVFE5OEhma19IT0dXQ0hXV1RnRU1GWExHN1E1cktIZGhIY1BZZkNOdTljWWQ3aWRPZjl4NkYzZ0xqMGtERWhtR3hRVnpB?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BZkFwRmFaVE5mQWVxV2prTXFsWWtDRXUydFQ2OVl3eVpKOUZzUEMxNHgyb1AxUWtlSkl3VTR0dnFpWWNKVVVkZkE5RUxxNUd6ekVaX1BpcnFEWW_SAWBBVV95cUxPbk4wWXFYSDRHZnMzU2o5QWprbUhnYjFuUkNVTmw2aXpyY3lBcG1tS3I4ekZGRkNjWlY5RV9nQ1lqUlJlN3FpM1BHMU82ZVVKb1NPR09iVVlyYWc1UlI1Q2o?oc=5"
         }
       ]
     },
@@ -146,45 +277,13 @@
       "summary": "（中央社記者蘇思云台北31日電）台股11月大跌9.05%，拖累壽險業11月稅前虧損新台幣117億元，連2個月虧損，加上股票評價損失影響，連帶影響壽險業11月底淨值降至4兆356億元，單月大減4195億元。不過，受惠今年資本市場表現，壽險業2026年前11月稅前盈餘仍達3294億元，寫史上同期次高。",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 21:23",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612310306.aspx"
-        }
-      ]
-    },
-    {
-      "id": "33964247667d",
-      "title": "2026年台股成績單1》亞洲漲幅第一狂飆34.1％！市值突破127兆、企業獲利暴增八成",
-      "summary": "2026年台股成績單1》亞洲漲幅第一狂飆34.1％！市值突破127兆、企業獲利暴增八成 財訊",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 21:10",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UQzhrMTg1bkp4bXpfX0lGUEkwckZzaGhqWXc3Tnl1aXZvdzViejI5SDdMc2NHMFRUdUdpSFFiVXNfRE45ZDhfWThvVWs0dzBfSXJyQjZ0Wk91MERfTjNRNnBXbTNBaGx3SF94MHVfUW5FMkVuaElQRXppRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8182006f73e5",
-      "title": "南非幣2026全年重貶近9％ 寫近5年最大貶幅- 國際",
-      "summary": "南非幣2026全年重貶近9％ 寫近5年最大貶幅- 國際 工商時報",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 21:07",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53UlZQV0R2d09GMUtNREdWWUMxVnJ2X0dXOExKWjdoSFlDc0xiaXExaXZNNlZOd2tiWGNIWVB2SzdxWGxrbmhfZlNrMG9aTFhzQmZUcV9YU0g0V1lTaDRv?oc=5"
         }
       ]
     },
@@ -212,7 +311,7 @@
       "summary": "林修民 半導體看天下》為什麼中國半導體製造技術跟台美越差越遠？ 自由評論網",
       "topic": "AI／半導體",
       "time": "2026-12-31 21:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -255,33 +354,12 @@
       ]
     },
     {
-      "id": "668c14fedae4",
-      "title": "威力彩第115105期開獎",
-      "summary": "（中央社台北31日電）今彩539第115316期開獎，中獎號碼20、36、30、14、13。3星彩中獎號碼890，4星彩中獎號碼7817。",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 20:52",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612310303.aspx"
-        },
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202612310302.aspx"
-        }
-      ]
-    },
-    {
       "id": "55674a80804c",
       "title": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
       "summary": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張 鉅亨網",
       "topic": "AI／半導體",
       "time": "2026-12-31 20:49",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -310,6 +388,22 @@
       ]
     },
     {
+      "id": "062d3bcde7ff",
+      "title": "亞太迎七大科技變革 鴻海結盟川崎搶攻 AI 機器人",
+      "summary": "亞太迎七大科技變革 鴻海結盟川崎搶攻 AI 機器人 Yahoo股市",
+      "topic": "光通訊／衛星／機器人",
+      "time": "2026-12-31 20:31",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPU09Tc2syV0hrMEFqRlJsQjh1VmxBeEg4YTB1NXJyQmFqTWp4Sk9teVMzMFRjaHppZXhsT2hLMzRiNEtmaXN0MXpQb0FUQ2RkMG9sYVY1NDFnX2RlbWVEMjBXRlBLNjFpcnVoRzBZRVhnT1MwVFo1Q0FBWGN5RENpSnRLR18tVjVmSTA5OGFDQ3hFcS1Xc3IxNld6SUlTYzFBMmZCdm9va1VRM1Aya0ViS3ZKTTZBbHNGMXZzWjRXY2h6S0hqS1hZdkx1RXI0cm5kUVFQOGtyRGJmSGxrcndqdzc2enkybVNOcFFGX1ZUZGhQdG1Tb1V5d3dKeFZzUE1XaTNBWVl3dzBlc2s1VGlCRXJwMkNYSVhXd0JtYWZyQ1I2dzRmOTNoY2lnMVpPOUNCRjZVV2FYVGhFbTd1aDdDaGdhMTFpUHRLM2tRSmFvM1RNUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "e2cf7c6bf4f1",
       "title": "神達深化AI業務 卡位日本2029年新規商機",
       "summary": "神達（3706）持續深化AI基礎設施業務，旗下神雲科技攜手日本三菱商事與美國資料中心業者Digital Realty，合資成立的MC Digital Realty（MCD...…",
@@ -331,7 +425,7 @@
       "summary": "今日最夯股／樺漢爆量收紅 土洋對作是為什麼？ | 市場焦點 | 證券 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 20:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -347,7 +441,7 @@
       "summary": "今日最夯股／智邦從美國出口管制名單中除名 股價跳空收漲停 | 市場焦點 | 證券 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 20:30",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2345"
       ],
@@ -381,7 +475,7 @@
       "summary": "今日最夯股／直得開低爆量衝漲停 外資認錯轉買是為什麼？ | 市場焦點 | 證券 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 20:24",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -397,60 +491,12 @@
       ]
     },
     {
-      "id": "a5670665af9b",
-      "title": "央行才鬆綁...3大百億大案逆勢搶市 賈永婕老公也參一腳",
-      "summary": "央行才鬆綁...3大百億大案逆勢搶市 賈永婕老公也參一腳 自由時報",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-31 20:20",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CNjRBcEdDOXJ3NlJrZmV3b0U2OGZXVHJ1SWpBLXViN05hRWdkbHRKamJ1UDRraHVYUW10RzdBbnRiMXR5aXNCWEFTWXpWZ05s?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "dcfd83ef53f0",
-      "title": "台股封關收黑、外資大賣214億！台新新光金逆勢獲敲逾5萬張稱冠「這檔金融」明年現金股利拚2元同入榜",
-      "summary": "台股封關收黑、外資大賣214億！台新新光金逆勢獲敲逾5萬張稱冠「這檔金融」明年現金股利拚2元同入榜 Yahoo股市",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 20:15",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxONDdMMXhIbVF6VkMzeVgyNlhiLXlVQVhYQWoxYy1YbncwVXB1S0tJUU01LTUyNlpBX2tGcEpsME1UdWh3bzZTSTNKTkFxNjUtR2NaQ0pzbVJQeS0wLTFEcy1LV0paa2pLU0pTNTdqeTY5aHhESmxtZ21jdmxlN09hZWJLT09SYWlydmh0ckY4Z1dIeDZxQWNtcmpoRHRHREVCVDRadDlQTk5VMDNuVzVNZmpOTnNpYUo3d3V4aXlmRlFLREJLRC1iWWd4LVFfR3F4emxuX2FadkkybXVOM1Y2TDBCNDZ6a2FzT1pEc1h1Q2JWaWZFelV5aXh0QzhoLUVObmVNdElrRUEyUkdIRDhIbVdUb2swZWdvNHpBblhzaklDWFJIOWZHM1hDcWMza0V4MnBJaF9Gcmo2SGRWVU14WHpVYVhTSV9lX3lfUWNpZHJ5LTdKMDMxOFZEaHFfRWV5aHlINXB2bzQtcHpnc1BoWFUwVGZJNThKOWh5eTViR3JJT2g5UlVab1JFM2RKZDIzUnM5ZlM1ZGQ1YWtWN0pfUTd0bzBtY1k2WVJwcmxiZHZVQjBURDk5dnF4SHdpQzFHY2E5SnB5emc3bENtRFNaM0ZoMUczQmVWeUtybm9yU0JoR0JiSDJ5V3hfVUxWUDh3YVJUbzQwdnBVZGl2Ynp0ekhpOWhRNEYweFoyaW5vcG5FM0tFNDFaWjM3TElybUhYMFY3ZFhKMU9DQjZvVklva1ZmckRvT2FEM0ZLVDl3WWF3VDk1S0hB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fafafc3c3a0b",
-      "title": "再生醫療雙法上路滿1年！向榮率先申請藥證 3家生技廠蓄勢跟進",
-      "summary": "再生醫療雙法上路滿1年！向榮率先申請藥證 3家生技廠蓄勢跟進 經濟日報",
-      "topic": "生醫藥品",
-      "time": "2026-12-31 20:12",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93bXNJRG5Rc29pa3dJbkxuX1o1LWdZOTlwWlhyRy0yRWlZclNTbFVwNjgweHB6eHZVSUhoQWc2ODNyVmlfbFV0dXFQUUNJRmxpbWdERm9TQUJOZ9IBX0FVX3lxTE4zVWdsU1U3b2pUYXNVWVdHSmJCWGxtQllhYnZlYmszTTgwb0Y4dkZyejlsbkJXUm16aHdIRW1fdFVWSDM3SW1NRWd2WHlhUmFDNDY1dFhHZV8yUGt6MFlr?oc=5"
-        }
-      ]
-    },
-    {
       "id": "242f5aab2161",
       "title": "17家券商前10月增資744億元 歷年同期新高",
       "summary": "（中央社記者蘇思云台北31日電）金管會今天表示，近年台灣資本市場熱絡，證券商業務規模也隨之成長，金管會持續鼓勵券商透過現金增資與盈餘轉增資擴大資本規模，統計17家券商2026年前10月增資合計達新台幣744億元，創歷年同期新高。",
       "topic": "總經／匯率／加密",
       "time": "2026-12-31 20:08",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -498,18 +544,20 @@
       ]
     },
     {
-      "id": "2e1396dddc89",
-      "title": "王文洋砸400億卡位AI伺服器材料鏈 父女身價衝4150億",
-      "summary": "王文洋砸400億卡位AI伺服器材料鏈 父女身價衝4150億 工商時報",
+      "id": "7ff8d89cfde3",
+      "title": "特斯拉、OpenAI 都要蓋晶圓廠 台積電的角色與定位怎麼演變？ | 產業熱點 | 產業",
+      "summary": "特斯拉、OpenAI 都要蓋晶圓廠 台積電的角色與定位怎麼演變？ | 產業熱點 | 產業 經濟日報",
       "topic": "AI／半導體",
-      "time": "2026-12-31 19:47",
+      "time": "2026-12-31 19:49",
       "isNew": true,
-      "tickers": [],
+      "tickers": [
+        "2330"
+      ],
       "sources": [
         {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEaWg0Nk4xZmM2NDQ3LVRGaXg3RUNrSEFrR21JaERFTDZVbUJfUWFseXNnU3NvY2lCSF9lOHlIT0ZIbTNpMDNyUmRCbDFmMUoyNDJEa0F0U0pwdENrZFlV?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14SHpyc0lwdlk2NHNzVWpWSFJ0Z1ZUb0ExVGhsa2YyYmxFMHFzekVaQ2FkVGRMN1IwYlN5MFhJVG0xTV9lREJadmh4T3FKM3hVZ2tSZE5hU2VLUQ?oc=5"
         }
       ]
     },
@@ -535,7 +583,7 @@
       "summary": "台股2026封關日下跌收38835點 分析師估明年「瘋牛轉慢牛」 公視新聞",
       "topic": "台股盤勢",
       "time": "2026-12-31 19:40",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -583,7 +631,7 @@
       "summary": "證交所推動2027年制度精進 聚焦企業價值提升、永續發展及創新板改革 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 19:34",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -608,22 +656,6 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612310287.aspx"
-        }
-      ]
-    },
-    {
-      "id": "6f2f4aa8a997",
-      "title": "台股封關全年大漲34% 金管會2027年推3項新制",
-      "summary": "（中央社記者蘇思云台北31日電）今天是2026年台股封關日，台股全年大漲9871.67點、漲幅達34.1%。金管會表示，2027年持續推動證券市場精進措施，2027年4月1日違約交割新制上路，盤中零股撮合間隔時間由5秒縮至1秒，整股、零股千元以上股票升降單位由5元調整為1元，則預計2027年7月5日上線。",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 19:33",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612310286.aspx"
         }
       ]
     },
@@ -665,7 +697,7 @@
       "summary": "Palo Alto Networks 股價創新高，麥可·貝瑞空單慘遭套牢 BigGo 財經",
       "topic": "台股盤勢",
       "time": "2026-12-31 19:25",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "PANW"
       ],
@@ -731,7 +763,7 @@
       "summary": "「台北最大新年籤」現身101 台灣創新板巨型光雕秀元旦登場 經濟日報",
       "topic": "台股盤勢",
       "time": "2026-12-31 19:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -793,6 +825,24 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689249"
+        }
+      ]
+    },
+    {
+      "id": "12e203ac1587",
+      "title": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心",
+      "summary": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 18:54",
+      "isNew": true,
+      "tickers": [
+        "2303"
+      ],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PSDg5WlRjVndMU0ZubXhDY0FROVl1TG9VTXR0ck5IUDdGbmV5RE4ydXhlUnhaTm0tOUxMVWlWaHlORkFEY3BaRkhKYWZrNXM?oc=5"
         }
       ]
     },
@@ -861,6 +911,30 @@
       ]
     },
     {
+      "id": "f1e31eaf6be0",
+      "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
+      "summary": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2026-12-31 18:50",
+      "isNew": true,
+      "tickers": [
+        "2454",
+        "3443"
+      ],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IWHpkS0hVMmY4SF90eGZUa0tmRFZ6RnRDXzhFZGhBRmVEX1psM1V0cU1fbnN3TVp5ZXZWT3NrbG9VZlh1TV9uTm84ZFBTc1k?oc=5"
+        },
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM3V1V3V1OThIWHc5LUZpV1MzVmtPUnV6RmYzZDNYM1ZFS0ZLc0txeDhBMlZXbEVzRkY3RW1kRlhIdE50S0dVbFhCVElLa2ZnUTVvTkdSNEdlaDhYQlZlZWpaaE1LajN1S1NEWFg2QkRORGdNTU5OZ3lqeG9WNE9nb2ZPaDRtbzlCR2ZIeWU0ZF96Vmg3QjVGc2FxZGJxSFAxamRyM0pZS0g2cHY0WGxLNXVSQ2hIUThhbDNIYUxnWlVDLUxHU2ZJdENWMVo0U1QweVRtYzIyZlJuN2ZtdzFHTUNJZ0sxNHVnY3lWSXFrWm1TUzd0Y1BRY3dIbFNiMnVGcHk5bllxUEtXcEx3clE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "5f76c22bd7cb",
       "title": "AI 橫空出世 數位消費版圖出現變化？ | 產業熱點 | 產業",
       "summary": "AI 橫空出世 數位消費版圖出現變化？ | 產業熱點 | 產業 經濟日報",
@@ -873,6 +947,29 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS05VTm9oVnlNSkZnNU1Mc3dGcW1TWklXdkt0WUxlN0xJMkJXYlZ2eVZQWndRZVBNWS03dGFWV3F3M0ZvNnpIRG9iTFpId2w4ZWtaNE9XVzhkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "53a8d2795bd5",
+      "title": "台股封關 載板龍頭欣興2026年市值暴衝居冠、三雄合計增近兆元",
+      "summary": "台股封關 載板龍頭欣興2026年市值暴衝居冠、三雄合計增近兆元 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2026-12-31 18:45",
+      "isNew": true,
+      "tickers": [
+        "3037"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yYlE3WGswQVBhdEp4LVNOOTZBSGE1WFVvd0R5U1pNOU5oTFk3N2hLMDRjSUJaeW9RRnJTdU40SnZhODh0S0c0SDZXZklpSDFU0gFWQVVfeXFMUGs2TjNMdHczUVVKUmdMRm5nekFpU0JqcTRBaTlEUk5iOWFvY3lEX2FCYklxOV9fX2RTNTBMbTJpSzB0N0h3RDBsaGZOZ3VGbk5uaTZUX2c?oc=5"
+        },
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZE5DbTNQMUZfSnFnZDhkekVuV09NX2ZrRUtDOUxKYWViZDR2cVh5N1FoVWFuRVZlMDlSem5ibzlmMFdxQ0c5MnZKeV9wZTJjSjk4NHYzVno3QdIBX0FVX3lxTE9CQmlzT3pqOUQyQk5Ob0xGbVlfbVMzSDZUMjJOZmtLdVRLbTlPcG5fbU9tMHBOZ3BDMDAwbnBfZ2I4UjhTQk1wNkcyZW9WRERaa0U1U2dBMk5RcnVRMkhv?oc=5"
         }
       ]
     },
@@ -892,6 +989,22 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202612310268.aspx"
+        }
+      ]
+    },
+    {
+      "id": "7141a8a05d04",
+      "title": "186萬投資人嗨翻！0056首季配息維持1.72元高水準 年化殖利率15%",
+      "summary": "186萬投資人嗨翻！0056首季配息維持1.72元高水準 年化殖利率15% 鉅亨網",
+      "topic": "總經／匯率／加密",
+      "time": "2026-12-31 18:37",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBId1QydmNFc29BMGlyY0h2SFE2UWFCUmhVaVFsOVd5OHZ5RWdtWDQ5ckxGLS1XNGFaalVxR080Z2JfYnVoUkx2UGJfOVlYRzA?oc=5"
         }
       ]
     },
@@ -962,22 +1075,6 @@
       ]
     },
     {
-      "id": "79c4500394b8",
-      "title": "高盛預測亞馬遜AI營收2028年達1370億美元 超AWS 2025年總和",
-      "summary": "高盛預測亞馬遜AI營收2028年達1370億美元 超AWS 2025年總和 鉅亨網",
-      "topic": "AI／半導體",
-      "time": "2026-12-31 18:30",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zYU9PTUdaRnRPeUtwM0dyc3lRNWZBWUdKVjM4c1VYVjNtXzhtZDJYNHllSFFtNmtiMm5HSFgybUtWWUNpVmJxQVRNZDdmb2c?oc=5"
-        }
-      ]
-    },
-    {
       "id": "332c35dbeec0",
       "title": "傳美國擬再對伊朗動武 國際油價聞訊飆漲逾5%",
       "summary": "（中央社倫敦31日綜合外電報導）美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。",
@@ -1042,22 +1139,6 @@
       ]
     },
     {
-      "id": "49370f9e68e2",
-      "title": "趨勢科技旗下 VicOne：台灣機器人進軍全球市場需全面強化資安韌性",
-      "summary": "趨勢科技旗下 VicOne：台灣機器人進軍全球市場需全面強化資安韌性 經濟日報",
-      "topic": "資安",
-      "time": "2026-12-31 18:13",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtOVE0MVVHd1dVYzlpMExYaDdBOWpidmwwNHBUOUxhRVhKQW9uVXVKaHVoYXpDa3ZzanMyR290bFpSVjlYQXIydVUzMzZGdzZGS3JmdlNSSVlhd9IBX0FVX3lxTE91b05TOXJBb3h6RXpNc1hUUWdkMnBhaVNtVHgzVnh3cEU0NUpjc0lLcDBYV1gycWltNTFSQm1pNVdwaWJvZUJ0Z0NOZVhtaUc3WXdVUjFDVUwwQmhHSEJV?oc=5"
-        }
-      ]
-    },
-    {
       "id": "38b26ea91025",
       "title": "古巴下令美國外交官離境，美軍遠征海上基地艦將為撤離後盾",
       "summary": "美軍 12 月 28 日凌晨空襲古巴哈瓦那港海軍造船廠後，古巴隨即宣布與美國斷交，並要求美國外交人員離境，雖然 […]",
@@ -1088,22 +1169,6 @@
           "media": "Google 資安",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGMjFpQktPMGVTblNaaDFvMEZRaHJOSnJUREJyRGRzRmFmdEZBaEZ5NkpmOWJ3QzRxQTJ1Nm5uV092OFBiTUVxUDJVdlN2Mk9KOEZ6eHdfVWs5OTdzQ1hWLWgySFpldU5wQnVkZ0JEMUIyaFhQOHEw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0a62f93a881d",
-      "title": "鉅亨速報 - Factset 最新調查：頎邦(6147-TW)目標價調降至270元，幅度約10%",
-      "summary": "鉅亨速報 - Factset 最新調查：頎邦(6147-TW)目標價調降至270元，幅度約10% 鉅亨網",
-      "topic": "台股盤勢",
-      "time": "2026-12-31 18:10",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93T0JBaXg0RkxxTTdFYjFhSE5nel8tbFNFQ192NW1nMHJJOWJPalRxbHB3X1BsT3NtRFJZTzF3VE9KMnZZQ05vRWp5enFFMTg?oc=5"
         }
       ]
     },
@@ -1268,22 +1333,6 @@
       ]
     },
     {
-      "id": "cb44f2663326",
-      "title": "台股2026年前30大飆股不只AI 生技資安擺尾出線",
-      "summary": "（中央社記者江明晏台北31日電）2026年台股在AI浪潮下高潮迭起，台新投顧統計今年前30大飆股，冠西電以583%漲幅居冠，聯友金屬漲531%居次。法人指出，飆股題材仍以AI為主軸，但資金向中小型股擴散，包括光通訊、PCB材料、稀有金屬、資安、生技、機器人等題材吸引資金推升股價。",
-      "topic": "資安",
-      "time": "2026-12-31 17:56",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612310254.aspx"
-        }
-      ]
-    },
-    {
       "id": "fd68c22e8516",
       "title": "台股2檔「抓去關」新名單 明年1／4起處置到1／8",
       "summary": "台股2檔「抓去關」新名單 明年1／4起處置到1／8 ETtoday財經雲",
@@ -1296,22 +1345,6 @@
           "media": "ETtoday",
           "category": "ETtoday",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83YUtlUmlLTGlFUTdETmhFLUdQRGk0U1IzLTBadE5YUS0yVElPc09pa0RCaGpaNnlqcEp0QkZYa3RSRXk2VHhIbWt3enNteDZqZGfSAVBBVV95cUxQa3BCVTQ4bGFVVkx5SzRMWk9VeUVIZ0VvYzVDajBudWt5RU15LUFMRkpsM3F5emJBQkg1MWVxa1czVnRxcDdaNDUwV01YOTJDdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6be8b7085704",
-      "title": "新台幣封關價33.088元寫23年新低 全年重貶1.65元",
-      "summary": "（中央社記者潘姿羽台北31日電）2026年新台幣匯市正式封關，由於股市陰霾未散，外資持續匯出，新台幣匯價摜破33元整數大關後，遲遲無法收復失土，今天收盤收33.088元，貶3.8分，創下23年最低封關價。全年重貶1.65元，不只將去年升值的1.343元全數吐光，也是近5年來第4度收黑。",
-      "topic": "總經／匯率／加密",
-      "time": "2026-12-31 17:51",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202612310252.aspx"
         }
       ]
     },
