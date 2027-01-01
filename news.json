@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027/01/02 04:28:26",
+  "updatedAt": "2027/01/02 05:08:43",
   "count": 80,
   "news": [
     {
@@ -8,7 +8,7 @@
       "summary": "AI毀滅人類擔憂成真？矽谷末日論跨入主流政壇引爆監管戰 商傳媒 - SUN MEDIA",
       "topic": "AI／半導體",
       "time": "2027-01-02 03:48",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -24,7 +24,7 @@
       "summary": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球 UDN",
       "topic": "資安",
       "time": "2027-01-02 03:45",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -37,16 +37,16 @@
     {
       "id": "b599827c9930",
       "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
-      "summary": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K udn",
+      "summary": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K 經濟日報",
       "topic": "台股盤勢",
       "time": "2027-01-02 03:29",
       "isNew": false,
       "tickers": [],
       "sources": [
         {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Rnl6Snc1VkZLaGh6YmdvTnpuWHRMazJCdUZYSk9TdWF6d09Jazhva20wUUtvNUF0N19WOWNjUjgzbXFBX213bGw0bWZ4cDA40gFWQVVfeXFMTlhTQ3JLQklvV1lWTjJJamRVX1hGQUthX0hvX0o1anltZFN0Zmc1MVp2Y2tLMDVSSjNCSEc1aVhqUnNuN1NjLWhUa19SdW83aTZwOTlFSnc?oc=5"
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWjFaUXJKS3d2TlBYMDlhUWZ3M29qa0x0Vk1EQTVhUEUxaDY0RmdQRXUzMFVnQkNEdzRQcWludTVzdjR4Z29RdTNIWDJ3dl9ocnRhZ2R6ZHJ5d9IBX0FVX3lxTE1VbmUtMjQ5S1doOXRMeDI5Wm01NFpvZE54WF9MQk5ZMEFaaDU0emZRT3UwSFR5T1k2ZHROQWhlNFRNNDF2dFU0Z1k2WEpibTR2RWMtVDJuY1RVejluclNV?oc=5"
         }
       ]
     },
@@ -67,12 +67,44 @@
       ]
     },
     {
+      "id": "2f053d25a292",
+      "title": "2,400億股息助攻多頭 28家上市櫃春節封關前發放",
+      "summary": "2,400億股息助攻多頭 28家上市櫃春節封關前發放 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-02 03:23",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95VjQzODlFbm10QkZSLS1ZejZ2TDNmUHljbUVzckp5V1RFVE9heWlKbnVKLWx5TXVocnZCYVpYZm5mQVlYT212VGt2NWd6UWJ0TUFrM09WZ3JuZ9IBX0FVX3lxTE5ndGxPNmVPSmg5dHgtb3RacGU2YjlUbkdKeW83em5KcS13M01sQ25KU21TX1BXX1NOUmpWT0lCeE50dk1CS3NNTV9tWE44akNJZS0xNS1fbmc5NE1rNXU0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f91a99c8d3c6",
+      "title": "前衛外型結合AI系統 賽博汽車掀全球車廠轉型浪潮",
+      "summary": "前衛外型結合AI系統 賽博汽車掀全球車廠轉型浪潮 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2027-01-02 03:10",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQbWJmNjVUb1AxTkh1cGRZTVV6elVxeElyaWpRQmtxUWhOem5EVjdRRTk3S0k2YUNDSkU5QS01N1JzUVFRX2N2MEF4M0tGenVKMWl0SXVfWFZ1Ykc4VEpyb1M2YmZVUnh4dGxnV2liM0Rfbmp3cnJXMDBIZ2NjWXZEUWFWXzZoQXRlYW1Gck1VTFBQSnJLaDBDUHlNb213UHlBYUZLUE1PbUZSQ0s5NzBvLWV2NGpqN1QwNWU3U1hKT1YzYXJYeTZHWjdqWkxiUjl6SFhyUmlmYndZYjdXdDcxWElxVjEzM1JpRHFVY1dRdTRxQzZPT0FIT0xpWkxNbEJyVTM3Ry1wRFJsNnJFaGpvcVZmWEdtdU1iZkd4a2doQ1EtV214UUFvM1pVR2tIbG9oZWZSb2FwY0xBVXJweW9ZWEdVNDRqNU9WLTJOSXlzY2RvbE5XNTUtakYwRQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c72ebef7ccdd",
       "title": "串接遊戲主機與家用伺服器 高效能顯卡分擔轉檔與本機 AI 運算",
       "summary": "串接遊戲主機與家用伺服器 高效能顯卡分擔轉檔與本機 AI 運算 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2027-01-02 03:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -168,7 +200,7 @@
       "summary": "公股銀徵才導入AI輔助面試- 日報 工商時報",
       "topic": "AI／半導體",
       "time": "2027-01-02 03:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -211,27 +243,6 @@
       ]
     },
     {
-      "id": "8079cdae2f37",
-      "title": "公股銀看股市 評估AI疑慮未消散波動恐加劇",
-      "summary": "公股銀看股市 評估 AI 疑慮未消散 波動恐加劇 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2027-01-02 02:12",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QzBuZGdrQkV3TzVmNlktdzd3ZVV4Qm1ndWxEaHU2Mm8tbGxCR2JiUjRWYk15d3BKa2JYZ28tSGNPckxCNzNDZVJ0Ri1uU2VEbGxIaFl30gFWQVVfeXFMTjdDMG5kZ2tCRXdPNWY2WS13N3dlVXhCbWd1bERodTYyby1sbEJHYmJSNFZiTXl3cEprYlhnby1IY09yTEI3M0NlUnRGLW5TZURsbEhoWXc?oc=5"
-        },
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0FwV29SUk1YdzQwX3ZVY2tzdHhGVGlYcjl3R0Q4aW1YSkE3OF96WEl0Y01ic2l0bU5GUzF1TE1laTVsMHUtaG1RaHk5RWhicjZiYzZYMV9uWlZsMDhEd21KOUJFUDdIcDd4bGVtZWtYblJCc2I0Uk5NZUdTOHl2Z3lrQ09TbnpkVGU1Wng4N2vSAV9BVV95cUxQOXFxZGllY05SMDc3UUNoNUQwMEFibHBuSjhmbVBRdWxjREZob0xydlVfTTNyTHA2VkpxTDdJVy1TcjFsZUlYUnBUenIxbk5KdDhmTHRSbmNOa2xrakJSWQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "b68b858213c9",
       "title": "聯準會升息至4.25% AI基建熱潮引發全球金融穩定疑慮 - 商傳媒",
       "summary": "聯準會升息至4.25% AI基建熱潮引發全球金融穩定疑慮 商傳媒 - SUN MEDIA",
@@ -269,6 +280,22 @@
       ]
     },
     {
+      "id": "f8950942ac0c",
+      "title": "陳建仁專訪／AI是機會也是風險 陳建仁：科技與人文須手牽手",
+      "summary": "陳建仁專訪／AI是機會也是風險 陳建仁：科技與人文須手牽手 UDN",
+      "topic": "AI／半導體",
+      "time": "2027-01-02 01:48",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBieXcwV1F6MFdrUWZtYzhzdHZ0U2dUXzBQRjdkSHVIOHFRMVhuYkFoZmdtUkpnaG9jS1dCLUVpWUtwNTJkeGFuNDlMNlcwR2Fw0gFWQVVfeXFMTmYyejdQMEFUOWwwR3BNUFo5N0NPTmZYSzdZazVKSjgwQ3M4MjN1dXRYRXhORFlTS0JmUXo1RjByQ3BiNThxLW5uZDhTQkFLS1BUaG9XQ1E?oc=5"
+        }
+      ]
+    },
+    {
       "id": "66d039fa7b64",
       "title": "1分鐘看世界／瑞士 瑞銀裁員加上AI效應 金融服務業失業率攀高",
       "summary": "1分鐘看世界／瑞士 瑞銀裁員加上AI效應 金融服務業失業率攀高 經濟日報",
@@ -297,6 +324,22 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYmxnU1JzdnE2dzlSVWxja0ZfQ084dU5LODJaRm9wUTZUQVlrMENIZ3RrUElQODZKRzdPRDdnRWh4VXpCQVBfZFEyQVg5b3BHbDZjNEFwUmlxTUEtdmkwQTZLcWtZblNCWm1DR053ZF9yWTkwMzFOTFczSFd6ZWxQSnE0SVMzcEtpM3lTSXNFWFFQRThPMm12MURpUlVLaFpYemJpVE1pUW16bk4weTdKSlhNbjNOeEkxdklHX25PSlZpRFRvbHhRWEt3c1ExNWVvVUNMVkRhenAwTFJrTTFpOTloYWlWOV82aHRoZENTSGdlcXVrVHk1ak1PRGdoVE02VHEwdTBXZHltVzduZWRhMmRpVnFfZjhqYjBSTU1QejBhcF9mM2ZmNFlNX0pOcExVcm96a18wRUFEeFg0aGdHU3pvX2xQUXZKYmtKSjZTc2hYSFo1T3Y0V20zMm1iT1hy?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8079cdae2f37",
+      "title": "公股銀看股市 評估 AI 疑慮未消散 波動恐加劇",
+      "summary": "公股銀看股市 評估 AI 疑慮未消散 波動恐加劇 經濟日報",
+      "topic": "AI／半導體",
+      "time": "2027-01-02 01:05",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0FwV29SUk1YdzQwX3ZVY2tzdHhGVGlYcjl3R0Q4aW1YSkE3OF96WEl0Y01ic2l0bU5GUzF1TE1laTVsMHUtaG1RaHk5RWhicjZiYzZYMV9uWlZsMDhEd21KOUJFUDdIcDd4bGVtZWtYblJCc2I0Uk5NZUdTOHl2Z3lrQ09TbnpkVGU1Wng4N2vSAV9BVV95cUxQOXFxZGllY05SMDc3UUNoNUQwMEFibHBuSjhmbVBRdWxjREZob0xydlVfTTNyTHA2VkpxTDdJVy1TcjFsZUlYUnBUenIxbk5KdDhmTHRSbmNOa2xrakJSWQ?oc=5"
         }
       ]
     },
@@ -566,7 +609,7 @@
       "summary": "投信新十誡若沒修法 類獨董恐成無牙老虎 經濟日報",
       "topic": "台股盤勢",
       "time": "2027-01-01 22:16",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -649,22 +692,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689998"
-        }
-      ]
-    },
-    {
-      "id": "f763bab9c65f",
-      "title": "個人 AI 代理接管個資與金流 華爾街多家大行封殺未審核工具",
-      "summary": "個人 AI 代理接管個資與金流 華爾街多家大行封殺未審核工具 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 22:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPbkdUWHRKdzRZZkJnXzdHczZtS2VqQ3VKU21COGNkUmRMVU1qNUpUME1uMHdNVnFKOHV3bXd2cWxLX2s0R0JDcUxuN1llZDkwS2lwQi1JRUZqMVBBVXJsbWtIbjgzVFp1YjlLbmFtdEg4WmhUSW1oZE5kMGdVaXAyQ3FndHd6RmozdWtDd2hwcHlnVktpRm1pQzNZOG4yTVpPTUVrX21OMWFFMTRqMVpGdjZoVlJESU55RVNzd3F0TndMWTFDcXFzaUdkR084ZXVIT00wQ25qS3E5Z3FKWHpvaXVXaktSZnFqQUVXQ1pTSTNFcmFjaHJtTk9yM3BHT3htVHRDaDlpUS1EM21pNk5qUWF4ak4ybEU5YzZ3UjA1TnpuTk96Sl9MNW83ZG5ncUNyVkt0bHBtQ2xlVTZxb182b1hNZElITXpGbXpHWjdNYkRtNG90dkQ3cGVlYjZXS2tlV3NtdGNRWjQwUUl2VGVpSHRLNHJDT1RjRVJiNjlkWnVUUmQyaHlVbk55eE5KUQ?oc=5"
         }
       ]
     },
@@ -944,6 +971,24 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCamVVNmxHQUVVemVaM3RXQXIyS3hEUWlTdE5IY2h1LXVycHZzRDVhcjU4WFdfRmpOUURLb295b3h4ZlQ3WTZWU0dERGRab0k?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e15c851981c",
+      "title": "輝達砸重金搶AI載板！傳本月簽下9兆韓元大單 景碩專用產線投產時程也曝光",
+      "summary": "輝達砸重金搶AI載板！傳本月簽下9兆韓元大單 景碩專用產線投產時程也曝光 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 19:10",
+      "isNew": false,
+      "tickers": [
+        "3189"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPcWVwMEZQSE9OY2VtbE1EN3ZlUmd3SFhmTGgxOV9wd1k3R1RaazlMZ0FxYkQzbHB1NDhoTGNkVXVEeWZBVE5OWXlQbXMtaWMxQ0JwaE4yS2ozQjZ2Ql9TaEZtd1JoTU1WNF9pUHNVb09FZkhpS0dJenRGem05OF8ybDY2ZjNHbURlY3A5WWJPZFhYaHhZVEdjLWotdUNVNktQM2VmQmxQOG1kT0otUm5LRnFuSnRxdnU3VFI0YUFJbFRoMHp6UzM0WVJVVGwtMGlweC1aTy1meGQ5MDZuX3FzeUx6SEtEbGFZNndGdzdkN3YwNm9EUTZxLXFNN21uM183Mlk4YmxSSHE2RmpGVG8ycUlnc0pIT3dYeEJ5U25zTWlGdW9JdXc2UnkzTjdGaDR3Yi1TZTVFVkdhX1dyZEJiRmJQS2NYREpFYUhrV1IzbHhKU25uZFpnd3g2NkJvcWIyQl9lT0JDcldoU3ZIelgyajBkSnJCQ19jQkV0UmtZd3VldWJoRWl1aEZkQUVQOWNIS1lPV1pfQW5McFZ1cTNNNzNyd2xWVmVlOE50SHJXV1RKSU5OaDRZXzNlOUdvRk5iRHdzSlVqeUY0UTVHNTBvMDRjTFdyUQ?oc=5"
         }
       ]
     },
@@ -1283,59 +1328,6 @@
           "media": "經濟日報",
           "category": "經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12ZTViTW50dWQ3UmRxemdkdG1INWU3Mnc5WEpQVXUyeDQweEdJN0hDQzdCQ0kyU1kteXY1aWFlcnBsNjlENFBDTTN5SHVfM1lqbHB5T1RjM05Ud9IBX0FVX3lxTFBqTHI0MlFSZHZuQ0tBUjVTVFdkbnotZTlzd1hreTIyNmZVX3pOWEIyOWtXVHJwTHRiX184UXQ5Y0FkejZRM1JpaWFteG8yYzBVaDJzTU5XZkt4dVZ2NmZJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e9be02712591",
-      "title": "陸股進行築底等待利多催化上漲- 兩岸",
-      "summary": "陸股進行築底等待利多催化上漲- 兩岸 工商時報",
-      "topic": "台股盤勢",
-      "time": "2027-01-01 16:26",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "工商時報",
-          "category": "工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UE1fRGN2MklVQW9qZkNkcFVjN3FMb1p2Mk9oczYwRFlyTm5sTEFIay0xWkJFT3FSYlNRTlB2QkhDanVWLUVILWJRNTliY1NReWJ4UTNIY0JHZk04cDZR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "482560d428f5",
-      "title": "中油1月桶裝瓦斯價格不調整 去年累計吸收逾184億元",
-      "summary": "（中央社記者曾筠庭台北1日電）台灣中油公司今天宣布，自明天凌晨零時起，1月液化石油氣（桶裝瓦斯）、工業用丙烷、丁烷、混合丙丁烷及車用液化石油氣價格皆不調整，價差由中油自行吸收。中油115年液化石油氣產品累計吸收金額預估逾新台幣184億元。",
-      "topic": "總經／匯率／加密",
-      "time": "2027-01-01 16:25",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/ahel/202701010158.aspx"
-        },
-        {
-          "media": "經濟日報",
-          "category": "經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SU0kxMFFpMVBwTHdqaENfT0YyV0k0Y1B4T0JrWmZGWUxydktIRkNzNGYxZnMtQXltR3dOUk9KRmppVzJHOVFFRHI4alNMenYxRjlzSnVYMVIwZ9IBX0FVX3lxTFAxSmZlOEhVemxBOGlhcndrMWRxaXB0UFY2amx6dFdSZC01V3ZuaktvT29OSllMX0l1RmlkRTNZcy1HM01qMXppaW1GQlpxRTNjSjVnMlJuNk9fVWZlSi13?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8d588d3cd5ef",
-      "title": "UNIQLO竟開在醫院裡！全日本僅2間 觀光客也來逛的原因「令你想不到」",
-      "summary": "〔財經頻道／綜合報導〕日本服飾品牌優衣庫（UNIQLO）的門市通常設在購物中心或商業區，但日本千葉縣鴨川市卻有一家是開在醫院院區內的特殊門市。日媒指出，目前全日本僅有2家UNIQLO門市設於醫院...…",
-      "topic": "台股盤勢",
-      "time": "2027-01-01 16:17",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "自由財經",
-          "category": "自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689840"
         }
       ]
     }
