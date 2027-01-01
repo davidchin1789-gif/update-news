@@ -1,14 +1,128 @@
 {
-  "updatedAt": "2027/01/01 23:15:38",
+  "updatedAt": "2027/01/02 00:12:15",
   "count": 80,
   "news": [
+    {
+      "id": "6535ede76c20",
+      "title": "解讀月球 1 億年宇宙檔案，最新模型精準預測超新星「鐵-60」分布",
+      "summary": "夏威夷大學馬諾阿分校（University of Hawaiʻi at Mānoa）研究員 Emily Cos […]",
+      "topic": "AI／半導體",
+      "time": "2027-01-02 00:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "科技新報",
+          "category": "科技新報",
+          "url": "https://technews.tw/2027/01/02/lunar-soil-preserves-supernova-records-80-million-years/"
+        }
+      ]
+    },
+    {
+      "id": "bff456200288",
+      "title": "企業生日快樂／宏致數據電力產品 強攻 AI 伺服器",
+      "summary": "企業生日快樂／宏致數據電力產品 強攻 AI 伺服器 經濟日報",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 23:55",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tRjNwUExQVnRZdWlMWVlXTXRPS2dZN09KMVZyeVdmVEhsUG5MWnM4emZENzRYT3ZCV1B4YkZZRVB2LXMtOUdMX1JDZUpwZHl1ZUhlTUlUY3gtUdIBX0FVX3lxTE5mbE93YVdSVHJZb1ZLR1FTMTVydVZTcFRkNmNEVmNZZXNxbEJoYWlxSjZaS0wwTFMzcXo5b0lud1E5WENWZTUwcXZERU40RGZzUzVndVRsU0o4NXF0c3A4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9d3286955184",
+      "title": "Steam逾50萬則評論分析 生成式AI遊戲好評率落後傳統技術近18個百分點",
+      "summary": "Steam逾50萬則評論分析 生成式AI遊戲好評率落後傳統技術近18個百分點 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 23:32",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOeFlVY1JqTGJHZl9oVGhhT1FBb1RKaGNMZFdDQW55Tmd1Z1RtRmxWd0dPVTIzZmlCeFJWdWFPVllEUTN0dDVrUjVaZ2NaWVBlek1BMFBldnBQZFp6VE5rUXlsbjVmdF94ZmFrZGxrT2NuZXpDNlF6U3YwOXNpZ2phV1B1bXNlZjBzZmFZcjd0SnRaMWFtc0UxTDFxYWd1Ti1NbGdLVk5rQS10WU80S2paNWh4b2YxTGdOZ3prelZDVzJsb2dCR3pmYnhBNzZrUUh5amVORkdCY2NTUFBOSHpBaF9WdGJFVUpOMHFqT1lHeGRFcUFtOWlmOE12YTVrWnNoOERiSW9jRFcyZjNXLTBuUm5iZkNqYkpDbHFEbjZWMEIwX2plajBUM0JhS1NYS21IUHNPek1fN19OT0ZUeU00NnNJVk8zYnFEWWJtMXFJNWZScHp2Qkl4THhvRzY1cmZPQmlueXIzdW9BZGlUZ18wTXRhUmV6akVNcGNBX0ZzM1h2QUtkNVFNc0NHbXJRNzVRLWRFb0Y5ckxMMmJEb3VOdTlfNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fd040e937ce5",
+      "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴",
+      "summary": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 Yahoo股市",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 23:31",
+      "isNew": true,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1f2ade377a3e",
+      "title": "就市論勢／AI鏈、光收發模組 聚焦",
+      "summary": "就市論勢／AI鏈、光收發模組 聚焦 經濟日報",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 23:10",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ualdnT3VwZ1llaVVTVy10ZFRsdTF0NFN3T09aYU5YcGZOYkRoeFV2T0wwVXhkT0RDT0JsQ0hhWWlWTGtaZ3lOVnpvYmFDbGFGQ0tZc2JBMHFaQdIBX0FVX3lxTE1yTVZIeWRSYXVRcXV3ZFhyMmRHa0FxenFsYnlRYVpzU3lINFN2WnZxaWk2TnlFMHZFVUIzSXpoSFpROWdlSTJudnhvTml3Wmd5Q2xNbWJnWXZIZE9maTUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "163398686896",
+      "title": "鐵礦砂行情走跌 鋼廠承壓",
+      "summary": "鐵礦砂行情走跌 鋼廠承壓 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 23:09",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHWmVmLVBfOUpvN2FaeHltV0g1SVo2ZE5VTV9YclRhTzJwUlBzdWx5T3ZqaklmMmt2dHlxczNtcV9zeUswRkVGUmRnZzlTRkxoZURyREpVVmpJZ9IBX0FVX3lxTE10dndEcUF5ZEpYNmtocFlvZXlNZlloN3BYbi1COXAyWGh4UWJGZTVqOFc4TDJlZ29oNmpFZzZQTHZ1QTM1bVh4am1xbDhMY3pMdjJFVllOcms0bkRUbUVB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "830ae154930e",
+      "title": "美中晶片戰升溫！美國新法強鎖AI晶片出口 恐重塑全球半導體版圖",
+      "summary": "美中晶片戰升溫！美國新法強鎖AI晶片出口 恐重塑全球半導體版圖 CMoney投資網誌",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 23:00",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUlqYXNzUTd6ZFBOb3JtRXlBMTlST2s3T3lEdjBKZTQ1Nm5ZWkQ0LTJuajQtamdESVNqdWE2UXQycXQ0WnJGYVhuM0xhaTE5WDB1S1h6YlYzTmt2X194MGxYVE5mREd6eFY5R2NOaWJyNGpHZThYYmtlS3JWYU5NdUdvWEo0bTJuMmZzVlBB?oc=5"
+        }
+      ]
+    },
     {
       "id": "d3bdfa49f080",
       "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場",
       "summary": "《韓國先驅報》（The Korea Herald）1日報導，韓國新世界集團（Shinsegae Group）會長鄭溶鎮（Chung Yong-jin）、台灣電子大廠金寶電子（K...…",
       "topic": "台股盤勢",
       "time": "2027-01-01 22:49",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -19,28 +133,12 @@
       ]
     },
     {
-      "id": "1f734194911f",
-      "title": "勒索軟體受害數暴增四成 AI攻防與量子運算重塑全球資安",
-      "summary": "勒索軟體受害數暴增四成 AI攻防與量子運算重塑全球資安 Yahoo股市",
-      "topic": "資安",
-      "time": "2027-01-01 22:47",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPYUR6VzBwV2JhMU9XQVJvWWVycDVnVTJzR2R6WUtONW9PSDI1aVdWZmUxSmtzdDdyVUY5YjljbHNVbmhtMDZucVNueFl6WXlmMDNTSWd2cTIweHVwWVhWMlh2VDh1bDNjalB3YkhaV2txWmpfWjhYTnE5VUItU0dvVGwtRnJIZW1pMWFkWTVXSHBERGZ4LWVRbl9PMVBYV0NoOEM2azdOUEo1QkhQaFNXUlBCQlNDMGRGRWlTaTBnZmZPcnZvdm1FM3c5RmFuSE5NY0xmbk1PUDNHc3lOTTUzTXNKZERPNmpLQjlkLWwyUm43Yi1GaFJtUDBTVnJ5QkRFQl84azdaSUpxb2NvSHhQT1dRV3ROT0t3WHBJTGtsRFFLMlU5amFTN3R0THlJQ1lZemlWY1g4MnRaVnVmeU5FTXdSaXBKRHNST3M1NVRPcWkxTGwzb3FZOVJqa1ZRR05EV3B2cXhmZ0tid0NpU3lhOWM4VXRYTVdzMHB2Z2VxZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "57fb23b342fa",
       "title": "微軟高層警告2027年恐爆發AI失控事件 呼籲加強監管",
       "summary": "微軟高層警告2027年恐爆發AI失控事件 呼籲加強監管 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2027-01-01 22:36",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -53,16 +151,23 @@
     {
       "id": "8db339cb0900",
       "title": "美紐約州AI管控新法生效 重大安全事件須在72小時內通報",
-      "summary": "美紐約州AI管控新法生效 重大安全事件須在72小時內通報 經濟日報",
+      "summary": "（中央社奧爾巴尼1日綜合外電報導）美國紐約州「負責任人工智慧安全與教育法」今天生效，州長侯可說，前沿AI開發商如今須在重大安全事件發生後72小時內通報，並在發布全新或大改後模型時公布透明度報告。",
       "topic": "AI／半導體",
-      "time": "2027-01-01 22:21",
-      "isNew": true,
-      "tickers": [],
+      "time": "2027-01-01 22:26",
+      "isNew": false,
+      "tickers": [
+        "2455"
+      ],
       "sources": [
         {
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRd051cUVtVE1lN3BjZDVYZkUwWEFNZ3FXTWVVZl9LbkpwaGVjZUtXQ1Vkb0t4US1PUG5KRmZ2VTQ3VXFMTkdvWnlmUzEyV09HS3dCVl9kN0U4UdIBX0FVX3lxTE0zOXczdXhkWXhPeG1ZMWhDNzdyWEtZTDdBS2dxckFfS0FLeW5HSnM2RjFYZXJ2M0RaSHd5ZUNzUW0yZUQtRl9WdGctX1V0YUFoTmlkQ3lKM2NRT0hBQVRF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCZWt5dUpsT210QkFaanRhUmhPV3ZHNWM4NjNNT2lUZkx1WS1lOFJHN2xDU1BxcC1pb1JhcFI2TTdOSkxuY3pJc08tam1KaGt6?oc=5"
+        },
+        {
+          "media": "中央社科技",
+          "category": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202701010222.aspx"
         }
       ]
     },
@@ -72,7 +177,7 @@
       "summary": "美國2026年GDP估增2.4% AI基建助攻企業投資創高 商傳媒 - SUN MEDIA",
       "topic": "AI／半導體",
       "time": "2027-01-01 22:18",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -88,7 +193,7 @@
       "summary": "（中央社台北1日電）今彩539第116001期開獎，中獎號碼38、05、03、19、14。3星彩中獎號碼774，4星彩中獎號碼6998。",
       "topic": "台股盤勢",
       "time": "2027-01-01 22:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -153,22 +258,6 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPbkdUWHRKdzRZZkJnXzdHczZtS2VqQ3VKU21COGNkUmRMVU1qNUpUME1uMHdNVnFKOHV3bXd2cWxLX2s0R0JDcUxuN1llZDkwS2lwQi1JRUZqMVBBVXJsbWtIbjgzVFp1YjlLbmFtdEg4WmhUSW1oZE5kMGdVaXAyQ3FndHd6RmozdWtDd2hwcHlnVktpRm1pQzNZOG4yTVpPTUVrX21OMWFFMTRqMVpGdjZoVlJESU55RVNzd3F0TndMWTFDcXFzaUdkR084ZXVIT00wQ25qS3E5Z3FKWHpvaXVXaktSZnFqQUVXQ1pTSTNFcmFjaHJtTk9yM3BHT3htVHRDaDlpUS1EM21pNk5qUWF4ak4ybEU5YzZ3UjA1TnpuTk96Sl9MNW83ZG5ncUNyVkt0bHBtQ2xlVTZxb182b1hNZElITXpGbXpHWjdNYkRtNG90dkQ3cGVlYjZXS2tlV3NtdGNRWjQwUUl2VGVpSHRLNHJDT1RjRVJiNjlkWnVUUmQyaHlVbk55eE5KUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7a72a789f552",
-      "title": "AI失控事件頻傳！紐約「RAISE 法」正式上路 重塑科技巨頭監管版圖",
-      "summary": "AI失控事件頻傳！紐約「RAISE 法」正式上路 重塑科技巨頭監管版圖 CMoney投資網誌",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 22:00",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG5JYUw5eHVaVUxQcVRocmpfSDlqTUlVSkEtT1NITTM4OUw1VTdNS3hOQ3djQUtNTWxWWTBWOGtTbG0wN2E5NzAxdEt4dEItTE56OGRFT0pZSWtqSzlyOUNZQ2J4VnQ1d2VLWU9WcFRlS29kdGZVbEtmcFhaSGpwdzExbEowREU5SHhSNVdR?oc=5"
         }
       ]
     },
@@ -244,7 +333,7 @@
       "summary": "安徽衛視跨年轉播節目上熱搜 主持人、演員、觀眾都是AI 鉅亨網",
       "topic": "AI／半導體",
       "time": "2027-01-01 21:39",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -388,7 +477,7 @@
       "summary": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星 鉅亨網",
       "topic": "光通訊／衛星／機器人",
       "time": "2027-01-01 20:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -411,11 +500,6 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689955"
-        },
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qTDFoZmZOY2pkaGYtRDZ3YVRxZVVacEdXSF9tMHNZTWxIQ2dOb0hsc1dYU1RBb05OU05NTG5mek9EdlJKYWxpR2xMQXo5eG9oTzJlZXk0eTV6N191Mk1V0gFkQVVfeXFMT0tQM2lNWkw1WVIwanlhS2RESHpHY1I4SEMzSnNPNFVkWGtaUDZ4ZTlIMm80dWxUaDREa0JlQnFORElqZkNjRzNtNzF4VThCRUdTSW10Zjhzb1JGekxLQ1dwYU1RTw?oc=5"
         }
       ]
     },
@@ -521,22 +605,6 @@
           "media": "Google 新聞",
           "category": "Google 新聞／其他",
           "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPcWVwMEZQSE9OY2VtbE1EN3ZlUmd3SFhmTGgxOV9wd1k3R1RaazlMZ0FxYkQzbHB1NDhoTGNkVXVEeWZBVE5OWXlQbXMtaWMxQ0JwaE4yS2ozQjZ2Ql9TaEZtd1JoTU1WNF9pUHNVb09FZkhpS0dJenRGem05OF8ybDY2ZjNHbURlY3A5WWJPZFhYaHhZVEdjLWotdUNVNktQM2VmQmxQOG1kT0otUm5LRnFuSnRxdnU3VFI0YUFJbFRoMHp6UzM0WVJVVGwtMGlweC1aTy1meGQ5MDZuX3FzeUx6SEtEbGFZNndGdzdkN3YwNm9EUTZxLXFNN21uM183Mlk4YmxSSHE2RmpGVG8ycUlnc0pIT3dYeEJ5U25zTWlGdW9JdXc2UnkzTjdGaDR3Yi1TZTVFVkdhX1dyZEJiRmJQS2NYREpFYUhrV1IzbHhKU25uZFpnd3g2NkJvcWIyQl9lT0JDcldoU3ZIelgyajBkSnJCQ19jQkV0UmtZd3VldWJoRWl1aEZkQUVQOWNIS1lPV1pfQW5McFZ1cTNNNzNyd2xWVmVlOE50SHJXV1RKSU5OaDRZXzNlOUdvRk5iRHdzSlVqeUY0UTVHNTBvMDRjTFdyUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ac334dbd692b",
-      "title": "美國期中選舉通過46項限制案 AI資料中心擴建引爆民怨遭封殺",
-      "summary": "美國期中選舉通過46項限制案 AI資料中心擴建引爆民怨遭封殺 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 19:06",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPX2p1dTJYeEhzcF9Pa0tKS1hCV0N6NXZfWTh4MTd4LWhjQzc1OXpLSXhYcjhHNEF0ZFZuMzdtUEpWM3VtV2dHdkIzZXFGNmhWRFN4TzlYbGxiVUNWc05VYWVIQzZubUdHcVlFZlNjVktOd1pMNGhmWWtYLVNWYjVMMGdUdWFOWThuY3l5bUhVTmc1blBWZWlIbUcxU2hKMmlRWGZZQjh3MlR5NXdyWHJObUpCM2VOV2hTakdXVnQ5N0dyVzhXM2xvc3pFWnJfY0NLNGxCR2hadDhUWUpjQXRWMFpXdFN2U0d5aWFDWnZnUW5oWDNlMWJyS21SaWN4SXh4Q044TUpPbUtKV3dmNmlvSE9HbW5ORTVLNkxfVTFhUkJoQlFYaHFhYmlrUm4xei1jWFpmNFZ2RkF5a3R0dl9USmFVRTctSzFwVFA3SXpkRjdQVHRVekEzWFN2czBZd1ljR2t3M3RvSEQtYXppeG5Ha0Y0QUNwSkpxTzEwc2dHanYyQkRYV0kxYTRkaU8xZw?oc=5"
         }
       ]
     },
@@ -701,22 +769,6 @@
       ]
     },
     {
-      "id": "2716b0d7fcb4",
-      "title": "思科推模型脈絡協定實戰教學 打造自動化網管 AI 伺服器",
-      "summary": "思科推模型脈絡協定實戰教學 打造自動化網管 AI 伺服器 Yahoo股市",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 17:50",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOMklKMDZjdFROOFcwa2hhcHV3VERfNC1hV1NWWUN4WUdRUmZiUGRTRmd3cVVTRHBWLVB3S0ZTNHFBS3RvcUpFSUdBU2N2clkzZEVaOUwxdUNzMkFYM2hUVUN2ckhDRXBocGxUbE12NFAzR2djS29TMnhLVEFWY3A2TUYxbU5MYXhqSExPX2Rka2VQLTJRWWxJY3hTaFV1UFdxX2RLeUpIQ0lobDlzVS1CMW0yYWprWUNPYVBhR2xFclhxaG9abzhCejRGUlVUUHdkMXhVeTBNWk9pZTF2b2VEV0NGX29hNkNYemJBWTlzNzQwTWtLS1M2cmtsUEhxWmJxQjByRm1MMC1lZm1mSUQ3NWVTS3dYTkVwRkp6Z2NNNkJwMF8zUDhGRGNzVURGZDdnb2ZwOFJ6U3IxN2RUd2VCMFctU2tjRWF0MUdDSXJxQkVpd3BZQVY2dzZZU2xBcUlTR3M5Y0VMbGVPdVZVaFFablo1TW1tZw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1fe725ed7048",
       "title": "全球富裕排行榜曝光！台灣大贏日韓 日網友嘆：日本已非亞洲富國代表",
       "summary": "〔財經頻道／綜合報導〕全球富裕版圖引發關注！社群平台X近日流傳一張根據國際貨幣基金（IMF）2026年預估數據製作的全球富裕排行榜，以購買力平價（PPP）計算人均GDP，台灣以10萬3743美元...…",
@@ -786,22 +838,6 @@
       ]
     },
     {
-      "id": "705fb9586b97",
-      "title": "2026年台股ETF誰最強？全年績效前十強都漲逾5成半導體類型最風光- 理財",
-      "summary": "2026年台股ETF誰最強？全年績效前十強都漲逾5成半導體類型最風光- 理財 工商時報",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 16:56",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQTZXSUNGLWdFWkxJeEplMGdmQ3NHM0s5ZzJ6eV9qRi1XUlZpTXZXVmt1elQtU1g1VXYwVTFHZktGOEtaRGtSYzRpcVNhZi1mUnZOaGxZNlVUb2RPV1FJ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7254a845d6c1",
       "title": "錢愈存愈多有祕訣！有錢人3個致富好習慣 第1名最不起眼卻最重要",
       "summary": "〔財經頻道／綜合報導〕想讓財富愈存愈多，不一定要靠大膽投資或尋找一夜致富的捷徑。觀察資產穩定增加的人，往往不是做了什麼驚天動地的大事，而是長期維持3個看似平凡的好習慣，如準時赴約建立信用、主動表...…",
@@ -814,6 +850,40 @@
           "media": "自由財經",
           "category": "自由財經",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5689594"
+        }
+      ]
+    },
+    {
+      "id": "3c9d61b5261d",
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "summary": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 16:50",
+      "isNew": false,
+      "tickers": [
+        "2330"
+      ],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNW9vRFlDYXoxWUJYZlc2S05SeGhIekZ2SG50MmVmT05QR1NtaF9RekNJdVYtcXlpdk91U1VFckdpdXVjVVNfTjhEVVo5LTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41f459b9f06b",
+      "title": "跨年追劇成熱潮 遠傳 friDay 影音跨年夜收視時長年增近2成",
+      "summary": "跨年追劇成熱潮 遠傳 friDay 影音跨年夜收視時長年增近2成 經濟日報",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 16:45",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "經濟日報",
+          "category": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4ZWFJcEZjdDRPcFpRTEh0dnlJaVhMN3ZXc3M2LVdMZnpSSWRVTVY1REFfMXlpdXpuREYyQ0d4M0hTbE5QN0w4U0NPWWl6NDFSeFp0WmFWaDdFd9IBX0FVX3lxTE5JY2h6cm9lRVBNVTNjNVVnWWkxUWJELVZRZnR3aDVmQW9BVnM0VTJfSm94Yno2NUxnQ1NQUmRVdXZrNV9jSEExcVVhR2xnbUxEcnhqdlVCb1FIV1dxYzhr?oc=5"
         }
       ]
     },
@@ -839,6 +909,22 @@
       ]
     },
     {
+      "id": "56dc6f23af7d",
+      "title": "Reddit執行長看好AI將創造更多工作 而非減少就業機會",
+      "summary": "Reddit執行長看好AI將創造更多工作 而非減少就業機會 鉅亨網",
+      "topic": "AI／半導體",
+      "time": "2027-01-01 16:44",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTYVNvUlhSU0psVXJDbnhJQ1NETkRYd3l1QmMyb3hDVTUxOXg2R0VnSDQ0N2lTbkl3cWpSU1Qyc1dWUFJUaHoyTzdManhXTTQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "9fd81aaecb05",
       "title": "國泰網路資安 - 持股 - ETF",
       "summary": "國泰網路資安 - 持股 - ETF MoneyDJ理財網",
@@ -860,7 +946,7 @@
       "summary": "MIT媒體實驗室發布報告 提2027年AI發展12項預測 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2027-01-01 16:36",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -1245,93 +1331,6 @@
           "media": "科技新報",
           "category": "科技新報",
           "url": "https://technews.tw/2027/01/01/lunar-gravity-controls-bedtime/"
-        }
-      ]
-    },
-    {
-      "id": "d2322e5cd386",
-      "title": "盤中速報 - AMP大漲12.38%，報0美元",
-      "summary": "盤中速報 - AMP大漲12.38%，報0美元 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2027-01-01 14:59",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBldWhlYjRXYjcycHJvVDhaNU5tRnUwczNDMG5HYkhpX0lCa1JUU2N2NkVNNHdOX05tcDBEbG9SRzFsWFRTUlA5cFpmNnBGd0k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "88ed0eafd12f",
-      "title": "台股2026大漲近萬點「一票體感賠慘」？財經作家：別再買2類股",
-      "summary": "台股2026大漲近萬點「一票體感賠慘」？財經作家：別再買2類股 ETtoday財經雲",
-      "topic": "台股盤勢",
-      "time": "2027-01-01 14:58",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "ETtoday",
-          "category": "ETtoday",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoM0VMVENER2x0ZTBzTnBhZ3h6ZTZvLXVPeEFNOXlGSDdHelhGVjM0anhhT2IwQk5IS0pSQndMZi1TeUJPMW56enBSN1dTaE5f0gFQQVVfeXFMUGgzRUxUQ0RHbHRlMHNOcGFneHplNm8tdU94QU05eUZIN0d6WEZWMzRqeGFPYjBCTkhLSlJCd0xmLVN5Qk8xbnp6cFI3V1NoTl8?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ca5c65a63366",
-      "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
-      "summary": "新聞 美國聯邦航空總署（FAA） 公布 AI輔助航路規畫工具SMART的運作成效。自啟用以來，SMART已協助超過1,000架次航班改道，近13.1萬名受惠旅客平均節省12分鐘，每架次航班也節省約379公升燃油。 FAA去年9月 發表SMART ，率先在華盛頓特區周邊空域試行。該工具整合200個資料串流，涵蓋氣象變化、飛行路徑、空中交通流量及航管人力配置，利用AI分析飛機動向及各空域可容納的航班數量，預測可能發生壅塞或受天候影響的區域。…",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 14:51",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "iThome",
-          "category": "Google 新聞／其他",
-          "url": "https://www.ithome.com.tw/news/181861"
-        }
-      ]
-    },
-    {
-      "id": "134813b4b3d9",
-      "title": "輝達股價創4年最差表現 華爾街仍看好2027翻身",
-      "summary": "（中央社紐約31日綜合外電報導）儘管AI晶片巨頭輝達2026年全年股價重挫超過27%，創下自2022年以來最差年度表現，但華爾街分析師仍大多保持樂觀，相信輝達有望在2027年重整旗鼓。",
-      "topic": "AI／半導體",
-      "time": "2027-01-01 14:48",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "中央社",
-          "category": "中央社",
-          "url": "https://www.cna.com.tw/news/afe/202701010139.aspx"
-        },
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQnl5NkF0RkZLd2JOQ0NEQ2lpUVY5OTVGQnJuR2tJMzdVanJmU0ZSNnFwNkFOZENIUGpwM004VzJPbFpHUE9UZzl4VWkzSUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4f9eb2de3109",
-      "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
-      "summary": "比特幣後量子升級提案 Waystone 放棄強制加入更強簽章的規定，與競爭方案 Hashstone 的主要分歧 […]",
-      "topic": "資安",
-      "time": "2027-01-01 14:35",
-      "isNew": false,
-      "tickers": [
-        "BTC"
-      ],
-      "sources": [
-        {
-          "media": "科技新報",
-          "category": "科技新報",
-          "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/"
         }
       ]
     }
