@@ -1,14 +1,46 @@
 {
-  "updatedAt": "2027/01/02 07:24:42",
+  "updatedAt": "2027/01/02 07:57:36",
   "count": 80,
   "news": [
+    {
+      "id": "446829bda856",
+      "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+      "summary": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」 鉅亨網",
+      "topic": "台股盤勢",
+      "time": "2027-01-02 07:42",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "58352e2345f8",
+      "title": "南韓推金融AI監管沙盒 強制每筆交易皆須用戶親自核准 - 商傳媒",
+      "summary": "南韓推金融AI監管沙盒 強制每筆交易皆須用戶親自核准 商傳媒 - SUN MEDIA",
+      "topic": "AI／半導體",
+      "time": "2027-01-02 07:22",
+      "isNew": true,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPVHVIR2NGTktrM0R5UlRHRlFPYlRGdkItMWtoTVB4Zk41bC1PUFF4Mnlyc19TdG4wX0FQWEluQ2lpbXRMemVOS2VLXzVfanJoMkdqV1NqMFNyNzlwTmtrR0tjbTdVdjFoSU1ZaFdzVDZLdUc0NF9IU0dBVnB0ZmgzbmlpNEZnN21BTzZicmtEOGFvVFRLRWU0TXc0bEtmd2FYa2UxcWhpVFF0X0h5MTNRSWlMWThjM3dpR29HQ0hzcndOYzNCQ3RMRmRnMjduUkNDY1g1MVdqSUdWLVZwOHpzdUFzdWhsQTJHdnBQanRFanRiOTc0a1pEZzJ1Qlh5MXdybUxOZkJLYkYtMkw5eEZsbEU2WUtHWS1fSHRKVUNNUlNjY1RtVWRyS1NwV3dPVFg1ckp3cjR5OUZ1UloxU0JSelNNVjBMdFJkanhELVlJUXdoRjhBc0U2QlpKX2JzOGNxOXdTaUI4a2RYR2V1eUhmMTRIRW1GQWF1cTlBZ1Nka2ZPdW9xbl9EY0thbw?oc=5"
+        }
+      ]
+    },
     {
       "id": "c6e44e26cffb",
       "title": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現",
       "summary": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2027-01-02 07:15",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -26,7 +58,7 @@
       "summary": "台灣房地產國際流通率並不高，主要仍以內需為主，不過，進一步彙整內政部地政司過去6年的統計年報，可發現香港、馬來西亞成為台灣房產的前兩大國外買家，而且2020至2025年，兩大國...…",
       "topic": "台股盤勢",
       "time": "2027-01-02 07:10",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -37,28 +69,12 @@
       ]
     },
     {
-      "id": "0ff747dd1d26",
-      "title": "【台股震撼教育2-2】2027再坐大怒神？AI股還能怎麼買公股投顧董座這樣看| 財經焦點",
-      "summary": "【台股震撼教育2-2】2027再坐大怒神？AI股還能怎麼買公股投顧董座這樣看| 財經焦點 太報 TaiSounds",
-      "topic": "AI／半導體",
-      "time": "2027-01-02 07:10",
-      "isNew": true,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2X0JBZFZHSmtjVk16SjVkZXYyRUphU1VTeDktQUQ0U2NOc1Nsd1gweW83X1Z2ZnkxdU5ZMUxzSjFDZFNGbUZWdlRJZTA2SGp2U1czbmtkalE3YlZC?oc=5"
-        }
-      ]
-    },
-    {
       "id": "bd180fc836f9",
       "title": "3種冤枉錢別再花！會存錢的人早就戒了",
       "summary": "初次上稿01-01 22:04 更新時間01-02 07：09 〔財經頻道／綜合報導〕日本理財專家指出，會存錢的人往往最先戒掉3種不必要的支出，包括無意義的應酬、可以避免的金融手續費，以...…",
       "topic": "台股盤勢",
       "time": "2027-01-02 07:09",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -74,7 +90,7 @@
       "summary": "初次上稿01-01 22:49 更新時間01-02 07：08 《韓國先驅報》（The Korea Herald）1日報導，韓國新世界集團（Shinsegae G...…",
       "topic": "台股盤勢",
       "time": "2027-01-02 07:08",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -90,7 +106,7 @@
       "summary": "（中央社奧爾巴尼1日綜合外電報導）美國紐約州「負責任人工智慧安全與教育法」今天生效，州長侯可說，前沿AI開發商如今須在重大安全事件發生後72小時內通報，並在發布全新或大改後模型時公布透明度報告。",
       "topic": "AI／半導體",
       "time": "2027-01-02 07:06",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2455"
       ],
@@ -113,7 +129,7 @@
       "summary": "去年美國躍升台灣建物最大外國買家，一口氣買進台灣建物面積約9893.55坪、將近1萬坪，相當於0.76棟旋轉豪宅「陶朱隱園」。 馨傳不動產智庫執行長何世昌表示，外國人...…",
       "topic": "台股盤勢",
       "time": "2027-01-02 07:05",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -124,20 +140,18 @@
       ]
     },
     {
-      "id": "42bca1b5168a",
-      "title": "比特幣跌至4萬美元還不能抄底？專家示警流動性持續收緊、「這時」才有望反彈",
-      "summary": "比特幣跌至4萬美元還不能抄底？專家示警流動性持續收緊、「這時」才有望反彈 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2027-01-02 07:01",
+      "id": "b91487a9e3e2",
+      "title": "點靈：2027台股資金悄悄流出 3族群逆勢搬家",
+      "summary": "點靈：2027台股資金悄悄流出 3族群逆勢搬家 Yahoo新聞",
+      "topic": "台股盤勢",
+      "time": "2027-01-02 07:05",
       "isNew": true,
-      "tickers": [
-        "BTC"
-      ],
+      "tickers": [],
       "sources": [
         {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzLVJqdDI4MXhITm1jaDhJeFhjekhzVzVZVHIwOG52TVhrLU1pcVY0Qm41VXJpbEo1ZFZZV3lucXFqZ3FPVTFObThYaThoRTg?oc=5"
+          "media": "Google 新聞",
+          "category": "Google 新聞／其他",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQVZpNnpNX1M3QzdRdGhyVEY2TkpweWYyS1BsMzlIY1dFbS1waVpKUVpyUGQxTEFtU0JFakg2TVNxQV81XzZNV0xzN2E4T29NanczNW5fbHU3R3NpYW4yanBVN3FGV05zYnFkMVB0Mmk4RGFad2FXVHZVeXllYThFQjh3RVptZFd3TG5WRl9IMk5wR3h2TkVfWnJtWHZwSkVCbUN5R1ZBcEs0YlVzbmxiNHA1b0ZtR2FlQUhCR1BFd19mc3BWeTdPaUlpbi1YU0lTWC14cWxfT2hkeXZ2YnJZNE50Z0dLcHpTWlN3SUdRaXowakxDeVcwV3VsdzBBTWVRRGswSEpRZGtJdDBtTXlRN0MyYTdsZjRxV1dUUg?oc=5"
         }
       ]
     },
@@ -147,7 +161,7 @@
       "summary": "中國微短劇專項治理：從業者自述，AI短劇為何越拍越像 端傳媒Initium Media",
       "topic": "AI／半導體",
       "time": "2027-01-02 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -158,30 +172,12 @@
       ]
     },
     {
-      "id": "b6a64ceaca97",
-      "title": "2026年累計購入9080枚比特幣，Metaplanet為日本最大比特幣持有者",
-      "summary": "2026年累計購入9080枚比特幣，Metaplanet為日本最大比特幣持有者 鉅亨網",
-      "topic": "總經／匯率／加密",
-      "time": "2027-01-02 07:00",
-      "isNew": true,
-      "tickers": [
-        "BTC"
-      ],
-      "sources": [
-        {
-          "media": "鉅亨網",
-          "category": "鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1acGxKSTU4bngzS0I4NnY5aEtaOGZFR0hxOTRqcGJqQ3lZd0VmWFByN00waVZOQXFWVzduSWptZzZRZ1hBX3lCZkRZTWY0OU0?oc=5"
-        }
-      ]
-    },
-    {
       "id": "a697368f5113",
       "title": "台灣房產誰最愛》1年掃走2.23萬坪土地 這個群島最大外國買家",
       "summary": "去年全年外國人買走台灣土地面積約3.39萬餘坪，其中光是英屬蓋（開）曼群島一個地區，就買走2.23萬餘坪、相當於0.72個台北大巨蛋體育園區的大小，且占去年外國人買走台灣...…",
       "topic": "台股盤勢",
       "time": "2027-01-02 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -197,7 +193,7 @@
       "summary": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜 Yahoo股市",
       "topic": "AI／半導體",
       "time": "2027-01-02 07:00",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -215,7 +211,7 @@
       "summary": "【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產 CMoney投資網誌",
       "topic": "AI／半導體",
       "time": "2027-01-02 06:44",
-      "isNew": true,
+      "isNew": false,
       "tickers": [],
       "sources": [
         {
@@ -231,7 +227,7 @@
       "summary": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ CMoney投資網誌",
       "topic": "AI／半導體",
       "time": "2027-01-02 06:43",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "2330"
       ],
@@ -249,7 +245,7 @@
       "summary": "【即時新聞】台積電元月發放1815億股息，龐大資金活水添台股多頭動能 CMoney投資網誌",
       "topic": "AI／半導體",
       "time": "2027-01-02 06:42",
-      "isNew": true,
+      "isNew": false,
       "tickers": [
         "1815",
         "2330"
@@ -753,22 +749,6 @@
       ]
     },
     {
-      "id": "52dd6b03b671",
-      "title": "公股銀談 AI 產業 轉向應用普及",
-      "summary": "公股銀談 AI 產業 轉向應用普及 經濟日報",
-      "topic": "AI／半導體",
-      "time": "2027-01-02 01:02",
-      "isNew": false,
-      "tickers": [],
-      "sources": [
-        {
-          "media": "Google 新聞",
-          "category": "Google 新聞／其他",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVl0UWJEdnpQLTdGSk1yUWRPT1d4R25meVZRZy12RFY0aUZESk9YQWF4c1FmNVN4NUFxMUxkODJmbVVnWVhaZU9TRnBtTk9VcGlhQWNuQnA5c1ZhZC1sRG8zcjh5T0l6eWgxX2ZmZzQtZVp3S0lpVDhEN1RJekhUU9IBX0FVX3lxTE1lYkNKalpSWmtpWlcwVllNRnJSbDd0X3llQk15RTF5cGo5QUxhUEROdER0TW1FMzBXNlM3M25kSjl2OGt2MWJaTk1hQkFWekpHVDJMdWc4VUt3a3hMNlhB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "366ca7ee89a9",
       "title": "2027房市大洗牌！AI廠房成搶手貨 壽險不動產投資衝1.7兆新高",
       "summary": "2027房市大洗牌！AI廠房成搶手貨 壽險不動產投資衝1.7兆新高 ETtoday財經雲",
@@ -1137,7 +1117,7 @@
     {
       "id": "b5864bf2e0d5",
       "title": "盤中速報 - AMP大跌17.88%，報0美元",
-      "summary": "盤中速報 - AMP大跌17.88%，報0美元 鉅亨網",
+      "summary": "盤中速報 - Mina大漲17.25%，報0.04美元 鉅亨網",
       "topic": "總經／匯率／加密",
       "time": "2027-01-01 20:50",
       "isNew": false,
@@ -1152,6 +1132,11 @@
           "media": "鉅亨網",
           "category": "鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBldWhlYjRXYjcycHJvVDhaNU5tRnUwczNDMG5HYkhpX0lCa1JUU2N2NkVNNHdOX05tcDBEbG9SRzFsWFRTUlA5cFpmNnBGd0k?oc=5"
+        },
+        {
+          "media": "鉅亨網",
+          "category": "鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1YURLRVpSaUFNX2UyYms3WjZ3enRmSzlERk1qc01sY0xKZENrOW5CVXFycWYwQWsweVJYWWRNNmItT09RS0cxTFdYTFhlSzd1Vkhj?oc=5"
         }
       ]
     },
@@ -1344,6 +1329,22 @@
           "media": "中央社",
           "category": "中央社",
           "url": "https://www.cna.com.tw/news/afe/202701010192.aspx"
+        }
+      ]
+    },
+    {
+      "id": "c21e1759cff2",
+      "title": "不妙？中國比亞迪驚爆震撼彈 27年老臣被抓了",
+      "summary": "〔財經頻道／綜合報導〕中國電動車巨頭比亞迪在2026年最後一天驚爆震撼彈！旗下香港上市子公司比亞迪電子12月31日發布公告，證實執行董事江向榮遭中國警方刑事拘留，董事會已立即暫停其所有行政及執行...…",
+      "topic": "台股盤勢",
+      "time": "2027-01-01 18:21",
+      "isNew": false,
+      "tickers": [],
+      "sources": [
+        {
+          "media": "自由財經",
+          "category": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689911"
         }
       ]
     }
